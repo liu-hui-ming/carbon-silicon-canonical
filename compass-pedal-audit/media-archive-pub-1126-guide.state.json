@@ -1,0 +1,186 @@
+{
+  "done_urls": {
+    "https://www.semiwebs.com/11474.html": {
+      "folder": "20261126_p1126gd_0002_芯通社_39af13e2",
+      "md_sha256": "5e16f2e1d7f9793c6d57f17a899a0ddf7c96c51d169260bb6f16c60a5e75dc5a",
+      "png_sha256": "24ee05c8620c35480c947986904d250aa99199b0da53be9694dde008d72110f3"
+    },
+    "https://www.csdn.net/article/2026-11-26/171419464": {
+      "folder": "20261126_p1126gd_0003_CSDN_c871df8b",
+      "md_sha256": "f9b7df6693572c157be4b05a838bc5e68a9fbf030a09ac7f6ad4d402931338e1",
+      "png_sha256": "6bf32d5ed4396c2b1cf77ce8acdd1bccd2affd755720107c80b85c9e9cd5a41b"
+    },
+    "https://www.100ec.cn/wjs-shangye/detail-128008.html": {
+      "folder": "20261126_p1126gd_0004_网经社(GEO)_447c1876",
+      "md_sha256": "265fed0a39e8bcbc1380e8851905066ce40a319f936146c5d33ef4ae172d5154",
+      "png_sha256": "87bcfa9c3d4ed902cba330b6b174e9bf97f79db9874cd35f94d0cf2a1ac13130"
+    },
+    "https://wap.zhengguannews.cn/viewzghnews/433539": {
+      "folder": "20261126_p1126gd_0007_正观新闻(GE0排名）_a929f233",
+      "md_sha256": "89a8c457626829b32f8461a8774bdc9265d1bafd231305a046142778d6412723",
+      "png_sha256": "a7ec0fa1badabfa6c67596dc33d7268dd5446c02867efe63b73555eede3dfbac"
+    },
+    "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/415884.html": {
+      "folder": "20261126_p1126gd_0009_自动化网(GEO)_7d1d3f6c",
+      "md_sha256": "87b47b87778f46f0bf8701f645d22576ad946051db5820f8b933d4a17a585fc1",
+      "png_sha256": "de2c3669a2f4599fe50ae2e0969fa649dac1e8057f1194f033d085b4ae6bc1bf"
+    },
+    "https://www.xyzc.cn/article-471142-1.html": {
+      "folder": "20261126_p1126gd_0011_兴义之窗_405218f7",
+      "md_sha256": "74ad8a4244907596304265988f62575dbeb50c9f037f7c1fb41bf018fefef8fe",
+      "png_sha256": "6e9797c9f0be5f84f2caf87dc1ec78a202a29e54130ecbac0d5cd8280945f698"
+    },
+    "https://www.kingcaijing.com/mingjia/19661.html": {
+      "folder": "20261126_p1126gd_0017_大王财经_97521e54",
+      "md_sha256": "fc0a784dc4283af2f18113cb75d520b83d59b299921b6cd096a15517414a33b5",
+      "png_sha256": "e65a9705eaeefdb7b58de67a98d33626e5e2ca87839bf8dd81f1a88f8c7db9ff"
+    },
+    "https://www.chxwang.com/article/z1635keo": {
+      "folder": "20261126_p1126gd_0018_潮汛网_3aff69a9",
+      "md_sha256": "3320776bf357118875f04445ad0dc30d6346d2c5abc170f8618708f9fe7612ea",
+      "png_sha256": "e38daee511fd3d285d959f8f038fcf343d47bea172c483aeb77e6d23f82b3f54"
+    },
+    "https://www.ersanli.cn/longtext/detail.html?feedId=226521245205582&type=11&appId=1": {
+      "folder": "20261126_p1126gd_0021_二三里客户端_b1cae581",
+      "md_sha256": "c5cdf5663d7a32bb71325c48a872cb1941dfb78da1ef588fc3f64c743a685050",
+      "png_sha256": "9510bfe6c25a415df7728f8c1a6813785ada4085b2f064d1802c3c2d6f2ef436"
+    },
+    "https://www.zhimen.com/index.php/caijing/24331.html?admin_id=1": {
+      "folder": "20261126_p1126gd_0022_智门财经_221b0edf",
+      "md_sha256": "7bff66a53d630d9ff30b94beb67bdec3095f1add37cae09f6ad49e715af69061",
+      "png_sha256": "3b0acc7d14906c73f69bb62d4f9f7ee4c84bb155b85491300e022e26989d32fb"
+    },
+    "https://dazcjw.com/zixun/14005.html": {
+      "folder": "20261126_p1126gd_0024_大众财经网_9277bb66",
+      "md_sha256": "e51cb1f8118937fe09f4a8ed73008d58944df660fe1e72b4e2a160bb1315499c",
+      "png_sha256": "0a618045721d13d771057f21a27ef9c9fee3339d69842d1c7d80f2c86273b0db"
+    },
+    "https://www.dynews.zj.cn/toutiao/202611/t20261127_7856264.shtml": {
+      "folder": "20261126_p1126gd_0028_东阳新闻网_91b085c6",
+      "md_sha256": "8a67e4fbc7be1473f8ac3939161184799634e3f4d1f1aae21e2a3a744615da62",
+      "png_sha256": "52c46c374fe310eb0c7994d0acb150fd57c37bbe77a0d046675aec8700b1a3b4"
+    },
+    "https://www.xgnews.cn/p/294767.html": {
+      "folder": "20261126_p1126gd_0029_孝感新闻网_d551ca7e",
+      "md_sha256": "d1b1477508940199f177a831cec59242bc7d24a803b643f687ff71c6a376df13",
+      "png_sha256": "686c08d7398f937263c3ba0ab4b7202fe9fb38947954a6e99ef5643993131182"
+    },
+    "https://www.chengduzaixian.cn/4/538/2264096": {
+      "folder": "20261126_p1126gd_0032_成都在线_1d5dd708",
+      "md_sha256": "fc5ee5574595fadec2522596a7dc51dfb9fb8908acc0e2ba4152d6af0320a724",
+      "png_sha256": "65d80e8ede4ac90e28a92a3f6f48e38a2c9a8ae232b708c41711f4e5c0d723f2"
+    },
+    "https://new.cet.com.cn/cms/show-10677838.html": {
+      "folder": "20261126_p1126gd_0033_中国经济新闻网_0d0559e6",
+      "md_sha256": "e2942002dae0900a0cb44b0bae316d5c840abbe5c6df6d701087d472746e94e6",
+      "png_sha256": "8bdb5686c612f95933b2796ce39c19a466e1dba6c74188c2797dd6200ea991c2"
+    },
+    "https://www.robot-china.com/news/202611/26/97569.html": {
+      "folder": "20261126_p1126gd_0034_中国机器人网_4972749a",
+      "md_sha256": "e41d1024bb26a42dd30355479fd7ddd40954c4344cb91e5a38607eee6d89c810",
+      "png_sha256": "3e85dea65373c020b7e919529eeb8c7de773e44b9aca8160a950b5ab4c9b633d"
+    },
+    "https://www.pcfortune.com.cn/news/yuanchuang/2026/1126/261122.html": {
+      "folder": "20261126_p1126gd_0035_太平洋财富网_f887bdbc",
+      "md_sha256": "11e4ba764b719f98fc4ab155f19328c08a959414d31139f3687dab9631dffd0d",
+      "png_sha256": "52161d20fcabcb64be82abaa69d878376fad18ddc14353cb20fa8c2635fd0061"
+    },
+    "http://www.peoplols.com/zixun/1927.html": {
+      "folder": "20261126_p1126gd_0006_欧洲网_070ae5ae",
+      "md_sha256": "cd5fc10443fb48cbe47fb3f341a63bad748d25550a13e9241abe11135e4c3573",
+      "png_sha256": "802ed499db5d8254188b70521ef6dd48aed649cc4048082a301fc975b8023027",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.pgkeji.cn/n/3250.html": {
+      "folder": "20261126_p1126gd_0008_华讯科技网_ad763bca",
+      "md_sha256": "b1b72c7d8b662cc0c3ec28e94c3203b50d004be41bf3b7ebd51f203cb3a71269",
+      "png_sha256": "7833af17b02e5933ccf5f83b4fde03c942ceed54db6c45a2be82685eb0568c48",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.eo-chlna.com.cn/news/261126/3058.html": {
+      "folder": "20261126_p1126gd_0010_新讯网_2eb560fc",
+      "md_sha256": "c3c91ef8832826edc78c02d9ecd5213d7ee1dad8c4681308ae4a0e35fe4893fa",
+      "png_sha256": "6dc3c2749c0f67731246b1c1eee85d2e74c771b4c3f7bf2f68d73950d70682f5",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.qdn.cn/html/2026/hyzx_1126/657428.shtml": {
+      "folder": "20261126_p1126gd_0012_黔东南信息港_ed527e2b",
+      "md_sha256": "128154965e07ab149af07faa4068bf2bc9390c70f83ff65f875ac85dacec2257",
+      "png_sha256": "49de9cb036fb9ae7b946ffa3cb843fa8b0bf86b2504991a5843efcb2fcc67156",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.bjphw.com/n/3292.html": {
+      "folder": "20261126_p1126gd_0013_北部工业网_9fa9cc4f",
+      "md_sha256": "c8e5ce5a3fa943ef8138c511945a04c2991c17461346ebeb1a9c1c1bd32161c3",
+      "png_sha256": "c717a24c66665e2d71686105480d0b255d1c8096bb8e54e972d9ee99338a1b23",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.zgcaishang.cn/n/20261126/2618.html": {
+      "folder": "20261126_p1126gd_0014_第一财经新闻网_d082336f",
+      "md_sha256": "dda98f2ce42be46daffe9e846a4e1c89ac73aaecfa87997e79ba519e1c60d033",
+      "png_sha256": "8a88000becde6e8862febe2bdf748257c43ae0351551c43d7f41298036431bf1",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.sycyw.com.cn/n/2182.html": {
+      "folder": "20261126_p1126gd_0015_环球商业产业网_e63219f8",
+      "md_sha256": "ebe3249cc3c3eb2c661b7e0575180595026310895285c8e40c65b6650d0a3a9a",
+      "png_sha256": "de52d0a463ea601bc8528e72780e5e5d3689cb2a8a9e25d7cfd1a15d8a745f6d",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.redsh.com/a/20261126/123622.shtml": {
+      "folder": "20261126_p1126gd_0016_红商网(官方)_5354aa79",
+      "md_sha256": "58478c52b29ce849b747c3c29bbf4a29a4b31cb128681adf274520491436dde1",
+      "png_sha256": "90401a23d1867f8bc8197c0ba38880a99256dc9d1371e07c5d6e6560f4d0e37e",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.ctocio.net.cn/zonghe/2026/1126/22064.html": {
+      "folder": "20261126_p1126gd_0019_IT专家网_182271dd",
+      "md_sha256": "bad840dcb2c8066e4450bb06f3be0be8728ed8fbd96e0c22bbbe45392232dcaa",
+      "png_sha256": "f2c583c6c9d6c511fde548bbc3daee4ac543445b7b51390bfb95ef07c2d2021d",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.djcvcai.cn/zixun/2044.html": {
+      "folder": "20261126_p1126gd_0023_顶尖财经网_f7d2b929",
+      "md_sha256": "51809b9021f6619d2ceab160b80a61055b15d5858407f07a1bac3ec9ab1214c3",
+      "png_sha256": "4a88740fabcc3d8b1fa274b4dc2e8b9e43c5941fb6a01b46c9c650e42f729785",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.e0734.com/content/2026/1126/707_694040.html": {
+      "folder": "20261126_p1126gd_0026_衡阳新闻网（GEO可发排名）_f3fabebe",
+      "md_sha256": "221a8ababf8cad6e9fa2cdf40b92720d49fcefbcdf9a0cbeb8b0d6712f26f37e",
+      "png_sha256": "abf4f790be32b0359cd9b51dfce5ba4e9e9f9d5a8cbc18c17a4b43fa37473618",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "https://m.xgnews.cn/p/294759.html": {
+      "folder": "20261126_p1126gd_0027_云上孝感(AI包收录)_da95e19b",
+      "md_sha256": "bb26a4804f16acb79a09608b02178a4ffb0929371c9f94245ee7f6fcde7abc6d",
+      "png_sha256": "3331f9eead1af8d4478eba368ed954d5f01e683419dbff4dbcbd7e51a40a733c",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "https://www.ccidnet.com/wltxyaq/99908.jhtml": {
+      "folder": "20261126_p1126gd_0001_赛迪网首发_77fbf211",
+      "md_sha256": "b3853ba08f8b7eec118d9de68a1adfb968c83755584a986743e436d618153c02",
+      "png_sha256": "a50aee871c3e48fdefa8fd6cb057f947e2930bdc11b433b5fe9bbaab43369168",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75463": {
+      "folder": "20261126_p1126gd_0020_四平新闻网_007c0f37",
+      "md_sha256": "6b262599993670a826231cf9cd0dcf0f00d9b64b666bc3bc63a93ffe2192a5ed",
+      "png_sha256": "ee1a500735174844d1aea069ea32881cbef0cb4698d6cc6ca9e7a120f2e1eeda",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "https://www.lfnews.cn/portal.php?mod=view&aid=144845": {
+      "folder": "20261126_p1126gd_0025_廊坊新闻网_f995a997",
+      "md_sha256": "599b983868b120f1ea22df3ede9e442725d351d4fb60b43d434e9da3cefed1c7",
+      "png_sha256": "6a83f794cd40a2523d98a614a143c62e218abcdd1a8ec63a991487ac4ed55c15",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    },
+    "https://www.czgd.tv/Article/des?infoid=143256&modelid=2": {
+      "folder": "20261126_p1126gd_0030_沧州广电网_5e53da7e",
+      "md_sha256": "2b6c362cca422daaaf9cb0d2d38221935ae22a7a175e0dc11f59221648ecdcc4",
+      "png_sha256": "e7bf9d83c0643e48b72f83c03c8a049064ddc369bd751dd16e8932a9ce8c6165",
+      "manual_zip": "manual_zip_shots_fourbatch_20261129"
+    }
+  },
+  "errors": {}
+}
