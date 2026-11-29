@@ -345,6 +345,10 @@ def main() -> int:
         with AUDIT.open("a", encoding="utf-8", newline="\n") as f:
             f.write(f"dist ingested={ok} fail={len(fail)}\n")
 
+    legion_extract = Path(r"e:/hundred-crayfish-legion/carbon-silicon-daotong/归档日报/shots_manual_20261120")
+    if not legion_extract.is_dir() and EXTRACT.is_dir():
+        shutil.copytree(EXTRACT, legion_extract)
+
     print(json.dumps({"ingested_total": total_ok, "failed": all_fail}, ensure_ascii=False, indent=2))
     return 0 if not all_fail else 1
 

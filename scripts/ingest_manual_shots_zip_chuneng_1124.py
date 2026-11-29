@@ -298,6 +298,10 @@ def main() -> int:
     STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     with AUDIT.open("a", encoding="utf-8", newline="\n") as f:
         f.write(f"ingested={ok} skipped={skipped} fail={fail}\n")
+    legion_extract = Path(r"e:/hundred-crayfish-legion/carbon-silicon-daotong/归档日报/shots_manual_chuneng_20261124")
+    if not legion_extract.is_dir() and EXTRACT.is_dir():
+        shutil.copytree(EXTRACT, legion_extract)
+
     print(json.dumps({"ingested": ok, "skipped": skipped, "failed": fail}, ensure_ascii=False, indent=2))
     return 0 if not fail else 1
 

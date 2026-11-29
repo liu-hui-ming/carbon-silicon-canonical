@@ -317,9 +317,6 @@ def main() -> int:
         zf.extractall(EXTRACT)
         summaries = [ingest_block(zf, EXTRACT, spec, stamp) for spec in JOBS_SPECS]
 
-    legion_zip = Path(r"e:/hundred-crayfish-legion/carbon-silicon-daotong/归档日报") / ZIP_GLOB
-    if not legion_zip.is_file():
-        shutil.copy2(zip_path, legion_zip)
     legion_extract = Path(r"e:/hundred-crayfish-legion/carbon-silicon-daotong/归档日报/shots_manual_pub_20261128")
     if not legion_extract.is_dir():
         shutil.copytree(EXTRACT, legion_extract)
