@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 9,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/416997.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_自动化网(GEO).md": {
+      "sha256": "e7cf2717b26e4e4d0f0386124fdf74ae03b89127495a8caadcafaf2b10d7ecaa",
+      "bytes": 15702
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_自动化网(GEO)_snapshot.png": {
+      "sha256": "da02cc464bc04dfd6e30a57da6d333bedf5a78146226b500fdfaa83d3755b984",
+      "bytes": 1600094
+    }
+  }
+}

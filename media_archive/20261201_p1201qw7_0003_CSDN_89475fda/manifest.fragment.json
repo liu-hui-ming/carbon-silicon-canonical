@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw7",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（7）‑跳出通俗比喻：大模型十维因果闭环认知总纲",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-01/171706931",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（7）‑跳出通俗比喻：大模型十维因果闭环认知总纲_CSDN.md": {
+      "sha256": "d1d1a06a28cdf0e95cae837d9d11e5819a1f5b9039b7a8aa3cf16670a09f7562",
+      "bytes": 21183
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（7）‑跳出通俗比喻：大模型十维因果闭环认知总纲_CSDN_snapshot.png": {
+      "sha256": "159dff4a77c05f90c2f517b03a3ca3ce668434fa2e65e90b6e82aec82427b784",
+      "bytes": 1442061
+    }
+  }
+}

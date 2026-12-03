@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 7,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/434316",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_正观新闻(GE0排名）.md": {
+      "sha256": "5b1ec6c855600cde76588d20a6136ff7f568f3ffa021590a79a2697e53845a1f",
+      "bytes": 32901
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "594347da51b718880a3e6295001e1cce51affc6669729d5550db5e6fac3a6917",
+      "bytes": 1000190
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 15,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2186.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_环球商业产业网.md": {
+      "sha256": "77281f98db7368f9eed547b706051843a2c2dcfa938c771b69855df07a4507b6",
+      "bytes": 330
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_环球商业产业网_snapshot.png": {
+      "sha256": "c655eef00ae801e465f3cbf16c139e036dd8f0ca3d61b301e985d18009c549b2",
+      "bytes": 1560670
+    }
+  }
+}

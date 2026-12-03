@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 30,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "沧州广电网",
+  "url": "https://www.czgd.tv/Article/des?infoid=143500&modelid=2",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1127_20261201",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_沧州广电网.md": {
+      "sha256": "1d105846e78a4919b55e673341b3ca4065973860bf264b4f0db1a0faea954d28",
+      "bytes": 21573
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_沧州广电网_snapshot.png": {
+      "sha256": "3428156857ff32fe9e6817160c42f21155da2d777226a9f7e77fd01410c0d16d",
+      "bytes": 1887486
+    }
+  }
+}

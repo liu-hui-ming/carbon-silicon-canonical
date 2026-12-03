@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 24,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "大众财经网",
+  "url": "https://dazcjw.com/qiye-dongtai/14101.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_大众财经网.md": {
+      "sha256": "594d7ba3d8e58b56bb8f1d1056d04cf42fb768066e0c9b50a58ff97b142c7a81",
+      "bytes": 27084
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_大众财经网_snapshot.png": {
+      "sha256": "0ecaeaa3ed221bdaff718581d98eeeaf3f7479737147fdc8ec823f1bf5dd5a36",
+      "bytes": 2678455
+    }
+  }
+}

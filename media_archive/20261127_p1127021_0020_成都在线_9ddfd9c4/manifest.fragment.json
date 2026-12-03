@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-021",
+  "seq": 20,
+  "title": "碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2264229",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021_成都在线.md": {
+      "sha256": "6f2ad8f79b48b4b224ede2ce6382450c0d41c49907efd2bb8211fca062ee4f12",
+      "bytes": 378
+    },
+    "evidence-snapshots/碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021_成都在线_snapshot.png": {
+      "sha256": "c2740753ab69e545406101f8877d1dbe8d989f8eeb669e83ae01ba1b04713ced",
+      "bytes": 1392850
+    }
+  }
+}

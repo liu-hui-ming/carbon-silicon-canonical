@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 13,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "北部工业网",
+  "url": "http://www.bjphw.com/n/3295.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_北部工业网.md": {
+      "sha256": "4099c75aa83ecd12b911b5de9ae283fcce160b3134d4492d727b9cf47d7146eb",
+      "bytes": 356
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_北部工业网_snapshot.png": {
+      "sha256": "5a928fe5731264563911e5b3120f2bb5e2c6b82f7f80e4e7ff2210d0f643a6b8",
+      "bytes": 1569151
+    }
+  }
+}

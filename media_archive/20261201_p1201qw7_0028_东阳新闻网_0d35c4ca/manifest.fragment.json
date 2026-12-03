@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw7",
+  "seq": 28,
+  "title": "碳硅道统｜全维推演（7）‑跳出通俗比喻：大模型十维因果闭环认知总纲",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202612/t20261201_7863700.shtml",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（7）‑跳出通俗比喻：大模型十维因果闭环认知总纲_东阳新闻网.md": {
+      "sha256": "4ab4bc04f484fc1b57c789a9683132e1fbad37e31e31671d8cb0459b11f3771f",
+      "bytes": 20265
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（7）‑跳出通俗比喻：大模型十维因果闭环认知总纲_东阳新闻网_snapshot.png": {
+      "sha256": "27365a0736bbd45ac39f8021c5ed66b095ef77132ac1b4695a29b8cd5e610641",
+      "bytes": 1171191
+    }
+  }
+}

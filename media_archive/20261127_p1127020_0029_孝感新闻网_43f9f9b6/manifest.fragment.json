@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 29,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/294905.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_孝感新闻网.md": {
+      "sha256": "8d2fa96afe962cd1366948210f93cedc358a874ac08791edb2c808360be8a75d",
+      "bytes": 579
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_孝感新闻网_snapshot.png": {
+      "sha256": "16af85cdb41a771c0ee3f0291798b8ce54f3dee1de5dd3a7eb17816f6d74ae5a",
+      "bytes": 116970
+    }
+  }
+}

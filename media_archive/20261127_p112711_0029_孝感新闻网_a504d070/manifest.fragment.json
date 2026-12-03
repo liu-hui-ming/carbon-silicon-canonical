@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 29,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/294904.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_孝感新闻网.md": {
+      "sha256": "dcdf6389e2f77a6e8b26bf0490890bc98307d0ed75aef8b607a70f7797f85338",
+      "bytes": 558
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_孝感新闻网_snapshot.png": {
+      "sha256": "0ed5992d551239e92a6dc0029adcedf431a9004aa96305f6d895ad41d904a94b",
+      "bytes": 117464
+    }
+  }
+}

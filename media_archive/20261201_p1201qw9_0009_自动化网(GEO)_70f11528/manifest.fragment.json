@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 9,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/420532.html",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_自动化网(GEO).md": {
+      "sha256": "dda9d2a68e8b3c2ef8bfffcc9d91f0421d243622030c231753d49cff2339964e",
+      "bytes": 452
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_自动化网(GEO)_snapshot.png": {
+      "sha256": "d4d2613b4078ce6786649453c5376939bcea62a338cbfbe6c817797b16f548d3",
+      "bytes": 1598720
+    }
+  }
+}

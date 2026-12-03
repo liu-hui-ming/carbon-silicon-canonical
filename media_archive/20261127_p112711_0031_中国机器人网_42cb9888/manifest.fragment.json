@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 31,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/27/97587.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_中国机器人网.md": {
+      "sha256": "50da8f017bbf47eacf7f0d36a5625ee36026baaf6dce5fcdcdbe8f593c55955c",
+      "bytes": 412
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_中国机器人网_snapshot.png": {
+      "sha256": "4926fbd982935076bd54a27eb6e14b6557e7962aaef581087764e93e55193b09",
+      "bytes": 1236233
+    }
+  }
+}

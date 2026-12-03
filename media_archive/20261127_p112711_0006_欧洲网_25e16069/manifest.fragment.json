@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 6,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1929.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_欧洲网.md": {
+      "sha256": "4e0cebaee982b585c8bd98e0c2fc063ad5fcde88d1d68be2b95435e6bf00b62a",
+      "bytes": 10581
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_欧洲网_snapshot.png": {
+      "sha256": "dfc0bbb7e319905b58dd0e83f3f0df4e9adffad25071a5ce9ae24bdb26ef9689",
+      "bytes": 1491824
+    }
+  }
+}

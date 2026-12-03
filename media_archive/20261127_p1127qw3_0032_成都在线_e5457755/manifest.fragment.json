@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 32,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2264226",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_成都在线.md": {
+      "sha256": "b2f0984abf0f4fc5a424ffacbd8b7f2a7dd908a443548b867ff581c8e39a8680",
+      "bytes": 309
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_成都在线_snapshot.png": {
+      "sha256": "e2181c9e62bf9bd26f688e1cf18fd0de0450476190f8c8626116541c7a139e12",
+      "bytes": 1592278
+    }
+  }
+}

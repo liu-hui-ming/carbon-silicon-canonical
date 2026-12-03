@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 13,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "北部工业网",
+  "url": "http://www.bjphw.com/n/3297.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_北部工业网.md": {
+      "sha256": "aefdc8b69041989f37dfdebf44d0668c3ed531287c9646cfdcd0d6abc73da6e3",
+      "bytes": 385
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_北部工业网_snapshot.png": {
+      "sha256": "24d8e470def6bb10e95ffcfeac20fcb1956205b5ff0e5346d981b7891460a7d6",
+      "bytes": 1421089
+    }
+  }
+}

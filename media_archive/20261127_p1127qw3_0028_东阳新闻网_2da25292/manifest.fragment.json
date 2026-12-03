@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 28,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202611/t20261130_7861179.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_东阳新闻网.md": {
+      "sha256": "4a7744d085a7a0b59497537317b709cb9fddaacc664f7b43f882b70a59ed4813",
+      "bytes": 18264
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_东阳新闻网_snapshot.png": {
+      "sha256": "eb8a1da95abc95c1077e4331aee586597a4c7535ae3951cca8a2e921a44eb61f",
+      "bytes": 1305430
+    }
+  }
+}

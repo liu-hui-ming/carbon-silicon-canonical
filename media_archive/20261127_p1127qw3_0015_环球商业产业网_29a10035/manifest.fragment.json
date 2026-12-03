@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 15,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2185.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_环球商业产业网.md": {
+      "sha256": "5199f087f0854f33e60d9ef41804c304c2cc7cbb34fa6e47592e30fdd389d9e9",
+      "bytes": 373
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_环球商业产业网_snapshot.png": {
+      "sha256": "a86d8643adf5e048244da8449521c389acb759d17db668d84a6f7c2b77a02f43",
+      "bytes": 1639591
+    }
+  }
+}

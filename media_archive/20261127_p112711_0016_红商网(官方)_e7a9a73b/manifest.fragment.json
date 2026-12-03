@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 16,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/ppnews/20261127/113821.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_红商网(官方).md": {
+      "sha256": "04748356855e2db24d294967c380c44b80890483546c821acf2f49368481a94f",
+      "bytes": 11051
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_红商网(官方)_snapshot.png": {
+      "sha256": "35a8f0305950cfb6c391bb9b5a37a18d15988595c28b281fb29528308535da08",
+      "bytes": 1235369
+    }
+  }
+}

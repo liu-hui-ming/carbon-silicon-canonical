@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 18,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/zghprpm",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_潮汛网.md": {
+      "sha256": "54e4c0987e57571b8d018ad90d5103f30f322bf1224ca9e743b333e440c2559f",
+      "bytes": 353
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_潮汛网_snapshot.png": {
+      "sha256": "e427efa05b6fa7ce9b3524a499501558d28d454bcd1c9c47f1e84811f4e6ba84",
+      "bytes": 1406227
+    }
+  }
+}

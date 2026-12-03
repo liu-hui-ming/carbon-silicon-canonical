@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 20,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "四平新闻网",
+  "url": "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75475",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1127_20261201",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_四平新闻网.md": {
+      "sha256": "9fb3a609504a9263824df6a9dbdb0eae30c5dd1c0769fba7f78b3a6ec7c6aca4",
+      "bytes": 19835
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_四平新闻网_snapshot.png": {
+      "sha256": "6d2ab77ec49eb44301ffaf053d3739534cce77cf30a46e0d37d59f5545b49119",
+      "bytes": 1714469
+    }
+  }
+}

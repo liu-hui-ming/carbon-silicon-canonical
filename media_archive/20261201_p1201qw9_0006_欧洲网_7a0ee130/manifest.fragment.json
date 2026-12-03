@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 6,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1939.html",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_欧洲网.md": {
+      "sha256": "164027e9afde0a383d556afe118336a0452d9ddb1580c7dff851681c01fcbeb3",
+      "bytes": 31450
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_欧洲网_snapshot.png": {
+      "sha256": "498abcb1a727e3e1accf9b7f23ef4f7a639d3939bc8e64112fe2d54e73e6fec4",
+      "bytes": 1415665
+    }
+  }
+}

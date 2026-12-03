@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 8,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "华讯科技网",
+  "url": "http://www.pgkeji.cn/n/3253.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_华讯科技网.md": {
+      "sha256": "b2ff5e6487095ff0a71145579458c014e1122d7736d0654c47d6896f7738fafc",
+      "bytes": 359
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_华讯科技网_snapshot.png": {
+      "sha256": "b3a5ed35f4f00a3151f865251c9819de3c51531e67ed086280bdf6c604e6bf46",
+      "bytes": 1512929
+    }
+  }
+}

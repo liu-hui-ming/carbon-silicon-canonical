@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 5,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "太平洋财富网",
+  "url": "http://cy.pcfortune.com.cn/cyxw/2026/1127/261221.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_太平洋财富网.md": {
+      "sha256": "9a7b30b9f88de6e54ae02821c0e35c2a35cb4b2a0b4a20aff7a90a8b8ebf0cd1",
+      "bytes": 412
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_太平洋财富网_snapshot.png": {
+      "sha256": "f5d002a8fc986e526993a17e2f59c5a9babb30c7a724ffde736a9a3845a1c53b",
+      "bytes": 1253385
+    }
+  }
+}

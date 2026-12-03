@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1201/22394.html",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_IT专家网.md": {
+      "sha256": "a2954ee89ceca98460a787c8896e972f6db2004252cc5318897eb0555bed90b9",
+      "bytes": 45120
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_IT专家网_snapshot.png": {
+      "sha256": "c4efe031a54b8439a2904ee36dfc6a2a382ccfa93954728883bae3dd18f02303",
+      "bytes": 1263705
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 7,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/433771",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_正观新闻(GE0排名）.md": {
+      "sha256": "61a5526c17403d1e8c5e6c6ff9ab4e2946b954d1dc1ee7d2c744436ba6806253",
+      "bytes": 420
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "5de1c43c98597e799e94cff8b4a29a49fcb636f1d9d6bd526327f08144835358",
+      "bytes": 1019722
+    }
+  }
+}

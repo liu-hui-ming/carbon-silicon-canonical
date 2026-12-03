@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 18,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/317ar9un",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_潮汛网.md": {
+      "sha256": "3d7499769a7811a07713010669b073000ea2ee654fc58d3564ec4d02fd85081c",
+      "bytes": 415
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_潮汛网_snapshot.png": {
+      "sha256": "3ad87d3bca01461b574e100bdf9dc6b61eb9c33c0ccb08404441c1bea70b38c6",
+      "bytes": 1195205
+    }
+  }
+}

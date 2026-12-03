@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 7,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/433768",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_正观新闻(GE0排名）.md": {
+      "sha256": "2718655e1020ed53ae1723fbd6ec23ba6b1351906116fa94ff66a0d14810c06a",
+      "bytes": 17043
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "7135e593465cb9097766645cf80f59526c59bc7e1861d59aafdc28810c965ece",
+      "bytes": 1206518
+    }
+  }
+}

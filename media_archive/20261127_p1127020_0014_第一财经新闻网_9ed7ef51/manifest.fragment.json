@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 14,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261127/2626.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_第一财经新闻网.md": {
+      "sha256": "5c7ab213369ac8188cb650a6e43f44d24544a713bb56e8b9e48c1a22ce7b0115",
+      "bytes": 411
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_第一财经新闻网_snapshot.png": {
+      "sha256": "114b81d8c68fd23b505c7818c1ef312d2c4d7cad8f2e1fd7bf4000f28337a6a3",
+      "bytes": 1341605
+    }
+  }
+}

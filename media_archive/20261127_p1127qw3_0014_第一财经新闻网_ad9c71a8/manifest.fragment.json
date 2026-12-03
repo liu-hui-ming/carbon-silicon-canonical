@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 14,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261127/2623.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_第一财经新闻网.md": {
+      "sha256": "e86fdbc6c0b2b25c56e607526188b45d4c595d465bdeb158f61c7338efb50529",
+      "bytes": 383
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_第一财经新闻网_snapshot.png": {
+      "sha256": "82508e0cbc1c9c3720544a6cfc447f047e3c744fecac6a18d4a4750ddae7ee4b",
+      "bytes": 1505072
+    }
+  }
+}

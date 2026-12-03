@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 12,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1127/660203.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_黔东南信息港.md": {
+      "sha256": "58e4d7c1fbaaa8bc9ccc43bb9d9d0da494d3fddaed91a34f8f26ce4db9d859b3",
+      "bytes": 16325
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_黔东南信息港_snapshot.png": {
+      "sha256": "0f8d1e6dd6fa1af6f5916c6ba3ae100898f286906a54cb34220cabba166cb5da",
+      "bytes": 970351
+    }
+  }
+}

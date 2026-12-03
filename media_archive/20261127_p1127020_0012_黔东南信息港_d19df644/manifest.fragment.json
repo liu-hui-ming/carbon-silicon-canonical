@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 12,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1127/660202.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_黔东南信息港.md": {
+      "sha256": "96c4cd0331f68884bb9984b3d1e66270796a4a25ac5df3f4b85db2f61828f594",
+      "bytes": 13406
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_黔东南信息港_snapshot.png": {
+      "sha256": "9505123156385c4391dc767da56e46cbee40ed66b3570ae7ac8d95723741c881",
+      "bytes": 995788
+    }
+  }
+}

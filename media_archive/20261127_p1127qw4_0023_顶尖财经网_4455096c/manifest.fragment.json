@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 23,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2057.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_顶尖财经网.md": {
+      "sha256": "64984ec8eb0687d8e437120ae9018ec7cbe726c541dd690c0a331067f6931c41",
+      "bytes": 28202
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_顶尖财经网_snapshot.png": {
+      "sha256": "676e28244bc458429e34e5c32fe4fa65afc9f3844ef9bff5e928911b1142d17c",
+      "bytes": 1343102
+    }
+  }
+}

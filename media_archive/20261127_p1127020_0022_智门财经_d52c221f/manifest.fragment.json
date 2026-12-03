@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 22,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "智门财经",
+  "url": "https://www.zhimen.com/index.php/caijing/24337.html?admin_id=1",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_智门财经.md": {
+      "sha256": "5af4f0030c2d7561bc68c99b62a46fe0fada614a907fedb6577da5f3be8da7c3",
+      "bytes": 397
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_智门财经_snapshot.png": {
+      "sha256": "ef644d9d28585299af1eace51cc4e3f40b1f8e1ca76a00bdfd4c46f601f8a5b4",
+      "bytes": 103793
+    }
+  }
+}

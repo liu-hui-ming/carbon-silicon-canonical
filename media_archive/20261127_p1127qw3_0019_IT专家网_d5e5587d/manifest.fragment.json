@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1127/22150.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_IT专家网.md": {
+      "sha256": "86c148b7f821b55eb8e341f670d7d1518369e6683f169cf39026f294e6441dc5",
+      "bytes": 28560
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_IT专家网_snapshot.png": {
+      "sha256": "5c9a7a3d83bd36c9316e5ee1f5de475e0ddab9fa4475f058c4b136eba8f83207",
+      "bytes": 1481694
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 28,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202611/t20261130_7861183.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_东阳新闻网.md": {
+      "sha256": "1e6a0c0952fa3b74e693f58fd1ab29a8921566a2d87184b00abe9ebd4398f435",
+      "bytes": 12421
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_东阳新闻网_snapshot.png": {
+      "sha256": "17053b57271d816e12d5ef8f281dffa6a2857df443d8fad4c90f72257d693e77",
+      "bytes": 1097227
+    }
+  }
+}

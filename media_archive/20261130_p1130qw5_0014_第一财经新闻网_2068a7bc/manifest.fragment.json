@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-30",
+  "campaign": "pub-1130-1100-qw5",
+  "seq": 14,
+  "title": "碳硅道统｜全维推演（5）‑突触接力：意识、算力与文明的离散底层",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261130/2641.html",
+  "submit_batch": "11月30号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（5）‑突触接力：意识、算力与文明的离散底层_第一财经新闻网.md": {
+      "sha256": "09eb641ec19494b454d6e368a039cddefbdcef27649b81622c348aecb60db491",
+      "bytes": 405
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（5）‑突触接力：意识、算力与文明的离散底层_第一财经新闻网_snapshot.png": {
+      "sha256": "c2c596ef7c08d92f2d7091211a10d52aeb15645648816f875074d2f7596780c5",
+      "bytes": 1492729
+    }
+  }
+}

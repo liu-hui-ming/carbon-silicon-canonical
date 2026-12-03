@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 26,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1127/707_694726.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "66bc04bf1c895059e64d96af8a3b27b0f8e751a2ec7cf27f7ea538be10385209",
+      "bytes": 10217
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "7d4bac28766fa5822812aa7192b528208dca07690d32acf44cb56c198d08cf52",
+      "bytes": 1894550
+    }
+  }
+}

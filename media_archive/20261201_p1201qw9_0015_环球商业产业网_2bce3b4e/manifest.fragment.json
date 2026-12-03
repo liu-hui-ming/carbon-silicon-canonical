@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 15,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2194.html",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_环球商业产业网.md": {
+      "sha256": "5edc855dfef4859d6b94cf108ede0384fb5bd679bcba041b181c4e6474cd4b38",
+      "bytes": 434
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_环球商业产业网_snapshot.png": {
+      "sha256": "c66a079e2fee06e56f8c3d8624f279c8127c14ae0498d3c9dd678602035f1f16",
+      "bytes": 1445835
+    }
+  }
+}

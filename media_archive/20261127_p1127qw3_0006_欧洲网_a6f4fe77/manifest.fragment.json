@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 6,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1931.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_欧洲网.md": {
+      "sha256": "a6b99e3df3bd9a596e70b17a88a956ef1f9e8608936b2130e4f551f88d750c2e",
+      "bytes": 16414
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_欧洲网_snapshot.png": {
+      "sha256": "eeaab0ff72942edb019a4b3a17711f5b6d34ced6efd43bbce202c92ae1b0d1d6",
+      "bytes": 1569479
+    }
+  }
+}

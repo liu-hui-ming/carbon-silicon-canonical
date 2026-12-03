@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 24,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "大众财经网",
+  "url": "https://dazcjw.com/qiye-dongtai/14099.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_大众财经网.md": {
+      "sha256": "df12eeabf821e8338e5a86d7510a7225fc8d43ed82b64bd09d6a3ddee1d8e1bc",
+      "bytes": 18053
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_大众财经网_snapshot.png": {
+      "sha256": "6c3c059f9c6508bfadc2cdffaf117d5957f65f2b6f94ee19109180b66f807956",
+      "bytes": 2483500
+    }
+  }
+}

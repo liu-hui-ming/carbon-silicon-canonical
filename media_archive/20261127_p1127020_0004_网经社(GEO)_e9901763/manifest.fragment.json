@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 4,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-130610.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_网经社(GEO).md": {
+      "sha256": "3350926cf3499c8d9ea0d8f45d313a63a9e7e15234f0862f8da1ca87f388934e",
+      "bytes": 14386
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_网经社(GEO)_snapshot.png": {
+      "sha256": "beae273cb4d75147c61228ae12bc850bff7fd7ac19a3c4de9970a3a6a3f9df74",
+      "bytes": 1065984
+    }
+  }
+}

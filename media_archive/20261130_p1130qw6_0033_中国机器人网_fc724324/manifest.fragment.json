@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-30",
+  "campaign": "pub-1130-1100-qw6",
+  "seq": 33,
+  "title": "碳硅道统｜全维推演（6）‑记忆之外：接力范式下硅基可信认知的完整边界",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/30/97608.html",
+  "submit_batch": "11月30号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（6）‑记忆之外：接力范式下硅基可信认知的完整边界_中国机器人网.md": {
+      "sha256": "154eb75e443cb5a62e03f6df7241478f74ff663555e97d2fe5d12d354841687e",
+      "bytes": 436
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（6）‑记忆之外：接力范式下硅基可信认知的完整边界_中国机器人网_snapshot.png": {
+      "sha256": "159f94ac6f367799e793366abf4be13e5741c57a83df3d39b217e5c602699bb6",
+      "bytes": 1365592
+    }
+  }
+}

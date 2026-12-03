@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-021",
+  "seq": 31,
+  "title": "碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/27/97586.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021_中国机器人网.md": {
+      "sha256": "2d58bae03ec15a1ecf45fcbed68f54d2e6ba478fef4278bbb97fc50df26f8bf8",
+      "bytes": 8854
+    },
+    "evidence-snapshots/碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021_中国机器人网_snapshot.png": {
+      "sha256": "e370142ad86b3415441270047a2a3bda0bad54b5f7df08daeed34989c1db0fc0",
+      "bytes": 1166482
+    }
+  }
+}

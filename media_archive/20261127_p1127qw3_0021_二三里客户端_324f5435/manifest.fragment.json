@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 21,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "二三里客户端",
+  "url": "https://www.ersanli.cn/longtext/detail.html?feedId=226522010476469&type=11&appId=1",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_二三里客户端.md": {
+      "sha256": "caa3797913a2deb379982ff39091f0b6ad7b1bdfa071d02b8ae7d08640aa5696",
+      "bytes": 17717
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_二三里客户端_snapshot.png": {
+      "sha256": "e45eb5f478b106cfe8fc93d3a8ab1399627c48e026664f0df858d2aecb87f3c1",
+      "bytes": 2901408
+    }
+  }
+}

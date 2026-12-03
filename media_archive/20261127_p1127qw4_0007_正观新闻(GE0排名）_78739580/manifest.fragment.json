@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 7,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/433767",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_正观新闻(GE0排名）.md": {
+      "sha256": "44e3d8e6cf56f87df5a3a3c19a0e1ae9e7cee8aec3a167cccd466c92289cfd27",
+      "bytes": 26176
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "71b9c93cc543e4d11436ed83172ba47d9c15387e4b4e0273dd7147c8607a3f0c",
+      "bytes": 1125662
+    }
+  }
+}

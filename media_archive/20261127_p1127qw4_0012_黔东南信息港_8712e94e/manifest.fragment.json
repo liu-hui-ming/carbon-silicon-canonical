@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 12,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1127/660199.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_黔东南信息港.md": {
+      "sha256": "80ff62ad9e0932f322788e9c1700b7b7fae91215c3fae9d143b02b2026a74249",
+      "bytes": 3447
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_黔东南信息港_snapshot.png": {
+      "sha256": "367a829b203fcdcc8447633f047644f52cf0ab5a7980e58bc16f01ac9ff08691",
+      "bytes": 962164
+    }
+  }
+}

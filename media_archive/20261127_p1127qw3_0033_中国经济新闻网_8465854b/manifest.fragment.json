@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 33,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "中国经济新闻网",
+  "url": "https://new.cet.com.cn/cms/show-10678388.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_中国经济新闻网.md": {
+      "sha256": "e971da3ffc45c7032fb59e95f6683b9220124faa35a0e49d37c114e395997cb3",
+      "bytes": 432
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_中国经济新闻网_snapshot.png": {
+      "sha256": "78514e6fe9412ad62663da7f2fed0ac8424bbcec6336532f19a76eea0f577336",
+      "bytes": 97647
+    }
+  }
+}

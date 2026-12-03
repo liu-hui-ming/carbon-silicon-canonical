@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 32,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2264227",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_成都在线.md": {
+      "sha256": "c86d3a97e06dc511b6abb1eeb18d45d9e7cb1b7394170e559bb50d6f23423251",
+      "bytes": 319
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_成都在线_snapshot.png": {
+      "sha256": "2747a97f573190b38331121159d7b89402cd61aaa63111c4cf518ce9a28f5d18",
+      "bytes": 1549515
+    }
+  }
+}

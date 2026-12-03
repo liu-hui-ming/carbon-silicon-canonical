@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 20,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2264228",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_成都在线.md": {
+      "sha256": "293d5166d90df7cdf8183e392cb8bedae147dae243dad090b003ef9f024dce0b",
+      "bytes": 336
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_成都在线_snapshot.png": {
+      "sha256": "34dd1668f96806d08d6631c2447e5e02ff8be7128c1fdc8bdc82ed6962452e80",
+      "bytes": 1475587
+    }
+  }
+}

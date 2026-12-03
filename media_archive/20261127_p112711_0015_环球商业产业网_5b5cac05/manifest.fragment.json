@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 15,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2187.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_环球商业产业网.md": {
+      "sha256": "ce55ee1564f762bd9bbb1ba077127bc7985974f681426644308ddd682cc5f34d",
+      "bytes": 400
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_环球商业产业网_snapshot.png": {
+      "sha256": "c79ca576c70a5242f97244eeb3c24064b9288adf86b8781b6fe4b5b7ae5ac9e1",
+      "bytes": 1415814
+    }
+  }
+}

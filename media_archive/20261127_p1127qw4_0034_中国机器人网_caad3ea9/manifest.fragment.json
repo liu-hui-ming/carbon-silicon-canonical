@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 34,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/27/97584.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_中国机器人网.md": {
+      "sha256": "ece77459b64c7560f241902daac198601889023f4650a062f8fdee4b9f3bd9b7",
+      "bytes": 395
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_中国机器人网_snapshot.png": {
+      "sha256": "ea0089832b9e3f195cc27607acd5c2da13a9713cf14ca0036488497257c3fc3a",
+      "bytes": 1335493
+    }
+  }
+}

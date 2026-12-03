@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 34,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/27/97585.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_中国机器人网.md": {
+      "sha256": "ec998561f8b55e44d13c89b6cac3ff745cc211f27d3b0446684e5e1df6d1d074",
+      "bytes": 385
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_中国机器人网_snapshot.png": {
+      "sha256": "c72ff43236dbd6b268ce720292862cefb8768ec0d0d6a8e559dc109d45f51d47",
+      "bytes": 75494
+    }
+  }
+}

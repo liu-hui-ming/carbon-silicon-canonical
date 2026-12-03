@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 2,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "芯通社",
+  "url": "https://www.semiwebs.com/11499.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_芯通社.md": {
+      "sha256": "50adb50d0be74eeb2347ff0aaf7fe00daf5d81e9e1dbea5048cec53883aed51c",
+      "bytes": 11642
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_芯通社_snapshot.png": {
+      "sha256": "4913f4052a8a237c9a661ddb07c5a848cbb31c7f15268adbc73dfcffd7806d3a",
+      "bytes": 1912084
+    }
+  }
+}

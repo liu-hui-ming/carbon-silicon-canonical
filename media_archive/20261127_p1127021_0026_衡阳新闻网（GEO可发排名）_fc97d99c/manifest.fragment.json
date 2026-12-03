@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-021",
+  "seq": 26,
+  "title": "碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1127/707_694727.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "9a7f948d0837b28872e0239dafea62c722b9e45558ae5c48019499d09095013b",
+      "bytes": 8891
+    },
+    "evidence-snapshots/碳硅道统｜能源材料穿透：能源材料资本化→储能产研实证→电网系统协同，谱系联勘 021_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "361e1fb20401a94d6abaa9b9fd9670e323e514c184e5bd3cad2e9ac4c457b3c5",
+      "bytes": 1798241
+    }
+  }
+}

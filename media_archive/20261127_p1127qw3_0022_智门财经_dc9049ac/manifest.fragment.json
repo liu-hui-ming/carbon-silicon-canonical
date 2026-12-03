@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 22,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "智门财经",
+  "url": "https://www.zhimen.com/index.php/caijing/24339.html?admin_id=1",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_智门财经.md": {
+      "sha256": "bd03b955dd12ccea32f58b0fcdd464e5d02c0970001ff721636d6409b6e60269",
+      "bytes": 349
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_智门财经_snapshot.png": {
+      "sha256": "baa79bdfc998203b560028807b3ca424b6ef0c511038ef3037f4b0c2bf4be99e",
+      "bytes": 104042
+    }
+  }
+}

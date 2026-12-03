@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 17,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19668.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_大王财经.md": {
+      "sha256": "a179df1fd27aa4eedc7c573c6a49bac40f940ede733ddb81192067739f2df73c",
+      "bytes": 18631
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_大王财经_snapshot.png": {
+      "sha256": "128439a4207e50bb3e3bab0876c099e411cb53f9aa7c96c3958faf059060fe52",
+      "bytes": 1442983
+    }
+  }
+}

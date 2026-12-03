@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "pub-1201-1100-qw9",
+  "seq": 28,
+  "title": "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202612/t20261201_7863702.shtml",
+  "submit_batch": "12月1号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_东阳新闻网.md": {
+      "sha256": "8a33fe58a61948f4deb4f1b4c12e6c52c84a6399d45e8cce297a9b9f3d647b77",
+      "bytes": 34184
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（9）‑碳硅证据伦理：当AI参与生产真相，谁为知识的错误买单_东阳新闻网_snapshot.png": {
+      "sha256": "660392317b5a8ae60c844ccb2722f9ed7f40183079ac9a269db6430daee1ebf0",
+      "bytes": 1075717
+    }
+  }
+}

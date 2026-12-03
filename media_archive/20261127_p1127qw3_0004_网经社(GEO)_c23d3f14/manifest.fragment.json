@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 4,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-130613.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_网经社(GEO).md": {
+      "sha256": "051c25447b96c7dd381a587155ecaf1cd03ee2a7b1a3a35d82771f2888139f74",
+      "bytes": 21062
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_网经社(GEO)_snapshot.png": {
+      "sha256": "cd0272dc86e0bdd8eb64e674f0748090210acc4f852576b7699f3577127b578a",
+      "bytes": 1255849
+    }
+  }
+}

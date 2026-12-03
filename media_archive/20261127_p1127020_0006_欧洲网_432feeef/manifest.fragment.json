@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 6,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1928.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_欧洲网.md": {
+      "sha256": "dc7904210c3a116b714dd2b66cc7f9b6dc32a35317aa30bd40177e9ff3e3d59f",
+      "bytes": 9760
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_欧洲网_snapshot.png": {
+      "sha256": "dd965f71d5cf231ef3c9300e726cc8b55212007af0afd34bd7d49cc1fa3e1697",
+      "bytes": 1449449
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 26,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1127/707_694728.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "a780a9e53595eb9e163fdbe779f544e7416c59a4a8f7bd8f4b98221807399d8f",
+      "bytes": 16991
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "5fd0a0cfad301cc28936c8e96a4e87a81d586ce5badaa86e3f61c787f055e6cb",
+      "bytes": 2415652
+    }
+  }
+}

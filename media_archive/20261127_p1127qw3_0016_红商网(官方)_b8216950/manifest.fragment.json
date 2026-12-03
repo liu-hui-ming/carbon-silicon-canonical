@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 16,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/a/20261127/115434.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1127_20261201",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_红商网(官方).md": {
+      "sha256": "e129225f84d077528d0a14b55340efc7639bd0eaff53c5b8b8f93c0e787b7b78",
+      "bytes": 463
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_红商网(官方)_snapshot.png": {
+      "sha256": "aeacad1019834344216932bd29715271c0fe43502ba543a5e4770a5a1d8dcf37",
+      "bytes": 1246015
+    }
+  }
+}

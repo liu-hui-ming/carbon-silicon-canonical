@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 4,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-130608.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_网经社(GEO).md": {
+      "sha256": "b884d81e9d5915f73bba3da5d4f01fa5410ccc74fb9df8fae609a9373ec4e0b1",
+      "bytes": 15168
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_网经社(GEO)_snapshot.png": {
+      "sha256": "8dbb21eac6af69ca824a0cff66439544be4dc8dd0ec21d1c32928de73c62f869",
+      "bytes": 1108119
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 28,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202611/t20261130_7861181.shtml",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_东阳新闻网.md": {
+      "sha256": "069604b199a93990a6391738e1a95e4b9c5b619c3c30458eac2fbd2d857f99cf",
+      "bytes": 27407
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_东阳新闻网_snapshot.png": {
+      "sha256": "92759704421c280d582443389b8691b54f1913a82c2fc16a59e50faff4016275",
+      "bytes": 1202179
+    }
+  }
+}

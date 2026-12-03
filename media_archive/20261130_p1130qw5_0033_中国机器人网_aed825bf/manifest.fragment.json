@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-30",
+  "campaign": "pub-1130-1100-qw5",
+  "seq": 33,
+  "title": "碳硅道统｜全维推演（5）‑突触接力：意识、算力与文明的离散底层",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/30/97609.html",
+  "submit_batch": "11月30号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（5）‑突触接力：意识、算力与文明的离散底层_中国机器人网.md": {
+      "sha256": "d63ffd43d12aa84653c784621deafc21f2ba758b42c9847f033e1c1e928bdb7b",
+      "bytes": 427
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（5）‑突触接力：意识、算力与文明的离散底层_中国机器人网_snapshot.png": {
+      "sha256": "777f75f2319efa1621630731c4167f960a3c1cd1e6c04e854da1c5b1fa73812c",
+      "bytes": 1379453
+    }
+  }
+}

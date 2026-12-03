@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 2,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "芯通社",
+  "url": "https://www.semiwebs.com/11495.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_芯通社.md": {
+      "sha256": "a222dbd08a523eff0c273e93c5ae4f8b057b55b88274692a150305bde268009b",
+      "bytes": 26635
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_芯通社_snapshot.png": {
+      "sha256": "028acc7e4b8573b6e1fa06101155d1da3c271b274a72922bba6f332caefa16c0",
+      "bytes": 1955970
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1127/22153.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_IT专家网.md": {
+      "sha256": "9a4645a428b4bd468870e23da7bf0baad355cd22b988d1f90e194e4e34caf788",
+      "bytes": 37834
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_IT专家网_snapshot.png": {
+      "sha256": "9eb8818564f9def88307311544d0698edf59b1212642d1ab26622fc4d249be8c",
+      "bytes": 1452994
+    }
+  }
+}

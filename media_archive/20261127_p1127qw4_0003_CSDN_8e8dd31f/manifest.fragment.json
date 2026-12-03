@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-11-27/171480848",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_CSDN.md": {
+      "sha256": "a07a8c56f1d30a63852f519b6212a7e8bac18371e3345728e575964e3a32b979",
+      "bytes": 28363
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_CSDN_snapshot.png": {
+      "sha256": "3ddcb474e3ad71021fe7c47200367d4010495eec07f3e9f9a185f2a4c986fcd8",
+      "bytes": 1467251
+    }
+  }
+}

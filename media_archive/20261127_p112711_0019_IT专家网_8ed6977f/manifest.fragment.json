@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 19,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1127/22148.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_IT专家网.md": {
+      "sha256": "addf82cc214677340f3b92d808877bb9cac085bc782a5aa727363b57ac482a8c",
+      "bytes": 22715
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_IT专家网_snapshot.png": {
+      "sha256": "d4fb44d9a5168e9fac5fec60813524752f844d47ce9b0b6138c31268976f85eb",
+      "bytes": 1349045
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 11,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "兴义之窗",
+  "url": "https://www.xyzc.cn/article-471192-1.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_兴义之窗.md": {
+      "sha256": "9192a425cf6cc0896df6cb9d6863e53b2127f129f61d15e09c837a9bfd120d49",
+      "bytes": 510
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_兴义之窗_snapshot.png": {
+      "sha256": "f9cbc0099bf5557fe3bcbbcfa05b468135e56251c411bf4a6f58275496bcdc61",
+      "bytes": 113279
+    }
+  }
+}

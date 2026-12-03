@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100",
+  "seq": 8,
+  "title": "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019",
+  "media": "华讯科技网",
+  "url": "http://www.pgkeji.cn/n/3255.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_华讯科技网.md": {
+      "sha256": "5cd886a6ae8a1e446c2b279eb0fe30d5561a084eede093fca8481f6d23f96f13",
+      "bytes": 386
+    },
+    "evidence-snapshots/碳硅道统｜元层自检：五承同构待触发对照，谱系联勘 019_华讯科技网_snapshot.png": {
+      "sha256": "e846f55207b0a2aabbf0755c1fece7610215f4c4d885d66dbd08e513b1f77511",
+      "bytes": 1368720
+    }
+  }
+}

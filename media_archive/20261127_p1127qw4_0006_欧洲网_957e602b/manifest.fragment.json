@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw4",
+  "seq": 6,
+  "title": "碳硅道统｜全维推演（4）-人工智能全球治理",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1936.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（4）-人工智能全球治理_欧洲网.md": {
+      "sha256": "7e5fc3b791a4122c573472d03a886057d6b1f5dd74ee51abe7c00d7e25c32a62",
+      "bytes": 25093
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（4）-人工智能全球治理_欧洲网_snapshot.png": {
+      "sha256": "a2f296f1d7cb3c03c2d41e099d630e37d8eb39ff65f095978f6471b268b317ee",
+      "bytes": 1521747
+    }
+  }
+}

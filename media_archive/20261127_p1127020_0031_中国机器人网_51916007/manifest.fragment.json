@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-020",
+  "seq": 31,
+  "title": "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/27/97589.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_中国机器人网.md": {
+      "sha256": "7b4616713ffa29b4c70a117b792b1f41ac0cecb8132d5892b2c8f9cdb6bb15d5",
+      "bytes": 10180
+    },
+    "evidence-snapshots/碳硅道统｜标准穿透：整机可控→数据可核验→场景可落地，谱系联勘 020_中国机器人网_snapshot.png": {
+      "sha256": "6403adb08eb4c3639f50a6457d947f4882f054fb9d8dc02993dad1cc9a12e57e",
+      "bytes": 1205363
+    }
+  }
+}

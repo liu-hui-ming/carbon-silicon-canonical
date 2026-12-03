@@ -13,7 +13,8 @@ from openpyxl.styles import Alignment, Font
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "compass-pedal-audit"
 LEGION = Path(r"e:/hundred-crayfish-legion/carbon-silicon-daotong/归档日报")
-STAMP = "20261128"
+LEGION_PENDING = LEGION / "未采集"
+STAMP = "20261202"
 
 HEADERS = [
     "序号",
@@ -45,6 +46,41 @@ BATCHES = [
         "sheet": "11-24-1100待补",
     },
     {
+        "label": "11-25-11:00",
+        "jobs": OUT / "media-archive-pub-1125-1100.json",
+        "state": OUT / "media-archive-pub-1125-1100.state.json",
+        "xlsx": OUT / f"待补采集-11-25-1100清单-{STAMP}.xlsx",
+        "sheet": "11-25-1100待补",
+    },
+    {
+        "label": "11-26-11:00",
+        "jobs": OUT / "media-archive-pub-1126-1100.json",
+        "state": OUT / "media-archive-pub-1126-1100.state.json",
+        "xlsx": OUT / f"待补采集-11-26-1100清单-{STAMP}.xlsx",
+        "sheet": "11-26-1100待补",
+    },
+    {
+        "label": "11-26内容导读",
+        "jobs": OUT / "media-archive-pub-1126-guide.json",
+        "state": OUT / "media-archive-pub-1126-guide.state.json",
+        "xlsx": OUT / f"待补采集-11-26内容导读-{STAMP}.xlsx",
+        "sheet": "11-26导读待补",
+    },
+    {
+        "label": "11-26元根十六观面",
+        "jobs": OUT / "media-archive-pub-1126-yuangen.json",
+        "state": OUT / "media-archive-pub-1126-yuangen.state.json",
+        "xlsx": OUT / f"待补采集-11-26元根十六观面-{STAMP}.xlsx",
+        "sheet": "11-26元根待补",
+    },
+    {
+        "label": "发布报表fabu",
+        "jobs": OUT / "media-archive-fabu-report.json",
+        "state": OUT / "media-archive-fabu-report.state.json",
+        "xlsx": OUT / f"待补采集-发布报表-{STAMP}.xlsx",
+        "sheet": "发布报表待补",
+    },
+    {
         "label": "11-24-14:00",
         "jobs": OUT / "media-archive-pub-1124-1400.json",
         "state": OUT / "media-archive-pub-1124-1400.state.json",
@@ -57,6 +93,76 @@ BATCHES = [
         "state": OUT / "media-archive-settlement-1126.state.json",
         "xlsx": OUT / f"待补采集-1126大总表-{STAMP}.xlsx",
         "sheet": "1126待补",
+    },
+    {
+        "label": "11-27谱系019",
+        "jobs": OUT / "media-archive-pub-1127-1100.json",
+        "state": OUT / "media-archive-pub-1127-1100.state.json",
+        "xlsx": OUT / f"待补采集-11-27-1100谱系019-{STAMP}.xlsx",
+        "sheet": "11-27-019待补",
+    },
+    {
+        "label": "11-27谱系020",
+        "jobs": OUT / "media-archive-pub-1127-1100-020.json",
+        "state": OUT / "media-archive-pub-1127-1100-020.state.json",
+        "xlsx": OUT / f"待补采集-11-27-1100谱系020-{STAMP}.xlsx",
+        "sheet": "11-27-020待补",
+    },
+    {
+        "label": "11-27谱系021",
+        "jobs": OUT / "media-archive-pub-1127-1100-021.json",
+        "state": OUT / "media-archive-pub-1127-1100-021.state.json",
+        "xlsx": OUT / f"待补采集-11-27-1100谱系021-{STAMP}.xlsx",
+        "sheet": "11-27-021待补",
+    },
+    {
+        "label": "11-27全维推演3",
+        "jobs": OUT / "media-archive-pub-1127-1100-qw3.json",
+        "state": OUT / "media-archive-pub-1127-1100-qw3.state.json",
+        "xlsx": OUT / f"待补采集-11-27-1100全维推演3-{STAMP}.xlsx",
+        "sheet": "11-27-qw3待补",
+    },
+    {
+        "label": "11-27全维推演4",
+        "jobs": OUT / "media-archive-pub-1127-1100-qw4.json",
+        "state": OUT / "media-archive-pub-1127-1100-qw4.state.json",
+        "xlsx": OUT / f"待补采集-11-27-1100全维推演4-{STAMP}.xlsx",
+        "sheet": "11-27-qw4待补",
+    },
+    {
+        "label": "11-30全维推演5",
+        "jobs": OUT / "media-archive-pub-1130-1100-qw5.json",
+        "state": OUT / "media-archive-pub-1130-1100-qw5.state.json",
+        "xlsx": OUT / f"待补采集-11-30-1100全维推演5-{STAMP}.xlsx",
+        "sheet": "11-30-qw5待补",
+    },
+    {
+        "label": "11-30全维推演6",
+        "jobs": OUT / "media-archive-pub-1130-1100-qw6.json",
+        "state": OUT / "media-archive-pub-1130-1100-qw6.state.json",
+        "xlsx": OUT / f"待补采集-11-30-1100全维推演6-{STAMP}.xlsx",
+        "sheet": "11-30-qw6待补",
+    },
+    {
+        "label": "12-01全维推演7",
+        "jobs": OUT / "media-archive-pub-1201-1100-qw7.json",
+        "state": OUT / "media-archive-pub-1201-1100-qw7.state.json",
+        "xlsx": OUT / f"待补采集-12-01-1100全维推演7-{STAMP}.xlsx",
+        "sheet": "12-01-qw7待补",
+    },
+    {
+        "label": "12-01全维推演8",
+        "jobs": OUT / "media-archive-pub-1201-1100-qw8.json",
+        "state": OUT / "media-archive-pub-1201-1100-qw8.state.json",
+        "xlsx": OUT / f"待补采集-12-01-1100全维推演8-{STAMP}.xlsx",
+        "sheet": "12-01-qw8待补",
+    },
+    {
+        "label": "12-01全维推演9",
+        "jobs": OUT / "media-archive-pub-1201-1100-qw9.json",
+        "state": OUT / "media-archive-pub-1201-1100-qw9.state.json",
+        "xlsx": OUT / f"待补采集-12-01-1100全维推演9-{STAMP}.xlsx",
+        "sheet": "12-01-qw9待补",
     },
 ]
 
@@ -155,12 +261,27 @@ def main() -> None:
     print(f"{COMBINED.name}: {len(all_rows)} rows (combined)")
 
     if LEGION.is_dir():
-        LEGION.mkdir(parents=True, exist_ok=True)
+        LEGION_PENDING.mkdir(parents=True, exist_ok=True)
+
+        def legion_stable_name(stamped: str) -> str:
+            if stamped.endswith(f"-{STAMP}.xlsx"):
+                return stamped[: -len(f"-{STAMP}.xlsx")] + ".xlsx"
+            return stamped
+
         for spec in BATCHES:
-            if spec["xlsx"].is_file():
-                shutil.copy2(spec["xlsx"], LEGION / spec["xlsx"].name)
-        shutil.copy2(COMBINED, LEGION / COMBINED.name)
-        print(f"legion copies -> {LEGION}")
+            legion_name = legion_stable_name(spec["xlsx"].name)
+            legion_path = LEGION_PENDING / legion_name
+            rows = collect_rows(spec)
+            if rows and spec["xlsx"].is_file():
+                shutil.copy2(spec["xlsx"], legion_path)
+            elif legion_path.is_file():
+                legion_path.unlink()
+        combined_legion = LEGION_PENDING / legion_stable_name(COMBINED.name)
+        if all_rows:
+            shutil.copy2(COMBINED, combined_legion)
+        elif combined_legion.is_file():
+            combined_legion.unlink()
+        print(f"legion copies -> {LEGION_PENDING} (stable names, no date stamp)")
 
 
 if __name__ == "__main__":

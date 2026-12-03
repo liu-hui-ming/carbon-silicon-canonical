@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-27",
+  "campaign": "pub-1127-1100-qw3",
+  "seq": 11,
+  "title": "碳硅道统｜全维推演（3）‑原点基线",
+  "media": "兴义之窗",
+  "url": "https://www.xyzc.cn/article-471191-1.html",
+  "submit_batch": "11月27号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（3）‑原点基线_兴义之窗.md": {
+      "sha256": "fe9bebaed9d35c082a8f4c26223f4760356989ca2d9cb7d4ff8c4ea4e0060e9a",
+      "bytes": 483
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（3）‑原点基线_兴义之窗_snapshot.png": {
+      "sha256": "b078f5af2090e02c3949497daf3196c4048f7f3c3a67688ec8b84f39ffe4ec30",
+      "bytes": 113290
+    }
+  }
+}
