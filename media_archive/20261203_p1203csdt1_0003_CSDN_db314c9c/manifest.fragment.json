@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt1",
+  "seq": 3,
+  "title": "碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-03/171802057",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解_CSDN.md": {
+      "sha256": "06af7015b9aea407fac6e4ee9d738931666e0a2f6a0e8c1b05fca3c3f9d55e17",
+      "bytes": 16035
+    },
+    "evidence-snapshots/碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解_CSDN_snapshot.png": {
+      "sha256": "ffd0e4a0deb3485c73bcc152724b22af285f2132c199a03321b651ee664949d9",
+      "bytes": 1495413
+    }
+  }
+}

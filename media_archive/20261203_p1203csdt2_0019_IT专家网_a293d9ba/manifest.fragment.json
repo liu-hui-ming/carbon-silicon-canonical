@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 19,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1203/22543.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_IT专家网.md": {
+      "sha256": "56dce6fea699550514e3d8ada1d30225826a1fdc48c40a30f6e4042a15f5f587",
+      "bytes": 28619
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_IT专家网_snapshot.png": {
+      "sha256": "7cc1658f15de7c58a4971640f762b94390131af498e01d405e07358d2789903c",
+      "bytes": 1336311
+    }
+  }
+}

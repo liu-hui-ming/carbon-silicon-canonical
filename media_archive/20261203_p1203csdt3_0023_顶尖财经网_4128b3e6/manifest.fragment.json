@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 23,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2070.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_顶尖财经网.md": {
+      "sha256": "5ec932ea11c45bcd57ee6c85ba26f2f9c7abd6ffde0b9893edc0992c3e4e6658",
+      "bytes": 12937
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_顶尖财经网_snapshot.png": {
+      "sha256": "4472aa8441682c6fd4d7e4a07794f352bb20eeb0b05a4a8359e9e106c7a50240",
+      "bytes": 1345476
+    }
+  }
+}

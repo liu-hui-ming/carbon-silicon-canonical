@@ -1,0 +1,42 @@
+[32331:14384494:1205/215607.736642:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215607.738103:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215607.738184:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215607.739841:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[32324:14384389:1205/215609.466369:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215609.466454:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32331:14384494:1205/215610.542885:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215610.587298:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215610.624496:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215610.662807:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215610.699043:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215610.741216:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32331:14384494:1205/215610.783455:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32324:14384389:1205/215610.806098:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215610.958494:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32332:14384503:1205/215613.502379:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+[32324:14384389:1205/215618.809688:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215618.962483:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.664255:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.664432:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.827369:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.828658:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.828774:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.830103:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.830191:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.830311:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32324:14384389:1205/215619.830380:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.209 s for parse_start 0.01 s
+[32364:14385191:1205/215620.618773:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215620.619460:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215620.619567:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215620.619645:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[32364:14385191:1205/215622.658312:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215622.687912:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215622.734763:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215622.771320:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215622.806179:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215622.854024:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32364:14385191:1205/215622.894258:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[32365:14385189:1205/215624.070486:ERROR:net/socket/ssl_client_socket_impl.cc:946] handshake failed; returned -1, SSL error code 1, net_error -200
+1498770 bytes written to file shots_1205_csdt2/20261203_p1203csdt2_0011_兴义之窗_beff191c/page_screenshot.png

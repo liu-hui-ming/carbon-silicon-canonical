@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 17,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19698.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_大王财经.md": {
+      "sha256": "c6c1315c0bfff73b6e5c9419fd6d8cad751f860e07699c2f379f5e576be6f512",
+      "bytes": 506
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_大王财经_snapshot.png": {
+      "sha256": "80f873951e8be2aae196f69748d34593cf60b1f306c578104e73ad3245d91c4f",
+      "bytes": 1248909
+    }
+  }
+}

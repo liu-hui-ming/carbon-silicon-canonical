@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 15,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2199.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_环球商业产业网.md": {
+      "sha256": "8d86dfd0c2c932993108d0405f78cf2273e992d85e155fe0a1b4bec52841cc6f",
+      "bytes": 345
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_环球商业产业网_snapshot.png": {
+      "sha256": "0d1402280376a065e226701876d5e418f8ac70893352f87168e98aebcb292de4",
+      "bytes": 1935920
+    }
+  }
+}

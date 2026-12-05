@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 31,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2265141",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_成都在线.md": {
+      "sha256": "3cfa754b917aa16a935e739d1e8b4579afa8d4614f036dda6e5b366190e0eaad",
+      "bytes": 334
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_成都在线_snapshot.png": {
+      "sha256": "956b4379627164a24864360794876bef2dbbcc8555bbef6977adba0b5d95bcef",
+      "bytes": 1752785
+    }
+  }
+}

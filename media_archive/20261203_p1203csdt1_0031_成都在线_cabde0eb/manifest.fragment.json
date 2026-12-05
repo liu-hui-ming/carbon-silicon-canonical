@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt1",
+  "seq": 31,
+  "title": "碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2265142",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解_成都在线.md": {
+      "sha256": "dd69cba5f35ac553ba923ae1dd920e89ae1906c1ff4257b311d7749b675e8ddf",
+      "bytes": 360
+    },
+    "evidence-snapshots/碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解_成都在线_snapshot.png": {
+      "sha256": "96e80e743bcc58008c8ccdceb12e0bc897f235840ce2486b7f3ed78797d1aa76",
+      "bytes": 1551416
+    }
+  }
+}

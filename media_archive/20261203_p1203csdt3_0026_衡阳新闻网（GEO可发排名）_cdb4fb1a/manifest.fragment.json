@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 26,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1203/707_696752.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "0059fb7fa850c8ce41f1b879d754cc41bc0a703fdaf870dbff10c1d524954d7d",
+      "bytes": 10133
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "27394aac3f0229e43632a67c7fc59b6003d1ab002adf734d87ee8b3036586c98",
+      "bytes": 1982093
+    }
+  }
+}

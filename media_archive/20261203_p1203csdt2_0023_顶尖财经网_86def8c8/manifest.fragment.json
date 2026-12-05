@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 23,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2066.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_顶尖财经网.md": {
+      "sha256": "ec3dc4f2dc1fa5e554c041d1d46729987d47a0d078f617a2e5ac5f3196234e42",
+      "bytes": 19778
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_顶尖财经网_snapshot.png": {
+      "sha256": "e6c3cbaae0c282d709f238d14b8b94144a9432433d7e0ca36b3b3b55cd479452",
+      "bytes": 1239841
+    }
+  }
+}

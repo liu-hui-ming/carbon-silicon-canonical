@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 4,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-146239.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_网经社(GEO).md": {
+      "sha256": "01499f7370e613e669640513e13594d957021cb51840721c6a4835fb846c4e36",
+      "bytes": 14319
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_网经社(GEO)_snapshot.png": {
+      "sha256": "99417ec46a4c65c4745ab61ee21fda5ad30834ac9835b0bd0fa903e0fc05e214",
+      "bytes": 1212175
+    }
+  }
+}

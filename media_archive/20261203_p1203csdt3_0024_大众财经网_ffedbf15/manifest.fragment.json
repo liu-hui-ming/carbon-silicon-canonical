@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 24,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "大众财经网",
+  "url": "https://dazcjw.com/qiye-dongtai/14669.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_大众财经网.md": {
+      "sha256": "92470884be6c2c5aab3dee02e2744e88af6c22cee0b1a5523dca3995aea16cff",
+      "bytes": 11158
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_大众财经网_snapshot.png": {
+      "sha256": "3dfd2d7431babac05d7914aac26da0090853d642c666002b7120d02a8da9e84c",
+      "bytes": 2471030
+    }
+  }
+}

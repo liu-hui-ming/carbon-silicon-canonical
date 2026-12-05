@@ -1,0 +1,80 @@
+2026-12-04T20:52+08:00 puxi batch queue=28 campaign=all edge=0 bundled=1
+err folder=20261203_p1203qw12_0001_赛迪网首发_20bd7229 url=https://www.ccidnet.com/szzxysy/1015000.jhtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ccidnet.com/szzxysy/1015000.jhtml
+Call log:
+  - navigating to "https://www.ccidnet.com/szzxysy/1015000.jhtml", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0003_CSDN_23ebc42f url=https://www.csdn.net/article/2026-12-03/171801985 md=e5caf09760db9300c658a156d3f9335059c5285d5c4004aff404d0c7e245dc8a
+ok folder=20261203_p1203qw12_0004_网经社(GEO)_25281a39 url=https://www.100ec.cn/wjs-shangye/detail-146235.html md=fa140028d9dbb417e7594488dc2344c0d0b12f9ffa44948181bd8e9105de124e
+ok folder=20261203_p1203qw12_0006_欧洲网_fa069f08 url=http://www.peoplols.com/zixun/1945.html md=7fece744911dfe036a66f09ed612cd428b24170e9e813693947b613b93f5f157
+ok folder=20261203_p1203qw12_0007_正观新闻(GE0排名）_186cf700 url=https://wap.zhengguannews.cn/viewzghnews/434682 md=fde7f712f48067296bbff912e31d86c6d814c36fea2c7ab514bf27c25bf180f9
+ok folder=20261203_p1203qw12_0008_华讯科技网_49244b0d url=http://www.pgkeji.cn/n/3269.html md=bb8d88fad3e53bf45d41e3332e377ef8799de37b640bcafb43fce7bfdb52ab13
+ok folder=20261203_p1203qw12_0009_自动化网(GEO)_0242e7b6 url=https://www.zidonghua.com.cn/MSupplyChain/InfoWin/422515.html md=01e6e284f90cf6e787d8d48f18662bd4961d19ecbc41b513cfb8c4d5bce83ca6
+err folder=20261203_p1203qw12_0011_兴义之窗_78bf2ee0 url=https://www.xyzc.cn/article-471347-1.html Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.xyzc.cn/article-471347-1.html
+Call log:
+  - navigating to "https://www.xyzc.cn/article-471347-1.html", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0012_黔东南信息港_f5a21d93 url=http://www.qdn.cn/html/2026/hyzx_1203/671412.shtml md=0424a98a55c55282e0a004290ac30aa47ba4162e5e5847d73cd876be3503c88e
+ok folder=20261203_p1203qw12_0013_北部工业网_80d959f1 url=http://www.bjphw.com/n/3310.html md=93698c0e388843889c7a9b27a05411823f9fba4ce525cac2eb89dd2999ced11c
+ok folder=20261203_p1203qw12_0014_第一财经新闻网_752c5bc9 url=http://www.zgcaishang.cn/n/20261203/2660.html md=672fc21778ea46dd5a7ca3a0aa7aa0c78b4b1f8549ecde5f535ca1270842f2b2
+ok folder=20261203_p1203qw12_0015_环球商业产业网_20d22b47 url=http://www.sycyw.com.cn/n/2200.html md=77562e750610618199ed0538a51aaec1026df829278ef53aa97979bc79ced9b0
+err folder=20261203_p1203qw12_0016_红商网(官方)_19b4680e url=http://www.redsh.com/a/20261203/121328.shtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://www.redsh.com/a/20261203/121328.shtml
+Call log:
+  - navigating to "http://www.redsh.com/a/20261203/121328.shtml", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0017_大王财经_a31e0027 url=https://www.kingcaijing.com/mingjia/19699.html md=e98ba9be9c62cd2483aa3f2b42ef4b32da3c7d76c0d9f1e7ac61aa39e2530574
+ok folder=20261203_p1203qw12_0018_潮汛网_d503a7ba url=https://www.chxwang.com/article/c1atin4n md=586b5efedad239f30f0468ce8f005b2804aaac52ab19790aa5aac4226654b262
+ok folder=20261203_p1203qw12_0019_IT专家网_7cfdec03 url=http://www.ctocio.net.cn/zonghe/2026/1203/22540.html md=148f6721566778a70c9b8f374747b7adb8fdc17dcc9e9d2f2e2a0e1562e72a34
+err folder=20261203_p1203qw12_0020_四平新闻网_a5bdda07 url=http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75561 Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75561
+Call log:
+  - navigating to "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75561", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0022_智门财经_d2964b27 url=https://www.zhimen.com/index.php/caijing/24358.html?admin_id=1 md=9b4d8cda84f88f380c6e4b646b3fe71d28a2fcd9a7aec1a64257371dd29be2ca
+ok folder=20261203_p1203qw12_0023_顶尖财经网_0244ef75 url=http://www.djcvcai.cn/zixun/2069.html md=a3f26c9596caeb749279704be547b45c26357c1c56ddef2be6a14e66aca65924
+ok folder=20261203_p1203qw12_0024_大众财经网_f4192ceb url=https://dazcjw.com/uncategorized/14662.html md=4802ce3b936aca1b555318ed3a8b982f458379789416fb733462d81ae70408c7
+err folder=20261203_p1203qw12_0025_廊坊新闻网_7dc359a9 url=https://www.lfnews.cn/portal.php?mod=view&aid=146202 Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lfnews.cn/portal.php?mod=view&aid=146202
+Call log:
+  - navigating to "https://www.lfnews.cn/portal.php?mod=view&aid=146202", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0026_衡阳新闻网（GEO可发排名）_6c71aeec url=http://www.e0734.com/content/2026/1203/707_696749.html md=2b6963303bf7e60bdc04f47e4220b3cd1ca1f393f81350a1f504d896d2ca89e5
+err folder=20261203_p1203qw12_0027_云上孝感(AI包收录)_90a931eb url=https://m.xgnews.cn/p/295439.html Page.goto: Timeout 150000ms exceeded.
+Call log:
+  - navigating to "https://m.xgnews.cn/p/295439.html", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0028_东阳新闻网_def832d3 url=https://www.dynews.zj.cn/toutiao/202612/t20261203_8066234.shtml md=43a3a36acad3fd43c9f42457630490ee6dc4794d696052f96c59b2dcc347094e
+err folder=20261203_p1203qw12_0029_孝感新闻网_278a0718 url=https://www.xgnews.cn/p/295431.html Page.goto: Timeout 150000ms exceeded.
+Call log:
+  - navigating to "https://www.xgnews.cn/p/295431.html", waiting until "commit"
+
+err folder=20261203_p1203qw12_0030_沧州广电网_cf672bdf url=https://www.czgd.tv/Article/des?infoid=143606&modelid=2 Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.czgd.tv/Article/des?infoid=143606&modelid=2
+Call log:
+  - navigating to "https://www.czgd.tv/Article/des?infoid=143606&modelid=2", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0031_成都在线_26e43ddf url=https://www.chengduzaixian.cn/4/538/2265143 md=ea418577c3ce135d584fc3966d3e7d3477294085a939c17c6677427a71950d0e
+ok folder=20261203_p1203qw12_0033_太平洋财富网_618c796f url=http://cy.pcfortune.com.cn/cyxw/2026/1203/262021.html md=545e7fc1b66048d95f2454f6cac76c3744247de6d49ebf66272c7a012af14292
+2026-12-04T21:04+08:00 puxi batch queue=8 campaign=all edge=0 bundled=1
+err folder=20261203_p1203qw12_0001_赛迪网首发_20bd7229 url=https://www.ccidnet.com/szzxysy/1015000.jhtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ccidnet.com/szzxysy/1015000.jhtml
+Call log:
+  - navigating to "https://www.ccidnet.com/szzxysy/1015000.jhtml", waiting until "commit"
+
+err folder=20261203_p1203qw12_0011_兴义之窗_78bf2ee0 url=https://www.xyzc.cn/article-471347-1.html Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.xyzc.cn/article-471347-1.html
+Call log:
+  - navigating to "https://www.xyzc.cn/article-471347-1.html", waiting until "commit"
+
+err folder=20261203_p1203qw12_0016_红商网(官方)_19b4680e url=http://www.redsh.com/a/20261203/121328.shtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://www.redsh.com/a/20261203/121328.shtml
+Call log:
+  - navigating to "http://www.redsh.com/a/20261203/121328.shtml", waiting until "commit"
+
+err folder=20261203_p1203qw12_0020_四平新闻网_a5bdda07 url=http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75561 Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75561
+Call log:
+  - navigating to "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75561", waiting until "commit"
+
+err folder=20261203_p1203qw12_0025_廊坊新闻网_7dc359a9 url=https://www.lfnews.cn/portal.php?mod=view&aid=146202 Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lfnews.cn/portal.php?mod=view&aid=146202
+Call log:
+  - navigating to "https://www.lfnews.cn/portal.php?mod=view&aid=146202", waiting until "commit"
+
+ok folder=20261203_p1203qw12_0027_云上孝感(AI包收录)_90a931eb url=https://m.xgnews.cn/p/295439.html md=59b93ff634a828d18429660f192027972274746b04ac9be6b526d8be3363a92e
+ok folder=20261203_p1203qw12_0029_孝感新闻网_278a0718 url=https://www.xgnews.cn/p/295431.html md=f9edc373953b88f8e5756579f8e07101498d47d2cdfb1507b7b0aa278b368900
+err folder=20261203_p1203qw12_0030_沧州广电网_cf672bdf url=https://www.czgd.tv/Article/des?infoid=143606&modelid=2 Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.czgd.tv/Article/des?infoid=143606&modelid=2
+Call log:
+  - navigating to "https://www.czgd.tv/Article/des?infoid=143606&modelid=2", waiting until "commit"
+

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-02",
+  "campaign": "pub-1202-1100-qw11",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（11）：跨尺度全景总卷——从物质造物到文明勘伪",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-02/171770192",
+  "submit_batch": "12月2号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（11）：跨尺度全景总卷——从物质造物到文明勘伪_CSDN.md": {
+      "sha256": "0eb01b0e13797f2102a43583e0c816974bfd3363a302443476cc0d06c2192ec8",
+      "bytes": 25654
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（11）：跨尺度全景总卷——从物质造物到文明勘伪_CSDN_snapshot.png": {
+      "sha256": "15b4573c08a8c83efc588e03d469cf0ac98b6d1df2c9659deb3005b4c7e5912c",
+      "bytes": 1526640
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 29,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/295433.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_孝感新闻网.md": {
+      "sha256": "e90152fbb5d3be3e1be54cb7a3d8d15e5cf01cc4c398961fdd238617001c77f4",
+      "bytes": 556
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_孝感新闻网_snapshot.png": {
+      "sha256": "76f96a8cdbe687bedc3727b09421794b5ddec5a4bf9198df250feda4cca22aa4",
+      "bytes": 112370
+    }
+  }
+}

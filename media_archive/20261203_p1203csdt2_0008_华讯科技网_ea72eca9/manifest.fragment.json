@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 8,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "华讯科技网",
+  "url": "http://www.pgkeji.cn/n/3267.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_华讯科技网.md": {
+      "sha256": "7e50f149170132a4d5baefce3a3a1d0ba5a0a6c515a655168535f2d4ff027693",
+      "bytes": 372
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_华讯科技网_snapshot.png": {
+      "sha256": "4dd9e21f9a3493393cb6cbcad1decdf7a34be6bc166d36cd39366364d1403f0f",
+      "bytes": 1335291
+    }
+  }
+}

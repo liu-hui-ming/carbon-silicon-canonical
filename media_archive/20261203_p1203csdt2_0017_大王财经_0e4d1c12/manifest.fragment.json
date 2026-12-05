@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 17,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19700.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_大王财经.md": {
+      "sha256": "9b3284261be3cb722d567dba13f0b15527ee41a1b74829ce9391d092b63d02b0",
+      "bytes": 494
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_大王财经_snapshot.png": {
+      "sha256": "1fea7585b231023595d6fa89ba8814d1b5d6b7e5b20ae734aef66f517238205f",
+      "bytes": 1413301
+    }
+  }
+}

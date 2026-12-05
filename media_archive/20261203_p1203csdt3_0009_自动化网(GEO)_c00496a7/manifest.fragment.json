@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 9,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/422512.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_自动化网(GEO).md": {
+      "sha256": "a242b81a1de35a574b0bfacf4f9d2844e79de9d49fb57ace32706953207c9d0e",
+      "bytes": 14691
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_自动化网(GEO)_snapshot.png": {
+      "sha256": "9dc2d87375f6d874c2703802a24b6107df7dba850cada30cc3431cc8e3e4dc3d",
+      "bytes": 1955395
+    }
+  }
+}

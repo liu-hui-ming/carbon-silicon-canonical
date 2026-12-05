@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 7,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/434680",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_正观新闻(GE0排名）.md": {
+      "sha256": "5f3c17f88c7fc248124f6915059f6b81f0b9d242bb74aeb7c8b069d1c2ee1d22",
+      "bytes": 17319
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "0208de612c54f7a45fa865364356b754d8cae7450c731cb6bcfe869e898963e1",
+      "bytes": 1010901
+    }
+  }
+}

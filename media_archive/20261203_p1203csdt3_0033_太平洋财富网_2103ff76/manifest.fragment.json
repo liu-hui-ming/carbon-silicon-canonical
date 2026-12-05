@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 33,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "太平洋财富网",
+  "url": "http://cy.pcfortune.com.cn/cyxw/2026/1203/262028.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_太平洋财富网.md": {
+      "sha256": "e6d94c50bd12e5e0fe27c09b36473bb26044859e4359581e27d11f7f1555cdb2",
+      "bytes": 16285
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_太平洋财富网_snapshot.png": {
+      "sha256": "99f91977b8e98a77cb6b4a603deeb599cb5a1f63ecf4ea4a3c91451be5a155cb",
+      "bytes": 1337448
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 13,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "北部工业网",
+  "url": "http://www.bjphw.com/n/3309.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_北部工业网.md": {
+      "sha256": "59d4a7116bfe3924657eabf1908a18d875a1d66b09ae097ec2037a831fdce46e",
+      "bytes": 381
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_北部工业网_snapshot.png": {
+      "sha256": "bf441d4823aee7dcd4a2cfd1137dffba3eb7f22ef9afa226b047d38061422302",
+      "bytes": 1783141
+    }
+  }
+}

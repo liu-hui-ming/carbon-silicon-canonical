@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt1",
+  "seq": 6,
+  "title": "碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1944.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解_欧洲网.md": {
+      "sha256": "35ca993d3516d64ea821e3101440680154bf6911e736175ec7c8e80f919fea5b",
+      "bytes": 13244
+    },
+    "evidence-snapshots/碳硅道统1｜三维实证观察与碳硅理论解释：2026年末具身智能全域撞墙统一解_欧洲网_snapshot.png": {
+      "sha256": "d502a1661b737fd9395d4100cab4fa65e165a2796373834375c7a1085c2ab145",
+      "bytes": 1609672
+    }
+  }
+}

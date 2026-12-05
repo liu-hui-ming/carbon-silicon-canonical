@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 26,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1203/707_696751.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "4b70006de278f9fd6c1fcc8b912e58faff7c665295468ff8e0223741e73fe2be",
+      "bytes": 18492
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "e2c7149fdcbfa8a5412bb193aab448c20838c9c8f7e8eab62a60864325ab2799",
+      "bytes": 2060535
+    }
+  }
+}

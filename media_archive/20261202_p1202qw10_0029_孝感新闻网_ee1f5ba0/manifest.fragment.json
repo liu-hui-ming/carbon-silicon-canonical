@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-02",
+  "campaign": "pub-1202-1100-qw10",
+  "seq": 29,
+  "title": "碳硅道统｜全维推演（10）‑超原子·物质范式九维全景总卷",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/295357.html",
+  "submit_batch": "12月2号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（10）‑超原子·物质范式九维全景总卷_孝感新闻网.md": {
+      "sha256": "c7e3e1e508dcd2bd6844976e363eeaaa6daa23a1f1e66dce83513a945c8609b2",
+      "bytes": 560
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（10）‑超原子·物质范式九维全景总卷_孝感新闻网_snapshot.png": {
+      "sha256": "661843818ddbe2de8428a66d981b6e96a14ef383ec82923246feb6c6708ad1fc",
+      "bytes": 120289
+    }
+  }
+}

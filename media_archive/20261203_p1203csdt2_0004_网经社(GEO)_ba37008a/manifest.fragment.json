@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 4,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-146237.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_网经社(GEO).md": {
+      "sha256": "46dc5099a041922ffcac16a1f37b150ba548ff7905114e78d8c0ac0868866d44",
+      "bytes": 21452
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_网经社(GEO)_snapshot.png": {
+      "sha256": "71cb311974018cc2f52d5d8d69fddef412dc1853a80f8b67876fc3609cce0583",
+      "bytes": 1034384
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 15,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2198.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_环球商业产业网.md": {
+      "sha256": "f835aa9c34595593476bb847afff1e3e2ced979b1c410a3cabcb6f2079a3fdb0",
+      "bytes": 333
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_环球商业产业网_snapshot.png": {
+      "sha256": "7fa78559d528a61271b56708ee316f065685390b3c702b1f4bd450cedffe523d",
+      "bytes": 1440296
+    }
+  }
+}

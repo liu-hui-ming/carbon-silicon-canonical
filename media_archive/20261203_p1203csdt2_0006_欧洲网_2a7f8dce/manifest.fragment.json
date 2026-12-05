@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 6,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1942.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_欧洲网.md": {
+      "sha256": "89d8b427a818de20bf3664ff556743598a7567f2fbdf63801f0d685e5caef616",
+      "bytes": 16588
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_欧洲网_snapshot.png": {
+      "sha256": "35890a9f9beac8cb3515171122d21826fb8bd1bbf72c7c633fb365b70a047be8",
+      "bytes": 1385158
+    }
+  }
+}

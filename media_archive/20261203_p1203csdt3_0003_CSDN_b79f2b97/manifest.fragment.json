@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 3,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-03/171802275",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_CSDN.md": {
+      "sha256": "34a68d4b86c517751c2faa9742176c65efe02973341a392ecd541f7fde608bed",
+      "bytes": 12387
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_CSDN_snapshot.png": {
+      "sha256": "7a1486594947351e16500aa757ecafee72d1cadf070032ec8c5b5e7217823877",
+      "bytes": 1049470
+    }
+  }
+}

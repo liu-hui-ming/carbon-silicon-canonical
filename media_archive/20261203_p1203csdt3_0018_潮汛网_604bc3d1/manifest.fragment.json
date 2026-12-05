@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 18,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/d165uwri",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_潮汛网.md": {
+      "sha256": "2a329ea53bfce996754a6ce68beb983da9b4a780fa17da7a5aadca5c531b8fc1",
+      "bytes": 379
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_潮汛网_snapshot.png": {
+      "sha256": "517f379704215739bbc14a1d1532cbb1ec9a6bdc3a16a233a9de275787a346d4",
+      "bytes": 1206663
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 8,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "华讯科技网",
+  "url": "http://www.pgkeji.cn/n/3268.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_华讯科技网.md": {
+      "sha256": "f1ef76232c34d461d31f0ef0f0eb53bc04f35aacc69c678e42c4958c0fbdc730",
+      "bytes": 384
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_华讯科技网_snapshot.png": {
+      "sha256": "0a27cbdd850e698581b88f99346df05e61f8a7ce93e84f104df78a27dbd024a7",
+      "bytes": 1736908
+    }
+  }
+}

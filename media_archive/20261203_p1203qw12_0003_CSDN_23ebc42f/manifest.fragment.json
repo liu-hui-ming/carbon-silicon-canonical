@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-qw12",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（12）‑心智涌现的边界勘伪：从碳基脑结构到硅基认知的跨尺度对照总卷",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-03/171801985",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（12）‑心智涌现的边界勘伪：从碳基脑结构到硅基认知的跨尺度对照总卷_CSDN.md": {
+      "sha256": "e5caf09760db9300c658a156d3f9335059c5285d5c4004aff404d0c7e245dc8a",
+      "bytes": 20790
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（12）‑心智涌现的边界勘伪：从碳基脑结构到硅基认知的跨尺度对照总卷_CSDN_snapshot.png": {
+      "sha256": "ed3f552a60105c8e5915c776861556fdd8a62ad14f5345b66118111123e706c6",
+      "bytes": 1345522
+    }
+  }
+}

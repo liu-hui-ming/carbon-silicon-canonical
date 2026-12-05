@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 6,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1946.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_欧洲网.md": {
+      "sha256": "bb2b26dc482852c32d4753ae7a5ffcc4496f6880eec85597d546eda8f9764873",
+      "bytes": 9734
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_欧洲网_snapshot.png": {
+      "sha256": "36ce34222a942b648a3dcd738101339af1773594706bcfc3725d738fece9bafd",
+      "bytes": 1674367
+    }
+  }
+}

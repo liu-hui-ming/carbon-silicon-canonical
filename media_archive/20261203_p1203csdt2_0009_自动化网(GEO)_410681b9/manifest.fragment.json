@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt2",
+  "seq": 9,
+  "title": "碳硅道统2｜AI领域十大争议命题的三维框架勘析",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/422513.html",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统2｜AI领域十大争议命题的三维框架勘析_自动化网(GEO).md": {
+      "sha256": "d300c8264b95ae0b0de7b1e624b4f325cfc5cf0748498c9167d7e1cb3cb4f591",
+      "bytes": 23131
+    },
+    "evidence-snapshots/碳硅道统2｜AI领域十大争议命题的三维框架勘析_自动化网(GEO)_snapshot.png": {
+      "sha256": "ad1de920a948fd0af9f4e69d61247b580389aa1182a10f5a556719bcb0a6ae33",
+      "bytes": 1616838
+    }
+  }
+}

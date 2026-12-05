@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-1100-csdt3",
+  "seq": 25,
+  "title": "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式",
+  "media": "廊坊新闻网",
+  "url": "https://www.lfnews.cn/portal.php?mod=view&aid=146201",
+  "submit_batch": "12月3号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_qw10_csdt3_20261205",
+  "files": {
+    "碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_廊坊新闻网.md": {
+      "sha256": "58984e62aac18f573822c7c1017a5b21a3acca671561607818e6675ac9769ba0",
+      "bytes": 13373
+    },
+    "evidence-snapshots/碳硅道统3｜碳硅协同工程宪章：道术边界下的AI落地范式_廊坊新闻网_snapshot.png": {
+      "sha256": "bf46c25bee8ddeb8297bca092ced48b02dd4428416e8ec35b5c9f6b0898ed2cf",
+      "bytes": 1863482
+    }
+  }
+}
