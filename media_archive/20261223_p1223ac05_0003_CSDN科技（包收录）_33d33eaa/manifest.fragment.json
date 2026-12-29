@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 3,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "CSDN科技（包收录）",
+  "url": "https://blog.csdn.net/2601_96569777/article/details/172951367",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_CSDN科技（包收录）.md": {
+      "sha256": "2021410a860874571a0709810d5ed0a5b8f9dbf402fb72b666d87cd18968093c",
+      "bytes": 398
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_CSDN科技（包收录）_snapshot.png": {
+      "sha256": "ea860ea841931de7e7606111a5ad5b99aa8e6cb91750e7cde423bf875d95bf0a",
+      "bytes": 79497
+    }
+  }
+}

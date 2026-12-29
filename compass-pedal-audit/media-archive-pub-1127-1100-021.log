@@ -1,0 +1,43 @@
+2026-11-30T23:17+08:00 puxi batch queue=28 campaign=pub-1127-1100-021 edge=0 bundled=1
+err folder=20261127_p1127021_0001_赛迪网首发_42a36e20 url=https://www.ccidnet.com/wltxyaq/94129.jhtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ccidnet.com/wltxyaq/94129.jhtml
+Call log:
+  - navigating to "https://www.ccidnet.com/wltxyaq/94129.jhtml", waiting until "commit"
+
+ok folder=20261127_p1127021_0002_芯通社_e5a57287 url=https://www.semiwebs.com/11497.html md=9fd7ab6a00f2f8f7d3705c11feaf1de390fe8336afd752d9e59711229439fd68
+ok folder=20261127_p1127021_0004_网经社(GEO)_f4a70dc8 url=https://www.100ec.cn/wjs-shangye/detail-130612.html md=a277baf14f04786c1921830f5e6a95122fa06edef2bbf8dfcc4ce353d5adc926
+ok folder=20261127_p1127021_0005_太平洋财富网_8848e509 url=http://cy.pcfortune.com.cn/cyxw/2026/1127/261225.html md=1c5d959baeb740b3d7148ff8174d7500f366fd35ceb067199da15601e59a2bff
+ok folder=20261127_p1127021_0006_欧洲网_d2fb232a url=http://www.peoplols.com/zixun/1930.html md=646030f64adef09b7d4789dc696bca5feee659d4a1a809305cc92071082ca646
+ok folder=20261127_p1127021_0007_正观新闻(GE0排名）_0e809ff3 url=https://wap.zhengguannews.cn/viewzghnews/433769 md=a5f28b57735bc2cc030435a91adacafde9b000984c12a4b37cfb541f604b3b51
+ok folder=20261127_p1127021_0008_华讯科技网_091d1eae url=http://www.pgkeji.cn/n/3257.html md=7d59723b153010f52c898128ac37f5c33c791d38036ec55924710a795586ad54
+ok folder=20261127_p1127021_0009_自动化网(GEO)_f4147f2c url=https://www.zidonghua.com.cn/MSupplyChain/InfoWin/416995.html md=f798a3d2a7ad25321b1d3c10875081848814d8d6255ddc6ede664c8d61ddaf52
+ok folder=20261127_p1127021_0011_兴义之窗_77d0a888 url=https://www.xyzc.cn/article-471194-1.html md=f34c3f20e91cb3d0bd986b195a443020db9f1afd9e93847d7abc4c098f686fab
+ok folder=20261127_p1127021_0012_黔东南信息港_5732ce0f url=http://www.qdn.cn/html/2026/hyzx_1127/660201.shtml md=7f60a9895537a4b19ce7be32b827228fe68d792a3eab6677505043f2229a23e3
+ok folder=20261127_p1127021_0013_北部工业网_38c00ce1 url=http://www.bjphw.com/n/3299.html md=e845b0fc2106d27c8ab899bbde4c2915352c9c31fd47b7c717dc4600697dd785
+ok folder=20261127_p1127021_0014_第一财经新闻网_694f175e url=http://www.zgcaishang.cn/n/20261127/2627.html md=539547a954ec411a8a0a01fa6cc4022f69b6963af95e70263f07dbcd9ac0a65f
+ok folder=20261127_p1127021_0015_环球商业产业网_64f9562e url=http://www.sycyw.com.cn/n/2189.html md=35dff45dfc011a09f2d5632c84507080777e7136177a7e0d87d965ab839a0fa4
+err folder=20261127_p1127021_0016_红商网(官方)_ebd82c48 url=http://www.redsh.com/ppnews/20261127/113726.shtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://www.redsh.com/ppnews/20261127/113726.shtml
+Call log:
+  - navigating to "http://www.redsh.com/ppnews/20261127/113726.shtml", waiting until "commit"
+
+ok folder=20261127_p1127021_0017_大王财经_f1ee1694 url=https://www.kingcaijing.com/mingjia/19669.html md=26ffd6daa4646c3fb7996d86b3f320abfbbb7939a55d46cb29bb6fa969037c6a
+ok folder=20261127_p1127021_0018_潮汛网_d924e077 url=https://www.chxwang.com/article/wugoshh md=52b06c59f97e7ed5c17486984db110021d6b7a6fae2e2e2875e693d7f47f077e
+ok folder=20261127_p1127021_0019_IT专家网_173b6d9b url=http://www.ctocio.net.cn/zonghe/2026/1127/22151.html md=d2f524c70e0abdc15860f52519bc85b40ad34e765267d0ca5c95c68dee1c06c8
+ok folder=20261127_p1127021_0020_成都在线_9ddfd9c4 url=https://www.chengduzaixian.cn/4/538/2264229 md=6f2ad8f79b48b4b224ede2ce6382450c0d41c49907efd2bb8211fca062ee4f12
+ok folder=20261127_p1127021_0021_二三里客户端_1315b856 url=https://www.ersanli.cn/longtext/detail.html?feedId=226520829883166&type=6&appId=1&type=11 md=55aac792e3f99b73741aaaf8000ac4c8491c57dc8ae81810a609abdec995c957
+ok folder=20261127_p1127021_0022_智门财经_038664d6 url=https://www.zhimen.com/index.php/caijing/24336.html?admin_id=1 md=9d9bea095c5fd6a5178d9c18da2826f30e025eea991e4e021650779e56e69ed0
+ok folder=20261127_p1127021_0023_顶尖财经网_e44ae108 url=http://www.djcvcai.cn/zixun/2049.html md=1fd0a638e92361caa94a49825a6865f11af5c04b60337010057fe1635457f6dd
+ok folder=20261127_p1127021_0024_大众财经网_d438583e url=https://dazcjw.com/uncategorized/14096.html md=dfb1c91b6717b3f99f5bab6c0e09632760bc083555179745de787cd9c02fe85b
+ok folder=20261127_p1127021_0026_衡阳新闻网（GEO可发排名）_fc97d99c url=http://www.e0734.com/content/2026/1127/707_694727.html md=9a7f948d0837b28872e0239dafea62c722b9e45558ae5c48019499d09095013b
+ok folder=20261127_p1127021_0027_云上孝感(AI包收录)_4a59715a url=https://m.xgnews.cn/p/294920.html md=06ee52893facc4c0b35e5c757938dcbbb30c4f503f8b3196d53857c0c3cf0965
+ok folder=20261127_p1127021_0028_东阳新闻网_86e712e4 url=https://www.dynews.zj.cn/toutiao/202611/t20261130_7861180.shtml md=3ff8f7446af09afb08de1071c1f7a2784402fb50bd16d45d7b35d645f1a3b7a4
+ok folder=20261127_p1127021_0029_孝感新闻网_ea6efc1a url=https://www.xgnews.cn/p/294906.html md=74b2c889e0e7a894d7b9bb37e969d736f8eab51a89afcb146ae79a3a178419dd
+err folder=20261127_p1127021_0030_沧州广电网_483f0e7c url=https://www.czgd.tv/Article/des?infoid=143498&modelid=2 Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.czgd.tv/Article/des?infoid=143498&modelid=2
+Call log:
+  - navigating to "https://www.czgd.tv/Article/des?infoid=143498&modelid=2", waiting until "commit"
+
+ok folder=20261127_p1127021_0031_中国机器人网_12e94be9 url=https://www.robot-china.com/news/202611/27/97586.html md=2d58bae03ec15a1ecf45fcbed68f54d2e6ba478fef4278bbb97fc50df26f8bf8
+2026-12-01T22:25+08:00 puxi batch queue=1 campaign=pub-1127-1100-021 edge=0 bundled=1
+err folder=20261127_p1127021_0030_沧州广电网_776ab2f0 url=https://www.czgd.tv/Article/des?infoid=143500&modelid=2 Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.czgd.tv/Article/des?infoid=143500&modelid=2
+Call log:
+  - navigating to "https://www.czgd.tv/Article/des?infoid=143500&modelid=2", waiting until "commit"
+

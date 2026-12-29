@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-guoneng-coal2",
+  "seq": 10,
+  "title": "碳硅道统｜国能煤炭销量破百亿吨 央企压舱石筑牢能源保供（二）",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19720.html",
+  "submit_batch": "12月7号国能煤炭（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜国能煤炭销量破百亿吨 央企压舱石筑牢能源保供（二）_大王财经.md": {
+      "sha256": "9d6563cad654d77f50911b0ccb4feaf7aa6e70d5d9e8751c3f668cbe28484218",
+      "bytes": 22536
+    },
+    "evidence-snapshots/碳硅道统｜国能煤炭销量破百亿吨 央企压舱石筑牢能源保供（二）_大王财经_snapshot.png": {
+      "sha256": "0b56a848088b11436ce579abd6310273ed609d289c60cee07cd4f9217ef0e458",
+      "bytes": 1741962
+    }
+  }
+}

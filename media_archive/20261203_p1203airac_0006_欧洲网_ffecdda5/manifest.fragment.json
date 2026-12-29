@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-case",
+  "seq": 6,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1951.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_欧洲网.md": {
+      "sha256": "0f3465e858121fc511d8abda5122870db6e02e33f25c4903cdec3d64caf91646",
+      "bytes": 8035
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_欧洲网_snapshot.png": {
+      "sha256": "0dd1ad10a4296d96222b3a041f4f5018ffb56ff075d06367f3299c6a8451bb7f",
+      "bytes": 1296532
+    }
+  }
+}

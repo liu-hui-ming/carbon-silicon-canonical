@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 32,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2267411",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_成都在线.md": {
+      "sha256": "356ee8647cb09a63bd35d36e17c7e236246bf6e0f322ca11a5051f1cf4257c3d",
+      "bytes": 338
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_成都在线_snapshot.png": {
+      "sha256": "de3362bc1ffa898d6c5ce0df046421ddb909276da4c16d1efc1f2da129e1f1ad",
+      "bytes": 1660549
+    }
+  }
+}

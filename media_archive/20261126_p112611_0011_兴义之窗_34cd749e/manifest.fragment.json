@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 11,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "兴义之窗",
+  "url": "https://www.xyzc.cn/article-471144-1.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_兴义之窗.md": {
+      "sha256": "b98e52e13a0351745303c70cbf848edddee713d2cc206a071c58676e02e8f32b",
+      "bytes": 504
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_兴义之窗_snapshot.png": {
+      "sha256": "d2523591e158c76a64ae14ea28084121736dcfdd6b6f19c78ad4da9c5fa4dfb4",
+      "bytes": 129575
+    }
+  }
+}

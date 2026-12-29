@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 17,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19744.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_大王财经.md": {
+      "sha256": "6d57c06abdab4e09296b66d5f106f0c06c48010c3e227e72f4762d76cecae7c5",
+      "bytes": 25995
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_大王财经_snapshot.png": {
+      "sha256": "08801ac94deda0ad09eab19b83338eec902ddd700daad171dbef60f7fd9841d0",
+      "bytes": 1645005
+    }
+  }
+}

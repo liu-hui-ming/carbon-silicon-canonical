@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 34,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/26/97568.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_中国机器人网.md": {
+      "sha256": "c09d3b2133e1aeab333a31f7fa5fc15bd8c6497f60d8d3947e767cd931cf8fde",
+      "bytes": 10632
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_中国机器人网_snapshot.png": {
+      "sha256": "8a8ede3db607ee749b0269ca152a3cdfde35cd88c032c6490950c569c58551fc",
+      "bytes": 1740901
+    }
+  }
+}

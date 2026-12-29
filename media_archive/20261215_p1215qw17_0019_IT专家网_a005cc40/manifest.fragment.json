@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1215/23329.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_IT专家网.md": {
+      "sha256": "993ae5cdc368a4079b8f1d181dd45d80c3b39474f5e97f870cd86cf607d755fe",
+      "bytes": 28654
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_IT专家网_snapshot.png": {
+      "sha256": "707df3957727cc107ca67241637763f99dc90209d41f441d80d710a056052efc",
+      "bytes": 1446726
+    }
+  }
+}

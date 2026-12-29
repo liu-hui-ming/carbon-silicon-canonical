@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 7,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/433539",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_正观新闻(GE0排名）.md": {
+      "sha256": "89a8c457626829b32f8461a8774bdc9265d1bafd231305a046142778d6412723",
+      "bytes": 3844
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "a7ec0fa1badabfa6c67596dc33d7268dd5446c02867efe63b73555eede3dfbac",
+      "bytes": 648543
+    }
+  }
+}

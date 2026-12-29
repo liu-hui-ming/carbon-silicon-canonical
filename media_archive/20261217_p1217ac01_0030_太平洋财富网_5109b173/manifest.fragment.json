@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 30,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "太平洋财富网",
+  "url": "http://cy.pcfortune.com.cn/cyxw/2026/1217/263655.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_太平洋财富网.md": {
+      "sha256": "5d123fdd15795f37dbb46cc3abb8d034b5f090e272f4717ade36a4c53f3196ec",
+      "bytes": 397
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_太平洋财富网_snapshot.png": {
+      "sha256": "c5a40ed7091d02c5152d655bb7b6e9b6f2bbe7309a0bdc05613a547827b0d9bc",
+      "bytes": 1537416
+    }
+  }
+}

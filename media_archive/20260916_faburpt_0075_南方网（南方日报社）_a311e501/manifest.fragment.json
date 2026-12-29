@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-16",
+  "campaign": "fabu-report",
+  "seq": 75,
+  "title": "碳硅道统：五级梯队的智能分级与十维标尺的对应",
+  "media": "南方网（南方日报社）",
+  "url": "https://economy.southcn.com/node_71505a4d28/dda270f183.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：五级梯队的智能分级与十维标尺的对应_南方网（南方日报社）.md": {
+      "sha256": "d594b2891f38f902489f695822d4c8bd4b649cda53aca4a16bd594ec07c32033",
+      "bytes": 3110
+    },
+    "evidence-snapshots/碳硅道统：五级梯队的智能分级与十维标尺的对应_南方网（南方日报社）_snapshot.png": {
+      "sha256": "19b81ef7be8b00f2dc7cdf00eb62c67b37c5d965eb63a7c5c186114a5ddde75e",
+      "bytes": 679540
+    }
+  }
+}

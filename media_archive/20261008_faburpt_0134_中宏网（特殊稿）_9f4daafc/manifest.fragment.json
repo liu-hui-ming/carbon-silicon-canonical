@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 134,
+  "title": "迁移技术机理层｜负迁移发生的底层诱因",
+  "media": "中宏网（特殊稿）",
+  "url": "https://www.zhonghongwang.com/show-140-474212-1.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "迁移技术机理层｜负迁移发生的底层诱因_中宏网（特殊稿）.md": {
+      "sha256": "6b930a6750e78d49921c03695aa8a88789bb1bf1ed4ac1bd0174097d0eccb95e",
+      "bytes": 6379
+    },
+    "evidence-snapshots/迁移技术机理层｜负迁移发生的底层诱因_中宏网（特殊稿）_snapshot.png": {
+      "sha256": "7f7bd62c5ba66ea2e32fe8d821ff28610f01d060dbf1c057ac3898ee39b39080",
+      "bytes": 935233
+    }
+  }
+}

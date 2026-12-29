@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 29,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/294767.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_孝感新闻网.md": {
+      "sha256": "d1b1477508940199f177a831cec59242bc7d24a803b643f687ff71c6a376df13",
+      "bytes": 382
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_孝感新闻网_snapshot.png": {
+      "sha256": "686c08d7398f937263c3ba0ab4b7202fe9fb38947954a6e99ef5643993131182",
+      "bytes": 131864
+    }
+  }
+}

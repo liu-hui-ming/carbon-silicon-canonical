@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-uber-az-case",
+  "seq": 18,
+  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/xk1tq09",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”_潮汛网.md": {
+      "sha256": "12dd9ff7319695ab88e1b0e825d526b47927c3ef0c09cddb29515cf39f7adb92",
+      "bytes": 7123
+    },
+    "evidence-snapshots/碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”_潮汛网_snapshot.png": {
+      "sha256": "be811bf04cec549487c49ac8da9a40b131aeb0dfe3a0d92273e18dba14dc4108",
+      "bytes": 867550
+    }
+  }
+}

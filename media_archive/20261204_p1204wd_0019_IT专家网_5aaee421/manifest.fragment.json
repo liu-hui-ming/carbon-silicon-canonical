@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-workday",
+  "seq": 19,
+  "title": "碳硅道统｜Mobley v. Workday：当算法成为“隐形雇主”，谁来为歧视买单？",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1204/22622.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Mobley v. Workday：当算法成为“隐形雇主”，谁来为歧视买单？_IT专家网.md": {
+      "sha256": "3aeb3cfbd930ffa320ec24e6d85b2e1f47598c7167be87c51b54f30c583dee2e",
+      "bytes": 19755
+    },
+    "evidence-snapshots/碳硅道统｜Mobley v. Workday：当算法成为“隐形雇主”，谁来为歧视买单？_IT专家网_snapshot.png": {
+      "sha256": "c24d27eae7c17cdb8fd8471d1216152f7a414033fc5e7c395d7084d1f4957cf3",
+      "bytes": 1512173
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 9,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/440253.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_自动化网(GEO).md": {
+      "sha256": "6ff7166ee87027fd159c286971f666582ac6985ce464af522ac7ccf4e5918f38",
+      "bytes": 52597
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_自动化网(GEO)_snapshot.png": {
+      "sha256": "927eca49e8a16c55da5fdda84b2be0e8ada46503dd4a51aff46ae90a0c4b2f3a",
+      "bytes": 2000604
+    }
+  }
+}

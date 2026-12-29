@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1218-media-ep",
+  "seq": 3,
+  "title": "国内机器人供应链制造能力快速成熟",
+  "media": "央广网转载",
+  "url": "https://www.cnr.cn/shanghai/shzx/zq/20261217/t20261217_527907512.shtml",
+  "submit_batch": "12-16/17 单稿EP · 算力电力 + 人形机器人 + 供应链",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "国内机器人供应链制造能力快速成熟_央广网转载.md": {
+      "sha256": "f5e16477f7a79c9e96d387703f1195a2c86111859c83b82e540575ab9b7e75b5",
+      "bytes": 3086
+    },
+    "evidence-snapshots/国内机器人供应链制造能力快速成熟_央广网转载_snapshot.png": {
+      "sha256": "c0fb245037e6f986c66457f9fcd8a045564efb34ef741fc27bc9c037b98717c1",
+      "bytes": 1401492
+    }
+  }
+}

@@ -1,0 +1,32 @@
+2026-12-29T22:07+08:00 puxi batch queue=23 campaign=pub-1228-green-lights edge=0 bundled=1
+ok folder=20261228_p1228grn_0002_千龙网新闻(千龙网中国)_686e7708 url=https://china.qianlong.com/2026/1228/8768597.shtml md=c8f4c23ae1036a355d1217cf806ae41fa9b1a5160b469873fdc7a656ea75136a
+ok folder=20261228_p1228grn_0003_周口网（白名单）_6722c766 url=http://www.zkxww.com/news/zhzx/2026-12-28/24999.html md=21dbf4f134147e41bd307aa3c8a24ed6a97fc25712c98a92113cad5b9c7b7080
+ok folder=20261228_p1228grn_0004_大智慧(环证网)_48bccc7b url=https://share.dzh.com.cn/HxMsg/index.php?DZHSPECIAL=265&postId=6b31e732a4988c0b5774ed62 md=b0339a87fecb5151128a56b394d43f28c6eb9b19f16b53b853db16ac707def51
+ok folder=20261228_p1228grn_0005_财经观察网_5f463db9 url=http://cjgc.chine-ioe.cn/tzlc/202612/28105.html md=82a8c3c0300cbc22e3bef7712657c3f210357dfab0bf4628b28969b2d1110c10
+ok folder=20261228_p1228grn_0006_中国经济新闻网_94b65d4f url=https://www.cet.com.cn/cms/show-10690570.html md=57c3ce94d016e8a7c36e8f547bdb8ca4dc94a9a267fe9d95fa0902a2acc95ec0
+ok folder=20261228_p1228grn_0007_中国周刊网_b4cb3396 url=http://www.chinaweekly.cn/html/sxzonghe/101932.html md=469cd70cdbef85df567943f8fd3957153c0c413eebe85b34bbafcdcf1aa91034
+ok folder=20261228_p1228grn_0010_衡阳新闻网（GEO可发排名）_acf4d14c url=http://www.e0734.com/content/2026/1228/707_713061.html md=0a13a6d7fda54e6f1e882279116c4075e1212009a06c283dbb267cf2e6df34a3
+ok folder=20261228_p1228grn_0011_舜网_4d20f12c url=https://news.e23.cn/caijing/2026-12-28/2026C2800239.html md=943f61c51226c269e00d1b742ac361a0af6a1a74e3a33b853fc06b93d2e6524e
+ok folder=20261228_p1228grn_0013_中国改革网_a787e0cd url=http://www.cfgw.net.cn/xb/content/2026-12/28/content_25243081.html md=b9cdada9d2268a8d8af210ff025fd3741f2f3cc0939a350de894f790e3273c08
+ok folder=20261228_p1228grn_0014_东方网_521ea7b9 url=https://qiye.eastday.com/n27/20261228/b9b4362aa91a4f0e9c8c4a839f341a9e.html md=089f7b45dde91949cae3c5517fdd3d760c3b8b5d15093f7953719f8c05a69bb5
+ok folder=20261228_p1228grn_0015_潮汛网_cfc325c5 url=https://www.chxwang.com/article/jmjqaxh md=6f926275cac23560aef46170c24b7e21652f0790304a560eb8a262c6567cbb45
+ok folder=20261228_p1228grn_0016_IT专家网_e39b503e url=http://www.ctocio.net.cn/zonghe/2026/1228/24026.html md=3f9d5a870b5e3595e573e2551ef8a3e819d58ba5acdd90752c748b94bc6e8b2b
+ok folder=20261228_p1228grn_0017_至顶网_28cd6e3e url=https://www.zhiding.cn/cooperation/2026/1228/3211575.shtml md=8d06c41d32aa6d702fe453de06a52f8c98815cc8d4dd5f189e1d37da2653a11a
+ok folder=20261228_p1228grn_0018_欧洲网_46c0eecc url=http://www.peoplols.com/zixun/1972.html md=452c38ecce38567e333291c8af66ab7a1b3d41172819ace18dfa24022d3245b1
+ok folder=20261228_p1228grn_0019_36氪（百家号）_c5098363 url=https://baijiahao.baidu.com/s?id=1885793166020767480 md=8da99a0dbe1d1fec124f18a09fed14a874e3630443f6877c17db82dc5c3a3a00
+ok folder=20261228_p1228grn_0020_鲁网首发_ac511583 url=https://xx.sdnews.com.cn/xx/202612/t20261228_5357646.htm md=e1fa23ab11daf6260079fc5c4be205336c3998e60e4090255e1817322dc09e8d
+err folder=20261228_p1228grn_0023_人工智能日报_f0fec4c4 url=https://www.rgznrb.com/ai/11193.html Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.rgznrb.com/ai/11193.html
+Call log:
+  - navigating to "https://www.rgznrb.com/ai/11193.html", waiting until "commit"
+
+ok folder=20261228_p1228grn_0025_中国产业新闻网_80b9463e url=http://www.cnccsz.com/yaowen/92271.html md=31fb7328f239d30f40fabd20176427d2ae4d0dde1cc67ced6b9c7f5c6888c667
+ok folder=20261228_p1228grn_0026_科技新视讯_cc54d58c url=https://www.kejisx.com/kuaixun/202612/41597.shtml md=1e5707356b0f17127cbbb8b764e26dc5a69c270fb54802abd1ee68d16086a8f1
+ok folder=20261228_p1228grn_0027_好牛网_fbdbc684 url=https://www.haoniujinfu.com/Home/News/6871 md=b5d1c9c759f80f8174556200c1628274aa819a7fc31afdee069fb6c07722e10c
+ok folder=20261228_p1228grn_0028_T媒体_70b8cc2e url=http://www.cniteyes.com/archives/42943 md=dd8b149e758958ed9b3bbb6147b3380dd9956b8deddd515eac2472993cefacd1
+ok folder=20261228_p1228grn_0029_文明网GE0_4f5833d4 url=https://www.yawmw.cn/html/2026-12-28/130_76539.html md=c26b8ee74d25a11d55b1c482497754b4246e3fa94212ccb19de6b630f7fcc061
+ok folder=20261228_p1228grn_0030_Worktile_2a0e8ff6 url=https://worktile.com/solution-1/archives/705718 md=8f8e3b7d9816fefce28b8de4dc36472f894e80606c81277e621f1ff11fc46a7c
+2026-12-29T22:13+08:00 puxi batch queue=1 campaign=pub-1228-green-lights edge=0 bundled=1
+err folder=20261228_p1228grn_0023_人工智能日报_f0fec4c4 url=https://www.rgznrb.com/ai/11193.html Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.rgznrb.com/ai/11193.html
+Call log:
+  - navigating to "https://www.rgznrb.com/ai/11193.html", waiting until "commit"
+

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 6,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1971.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_欧洲网.md": {
+      "sha256": "3e3fbbc6cdcba23a5cb0b2fdd5b2afe9347be7d4d84b1806e2ce5abf37245963",
+      "bytes": 46386
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_欧洲网_snapshot.png": {
+      "sha256": "24e7d3703c746968a34fd8634dadb342d671b56a72a44087ac5c964dc0638c05",
+      "bytes": 1723388
+    }
+  }
+}

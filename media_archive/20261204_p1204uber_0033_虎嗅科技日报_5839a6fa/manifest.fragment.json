@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 33,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37562.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_虎嗅科技日报.md": {
+      "sha256": "2790cd254c3512bafc35c221a7e7c9bfa936722a2ca65bab944cf70b65636616",
+      "bytes": 12035
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_虎嗅科技日报_snapshot.png": {
+      "sha256": "8dbca4fef7e1b3fd88b18da1d7d361a8b844c40bba32f17630b91354311552d3",
+      "bytes": 1293320
+    }
+  }
+}

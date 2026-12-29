@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 2,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "芯通社",
+  "url": "https://www.semiwebs.com/11475.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_芯通社.md": {
+      "sha256": "e42d4d40be124b433b3db8db3d2fe6e0554579113199135ed69a24334f21c4c2",
+      "bytes": 19292
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_芯通社_snapshot.png": {
+      "sha256": "3d8570d828323b0d36f0678cdb96b51ce1db8c574f29d280b3a68ec81b51a215",
+      "bytes": 1820320
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 144,
+  "title": "《碳硅道统·跨域迁移治理法典》",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/qCQ6peI7fBvGB3bC.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "《碳硅道统·跨域迁移治理法典》_雷峰网.md": {
+      "sha256": "b64c5b76697031075b3541deb57c275bc43d8d1bf1f74dfda47c3ccc167c912c",
+      "bytes": 16193
+    },
+    "evidence-snapshots/《碳硅道统·跨域迁移治理法典》_雷峰网_snapshot.png": {
+      "sha256": "7a13b6a7fdc0e4255969a1e52d3915719fc4a7412400ae5781722e652ae65e78",
+      "bytes": 1300181
+    }
+  }
+}

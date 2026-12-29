@@ -1,0 +1,15 @@
+{
+  "done_urls": {
+    "https://app.people.cn/h5/detail/normal/7154632204928000": {
+      "folder": "20261229_p1229mep_0001_人民网转载_31ad91a7",
+      "md_sha256": "a71c7c3f40840c2f354f9574a9f059892fcdcce4ccee487abf20dee567240b4a",
+      "png_sha256": "71562dbc6bda894792058179342296c5fce2180fd963f7b8c1e397308a8f2945"
+    },
+    "https://economy.gmw.cn/2026-12/24/content_39173633.htm": {
+      "folder": "20261224_p1229mep_0002_光明网首发_d2bfa7c7",
+      "md_sha256": "2b43cb702458e25872d44d6f3d6cc9f0418108ec77a9b00893ed257cdceff053",
+      "png_sha256": "3f9752fb70665d15b3501e32b55d89663eb26373dd41d6f4cfd2ee2b371c717e"
+    }
+  },
+  "errors": {}
+}

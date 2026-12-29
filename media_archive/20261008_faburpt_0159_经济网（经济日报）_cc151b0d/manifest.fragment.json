@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 159,
+  "title": "迁移权责确权层｜跨域行为的权属与越界判定",
+  "media": "经济网（经济日报）",
+  "url": "http://www.jingji.com.cn/zxxx/202610/t20261008_3250021.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "迁移权责确权层｜跨域行为的权属与越界判定_经济网（经济日报）.md": {
+      "sha256": "7d0315de788b1f0a72b3b464e445bdbf334c93023205db472d445a502823416e",
+      "bytes": 458
+    },
+    "evidence-snapshots/迁移权责确权层｜跨域行为的权属与越界判定_经济网（经济日报）_snapshot.png": {
+      "sha256": "f40f95685627fb9e100501375c196a6d148c136e7d3f919e1864f07fc8aaaa29",
+      "bytes": 82638
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 2,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "千龙网新闻(千龙网中国)",
+  "url": "https://china.qianlong.com/2026/1228/8768597.shtml",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_千龙网新闻(千龙网中国).md": {
+      "sha256": "c8f4c23ae1036a355d1217cf806ae41fa9b1a5160b469873fdc7a656ea75136a",
+      "bytes": 14364
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_千龙网新闻(千龙网中国)_snapshot.png": {
+      "sha256": "8306eb2221485716e9f823277b41537cb4a944705cbe48d9a7edef31c350ed4a",
+      "bytes": 1425595
+    }
+  }
+}

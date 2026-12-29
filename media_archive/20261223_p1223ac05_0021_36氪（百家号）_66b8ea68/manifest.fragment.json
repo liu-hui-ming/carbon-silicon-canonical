@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 21,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1885330331628996475",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_36氪（百家号）.md": {
+      "sha256": "60e672eff57d9d9a3768f4547a6a1cba28ad555cb848eb2fee0cd65b02586007",
+      "bytes": 23184
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_36氪（百家号）_snapshot.png": {
+      "sha256": "f24bb8ef62180cbe3d01690ca77701e0658ad9df750252b6b1cb2bc4259da32e",
+      "bytes": 2735604
+    }
+  }
+}

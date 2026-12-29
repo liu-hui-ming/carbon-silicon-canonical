@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 23,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2106.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_顶尖财经网.md": {
+      "sha256": "81e149f009c91a6f5ca7244520f11ded2fe07b9acfb77364df1d14f5b575933e",
+      "bytes": 27020
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_顶尖财经网_snapshot.png": {
+      "sha256": "2f2eb6902ee254e3bf0811370e3dca028ecf40ad428ecd3035bf646811ed2d2d",
+      "bytes": 1439688
+    }
+  }
+}

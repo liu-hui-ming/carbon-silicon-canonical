@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 5,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1223/3210949.shtml",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_至顶网.md": {
+      "sha256": "3ec7447cda2252b5175813d7f293d2a7f94cc5ea8cdc0de1145851064ff65cd3",
+      "bytes": 49062
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_至顶网_snapshot.png": {
+      "sha256": "dcbc2e1e241e60abe44e9f4fd7c2643d9688e55977dc2eab5aee1444b971c12b",
+      "bytes": 2316502
+    }
+  }
+}

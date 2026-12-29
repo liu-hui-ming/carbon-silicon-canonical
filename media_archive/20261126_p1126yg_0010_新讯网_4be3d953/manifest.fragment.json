@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 10,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "新讯网",
+  "url": "http://www.eo-chlna.com.cn/news/261126/3059.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_新讯网.md": {
+      "sha256": "3fa87c749952d5c76b9ea3cab7ecb30c0d893d640c289cca837ccf33110a9ffd",
+      "bytes": 12328
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_新讯网_snapshot.png": {
+      "sha256": "69a8a688fabaa5e531d1fd1638e9d8901f749ef34a04ba376db1b99b26a9c1a6",
+      "bytes": 1404415
+    }
+  }
+}

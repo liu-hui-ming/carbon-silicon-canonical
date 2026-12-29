@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 28,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202611/t20261127_7856265.shtml",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_东阳新闻网.md": {
+      "sha256": "08788d72e8af46475873b424c8886d1006e874914a8a525f7305927f069954f0",
+      "bytes": 20086
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_东阳新闻网_snapshot.png": {
+      "sha256": "1a5b4bca12b767590a62cda44de4683637abe69a43312d9a20fbf25d98cb44db",
+      "bytes": 1133780
+    }
+  }
+}

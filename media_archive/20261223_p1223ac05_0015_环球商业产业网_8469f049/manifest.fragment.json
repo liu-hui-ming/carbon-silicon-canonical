@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 15,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2235.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_环球商业产业网.md": {
+      "sha256": "2266a5eaef7327028782d234108c23a7cdfa0b5c9d2ed388394e6baa14a3b77a",
+      "bytes": 354
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_环球商业产业网_snapshot.png": {
+      "sha256": "2a124df1c3713cf7ba2c77dd5aaeea9db31bbe0a6b1a16bdd17a5d4d2c3bef56",
+      "bytes": 1715698
+    }
+  }
+}

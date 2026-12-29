@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-22",
+  "campaign": "pub-1224-idc-billing2",
+  "seq": 9,
+  "title": "碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）",
+  "media": "太平洋财富网",
+  "url": "http://www.pcfortuna.com.cn/news/202612/222158.html",
+  "submit_batch": "谱系联勘025 · IDC计费规范（二）",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）_太平洋财富网.md": {
+      "sha256": "b5cd623ec0de5c905ab17b0a49888b03534f2f1f73405b6840bccd12cb52aa71",
+      "bytes": 19025
+    },
+    "evidence-snapshots/碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）_太平洋财富网_snapshot.png": {
+      "sha256": "ec48810d25a313279959ab54054fc63c7ca332555879beaa6eece33d8d5e5840",
+      "bytes": 1516190
+    }
+  }
+}

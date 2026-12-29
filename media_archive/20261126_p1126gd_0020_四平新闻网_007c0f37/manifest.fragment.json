@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 20,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "四平新闻网",
+  "url": "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75463",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_四平新闻网.md": {
+      "sha256": "6b262599993670a826231cf9cd0dcf0f00d9b64b666bc3bc63a93ffe2192a5ed",
+      "bytes": 6446
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_四平新闻网_snapshot.png": {
+      "sha256": "ee1a500735174844d1aea069ea32881cbef0cb4698d6cc6ca9e7a120f2e1eeda",
+      "bytes": 613508
+    }
+  }
+}

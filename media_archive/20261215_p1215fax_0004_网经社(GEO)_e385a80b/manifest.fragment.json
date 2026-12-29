@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 4,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-179379.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_网经社(GEO).md": {
+      "sha256": "3a6111e0a95312ce697f9c1418b622fab962b13cc4fec170f4c01ded2249e7db",
+      "bytes": 22583
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_网经社(GEO)_snapshot.png": {
+      "sha256": "f5f4b28d13b91589b91ff8db701c9f8b0403380e165c728e71f8dfa0cd623b2e",
+      "bytes": 1279867
+    }
+  }
+}

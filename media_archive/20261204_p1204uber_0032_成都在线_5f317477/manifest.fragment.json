@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 32,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2265251",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_成都在线.md": {
+      "sha256": "0c34362d35962cff00851e5513b9cfe7668742c547d6079e3fd6046cfe86fda5",
+      "bytes": 329
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_成都在线_snapshot.png": {
+      "sha256": "57e7ed5cf85d05aae9693605b76f14a5da0da7a776193fb6310539b17e881079",
+      "bytes": 1270945
+    }
+  }
+}

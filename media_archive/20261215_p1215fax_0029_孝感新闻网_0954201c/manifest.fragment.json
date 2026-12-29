@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 29,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/296973.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_孝感新闻网.md": {
+      "sha256": "54c70e301c47b67cf9469ea71f76c16cf15a90028a5e06d22726a13584257faa",
+      "bytes": 560
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_孝感新闻网_snapshot.png": {
+      "sha256": "de122d957f2891d6abf4133d26a9832360b6c0bc9a1f0c01703690b04a47bd91",
+      "bytes": 113553
+    }
+  }
+}

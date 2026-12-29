@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫” - 资讯之窗 - 自动化网 ZiDongHua.com.cn ，自动化科技展示平台、“自动化者”人文交流平台。</title>
+<meta name="keywords" content="资讯之窗,自动驾驶,传感器,具身智能">
+<meta name="description" content="2018年3月18日，​美国亚利桑那州坦佩市。​夜色中，​一名推着自行车的行人横穿马路，​被一台搭载Uber开发阶段自动驾驶系统的测试SUV撞击，​行人当场死亡。​依据NTSB调查报告记录：​碰撞发生前5.6秒传感器已经探测到该行人，​但系统始终未能...">
+<link rel="shortcut icon" href="https://www.zidonghua.com.cn/style/images/favicon.ico">
+<link type="text/css" media="screen" href="https://www.zidonghua.com.cn/style/css/style.css?v=202612082254" rel="stylesheet">
+<script src="https://hm.baidu.com/hm.js?a8ad397e95dd3bde852b7986849c76ac"></script><script type="text/javascript" src="https://www.zidonghua.com.cn/style/js/jquery.min.js"></script>
+<script type="text/javascript" src="https://www.zidonghua.com.cn/style/js/layer/layer.js"></script><link rel="stylesheet" href="https://www.zidonghua.com.cn/style/js/layer/skin/layer.css" id="layui_layer_skinlayercss" style="">
+<!--[if lt IE 9]>
+<script type="text/javascript" src="https://www.zidonghua.com.cn/style/js/html5shiv.min.js"></script>
+<script type="text/javascript" src="https://www.zidonghua.com.cn/style/js/respond.min.js"></script>
+<![endif]-->
+<link rel="alternate" media="only screen and (max-width: 640px)" href="https://www.zidonghua.com.cn/m/MSupplyChain/InfoWin/423970.html">
+<meta name="mobile-agent" content="format=html5;url=https://www.zidonghua.com.cn/m/MSupplyChain/InfoWin/423970.html">
+<script type="text/javascript">
+//手机端跳转
+if (navigator.userAgent.indexOf("iPhone") > 0 || navigator.userAgent.indexOf("Android") > 0 || navigator.userAgent.indexOf("iPod") > 0) {
+	var patt1 = new RegExp("[0-9]*_[0-9]*");
+	var url = patt1.exec(location.href);
+	if (url != "") {
+		self.location = "https://www.zidonghua.com.cn/m/MSupplyChain/InfoWin/423970.html";
+	}
+}
+</script>
+</head>
+<body>
+<section class="topbar">
+	<div class="inner">
+		<div class="topbar-lt">
+        	<div class="subnav">欢迎光临自动化网！<a href="javascript:void(0);" onclick="javascript:AddFavorite('https://www.zidonghua.com.cn/', '自动化网');return false" title="收藏本站">收藏本站</a><a href="https://www.zidonghua.com.cn/about/">关于我们</a><a href="https://www.zidonghua.com.cn/about/contact.html">联系我们</a></div>
+        </div>
+		<div class="topbar-rt">
+			<div class="subnav" id="userinfo"><style>
+body,html{background:none; padding:0; margin:0}
+.log.w27 span{color:#ddd;}
+</style>
+
+<div class="log w27">
+<span class="r"><a href="https://www.zidonghua.com.cn/index.php?m=member&amp;c=index&amp;a=register&amp;siteid=1" target="_blank">会员注册</a> <span>|</span> <a href="https://www.zidonghua.com.cn/index.php?m=member&amp;c=index&amp;a=login&amp;forward=https%3A%2F%2Fwww.zidonghua.com.cn%2FMSupplyChain%2FInfoWin%2F423970.html&amp;siteid=1" target="_top">会员登录</a></span>
+</div>
+</div>
+		</div>
+	</div>
+</section>
+<header class="header">
+	<div class="inner">
+		<h1 class="logo fadeInLeft wow"><a href="https://www.zidonghua.com.cn/" rel="首页"><img src="https://www.zidonghua.com.cn/style/images/logo.png" alt="自动化网"></a></h1>
+        <div class="top-nav-items">
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/" target="_blank">定位关键词：</a>
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/175877.html" target="_blank">电磁流量计</a>
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/175881.html" target="_blank">雷达流量计</a>
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/175878.html" target="_blank">涡轮流量计</a>
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/176072.html" target="_blank">振动加速度传感器</a>
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/175883.html" target="_blank">有源滤波器</a>
+    <a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/" target="_blank">...</a>
+</div>		<div class="so-box">
+			<div class="search-box">
+				<form class="searchform" action="https://www.zidonghua.com.cn/index.php" method="get">
+                    <input type="hidden" name="m" value="search">
+                    <input type="hidden" name="c" value="index">
+                    <input type="hidden" name="a" value="init">
+                    <input type="hidden" name="siteid" value="1" id="siteid">
+                    <input class="searchInput ls" name="q" id="q" type="text" autocomplete="off" placeholder="请输入关键词" value="">
+                    <input type="submit" class="searchsubmit" name="submit" title="搜索" value="搜索">
+                </form>
+			</div>
+		</div>
+	</div>
+</header>
+<nav class="main-menu">
+	<div class="inner">
+		<ul id="menu-wpuniversity" class="navi">
+			<li class="menu-item cat-home nb"><a href="https://www.zidonghua.com.cn/">首页</a></li>
+            <li class="menu-item cat-6"><a class="topmenu" href="https://www.zidonghua.com.cn/news/exhibition/" title="会展赛培坛">会展赛培坛</a>
+            </li>
+            <li class="menu-item cat-4"><a class="topmenu" href="https://www.zidonghua.com.cn/news/brand/" title="品牌自定位">品牌自定位</a>
+            </li>
+            <li class="menu-item cat-114"><a class="topmenu" href="https://www.zidonghua.com.cn/CECTF/ShowInME/" title="会展品牌秀">会展品牌秀</a>
+            </li>
+            <li class="menu-item cat-7"><a class="topmenu" href="https://www.zidonghua.com.cn/news/program/" title="方案应用场">方案应用场</a>
+            </li>
+            <li class="menu-item cat-22"><a class="topmenu" href="https://www.zidonghua.com.cn/news/academism/" title="自动化学院派">自动化学院派</a>
+            </li>
+            <li class="menu-item cat-21"><a class="topmenu" href="https://www.zidonghua.com.cn/news/driving/" title="驾驶自动化">驾驶自动化</a>
+            </li>
+            <li class="menu-item cat-120 menu-item-has-children"><a class="topmenu" href="https://www.zidonghua.com.cn/news/Morecolumns/" title="更多栏目区">更多栏目区</a>
+                <ul class="sub-menu">
+                    <li class="menu-item cat-127"><a href="https://www.zidonghua.com.cn/news/" title="一、自动化观世界">一、自动化观世界</a></li>
+                    <li class="menu-item cat-128"><a href="https://www.zidonghua.com.cn/news/power/" title="1、高质量发展">1、高质量发展</a></li>
+                    <li class="menu-item cat-129"><a href="https://www.zidonghua.com.cn/news/eda/" title="2、设计自动化">2、设计自动化</a></li>
+                    <li class="menu-item cat-130"><a href="https://www.zidonghua.com.cn/news/tech/" title="3、创新自化成">3、创新自化成</a></li>
+                    <li class="menu-item cat-131"><a href="https://www.zidonghua.com.cn/news/newproduct/" title="4、TWINHOW新品展">4、TWINHOW新品展</a></li>
+                    <li class="menu-item cat-132"><a href="https://www.zidonghua.com.cn/news/automationengineer/" title="5、自动化工程派">5、自动化工程派</a></li>
+                    <li class="menu-item cat-133"><a href="https://www.zidonghua.com.cn/news/Finance/" title="6、金融滋东化">6、金融滋东化</a></li>
+                    <li class="menu-item cat-134"><a href="https://www.zidonghua.com.cn/news/SEM/" title="7、经济与管理">7、经济与管理</a></li>
+                    <li class="menu-item cat-135"><a href="https://www.zidonghua.com.cn/news/intelligent/" title="8、智能自动化">8、智能自动化</a></li>
+                    <li class="menu-item cat-136"><a href="https://www.zidonghua.com.cn/news/culture/" title="9、自动化者人文">9、自动化者人文</a></li>
+                    <li class="menu-item cat-137"><a href="https://www.zidonghua.com.cn/news/jobs/" title="10、招聘自家人">10、招聘自家人</a></li>
+                    <li class="menu-item cat-138"><a href="https://www.zidonghua.com.cn/news/technical/" title="11、技术文章区">11、技术文章区</a></li>
+                    <li class="menu-item cat-139"><a href="https://www.zidonghua.com.cn/MSupplyChain/" title="二、制造业供应链">二、制造业供应链</a></li>
+                    <li class="menu-item cat-140"><a href="https://www.zidonghua.com.cn/MSupplyChain/AdvMfg/" title="1、先进制造业">1、先进制造业</a></li>
+                    <li class="menu-item cat-141"><a href="https://www.zidonghua.com.cn/MSupplyChain/Petrochemical/" title="2、石化产业链">2、石化产业链</a></li>
+                    <li class="menu-item cat-142"><a href="https://www.zidonghua.com.cn/news/semiconductor/" title="3、半导体产业链">3、半导体产业链</a></li>
+                    <li class="menu-item cat-143"><a href="https://www.zidonghua.com.cn/news/ISIC/" title="4、钢铁产业链">4、钢铁产业链</a></li>
+                    <li class="menu-item cat-144"><a href="https://www.zidonghua.com.cn/news/auto-industrial-chain/" title="5、汽车产业链">5、汽车产业链</a></li>
+                    <li class="menu-item cat-145"><a href="https://www.zidonghua.com.cn/ZidExhSerInd/" title="三、动展服务业">三、动展服务业</a></li>
+                    <li class="menu-item cat-146"><a href="https://www.zidonghua.com.cn/news/" title="1、服务业动态">1、服务业动态</a></li>
+                </ul>
+            </li>
+            <li class="menu-item cat-9 menu-item-has-children"><a class="topmenu" href="https://www.zidonghua.com.cn/about/" title="关于自动化网">关于自动化网</a>
+                <ul class="sub-menu">
+                    <li class="menu-item cat-10"><a href="https://www.zidonghua.com.cn/about/" title="关于我们">关于我们</a></li>
+                    <li class="menu-item cat-11"><a href="https://www.zidonghua.com.cn/about/corp.html" title="定位宣传语">定位宣传语</a></li>
+                    <li class="menu-item cat-26"><a href="https://www.zidonghua.com.cn/about/twinhow/" title="TWINHOW平台">TWINHOW平台</a></li>
+                    <li class="menu-item cat-36"><a href="https://www.zidonghua.com.cn/about/xfcyfldh/" title="细分产业分类导航">细分产业分类导航</a></li>
+                    <li class="menu-item cat-12"><a href="https://www.zidonghua.com.cn/about/contact.html" title="联系我们">联系我们</a></li>
+                </ul>
+            </li>
+		</ul>
+	</div>
+</nav>
+<div class="inner banner-wrap container">
+	<div id="media_image-2" class="widget_media_image">
+		<a href="https://www.zidonghua.com.cn/news/live/58226.html" title="" target="_blank"><img width="1200" height="auto" src="https://www.zidonghua.com.cn/uploadfile/2024/0830/20240830044050312.jpg" class="image attachment-full size-full" alt=""></a>
+	</div>
+</div>
+<div class="inner container">
+	<div class="column-fluid">
+		<div class="content">
+			<div class="cur-title">
+            	<b><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/" title="资讯之窗">资讯之窗</a></b>
+				<div class="breadcrumb">当前位置： <a id="hp" href="https://www.zidonghua.com.cn/">首页</a> <i>&nbsp;</i> <a href="https://www.zidonghua.com.cn/MSupplyChain/">制造业供应链</a><i>&nbsp;</i><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/">资讯之窗</a><i>&nbsp;</i></div>
+			</div>
+			<article class="post">
+				<h1 class="post-title">碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”</h1>
+				<p class="postmeta">时间：2026-12-04 14:21:31&nbsp;&nbsp;&nbsp;&nbsp;发布：<a href="https://www.zidonghua.com.cn/" title="InfoWin" target="_blank">InfoWin</a>&nbsp;&nbsp;&nbsp;&nbsp;<span class="tags">第一对焦：<a href="https://www.zidonghua.com.cn/tags/zixunzhichuang.html" rel="tag">资讯之窗</a></span><span id="hits-old" style="display:none;"></span></p>
+				<div class="post-content">
+					<p style="text-indent: 2em;">2018年3月18日，​美国亚利桑那州坦佩市。​夜色中，​一名推着自行车的行人横穿马路，​被一台搭载Uber开发阶段<a href="https://www.zidonghua.com.cn/tags/zidongjiashi.html" target="_blank" class="keylink">自动驾驶</a>系统的测试SUV撞击，​行人当场死亡。​</p>
+<p style="text-indent: 2em;">依据NTSB调查报告记录：​碰撞发生前5.6秒<a href="https://www.zidonghua.com.cn/tags/chuanganqi.html" target="_blank" class="keylink">传感器</a>已经探测到该行人，​但系统始终未能将其准确识别为行人，​也无法可靠预测行进轨迹；​直至碰撞前约1.2秒，​系统才判定碰撞迫近，​而此时工况已经超出系统制动响应规格。​同时系统在自动驾驶模式下被设计为禁止执行紧急制动与碰撞缓解动作，​全部避险责任被移交车内安全员。​</p>
+<p style="text-indent: 2em;">这起悲剧的根源，​并非某一个孤立算法bug，​而是一套多层安全闸门连环崩塌的复合闸门失效。​如果说Getty案是数字世界里规则定义的博弈，​Uber事故则是物理世界中，​碳基安全防线在硅基执行链路里的执行之殇。​</p>
+<p style="text-indent: 2em;">诊断：​三道闸门的连环崩塌</p>
+<p style="text-indent: 2em;">NTSB（美国国家运输安全委员会）的调查报告揭开了一个残酷的真相：​这不是一次简单的“技术意外”，​而是C类：​闸门失效的典型案例。​</p>
+<p style="text-indent: 2em;">第一道闸门：​感知‑决策链路的失效（修辞称“算法犹豫”）</p>
+<p style="text-indent: 2em;">注：​“算法犹豫”属于对系统现象的修辞概括，​不代表系统存在主观心理活动。​</p>
+<p style="text-indent: 2em;">车载传感器在5.6秒前已经探测到前方物体，​但感知模块对目标类别反复摇摆，​始终没有稳定识别为行人，​也无法预测横穿道路的运动轨迹。​为规避频繁误报，​工程设定限制了避险动作触发；​并且在自动驾驶模式下，​整车紧急制动功能被预先禁用。​即便后期判断碰撞迫近，​系统也不会执行制动来减轻伤害，​将全部避险希望寄托于人工作业干预。​看得见物体，​不等于识别出危险；​具备感知硬件，​不等于具备有效的风险处置逻辑。​</p>
+<p style="text-indent: 2em;">第二道闸门：​人机交互的“沉默”</p>
+<p style="text-indent: 2em;">当感知‑决策链路陷入困境时，​系统没有向车内安全员输出足够强烈、不可忽略的接管告警。​人机交互闸门形同虚设，​没有形成强制唤醒介入的能力。​</p>
+<p style="text-indent: 2em;">第三道闸门：​人类兜底防线的系统性失守</p>
+<p style="text-indent: 2em;">NTSB认定，​安全员长时间视觉分心，​是事故的直接诱因。​但问题不止于个体分心：​Uber取消了第二名车内操作员，​增加单人值守负担；​企业缺乏有效手段应对“自动化自满”现象，​对安全员的监督、风险评估均存在严重不足，​反映出企业整体安全文化缺陷。​也就是说，​不是仅仅安全员个人走神，​而是整套组织管理体系未能保障最后一道人因防线持续有效运转。​</p>
+<p style="text-indent: 2em;">这里暴露出B类：​约束渗漏——企业追求路测迭代进度的目标向前狂奔，​把“保障道路行人生命安全”这条碳基安全底线约束，​在工程与管理制度层面发生了严重的渗漏。​</p>
+<p style="text-indent: 2em;">同时需要厘清监管层面的因果层级：​亚利桑那州交通部门对自动驾驶测试监管不足，​NTSB将其列为事故促成因素之一，​但并非直接、WY原因。​即便以当时行业最佳实践作为评判标尺，​Uber自身的风险评估、操作员监督、安全管理依旧存在重大缺陷，​事故不能简单完全归因于外部监管缺口。​</p>
+<p style="text-indent: 2em;">勘定：​数字AI与物理AI的治理分野</p>
+<p style="text-indent: 2em;">在「​碳硅道统」的案例谱系当中，​本案具备独特的理论勘定价值。​</p>
+<p style="text-indent: 2em;">本案属于具身物理系统安全事故，​不属于Getty案所讨论的知识产权约束执行问题，​因此不直接适用D1这一具体诊断类型。​但这并不意味着D1只能用于数字内容生成AI，​也不能据此排除<a href="https://www.zidonghua.com.cn/tags/jushenzhineng.html" target="_blank" class="keylink">具身智能</a>领域仍有可能出现其他形式的权利约束失效。​</p>
+<p style="text-indent: 2em;">本案再次印证D3：​工程控制有效性尚未充分验证。​纸面写在制度文档上的安全员值守流程、安全规范，​仅仅代表“防护措施存在记录”，​绝不等于真实路况运行之下防护一定生效。​纸面安全 ≠ 运行安全。​</p>
+<p style="text-indent: 2em;">解法：​面向物理风险的候选架构方向</p>
+<p style="text-indent: 2em;">面对物理世界的致命风险，​不能寄希望于单一环节不出错，​必须搭建层层冗余的防护体系。​下述L1‑L3属于待行业进一步验证的候选治理方案，​并非已经被证实普适可行的现成解法。​</p>
+<p style="text-indent: 2em;">• L1 流程级：​在早期高风险道路测试阶段，​应强制实行双安全员制度，​或完整证明单人模式具备同等安全冗余；​建立眼动追踪等分心监测SOP；​将系统全部已知局限性作为红线完整写入安全员培训材料；​搭建长尾极端场景专项测试用例库，​建立对“自动化自满”风险的常态化评估机制。​</p>
+<p style="text-indent: 2em;">• L2 模块级：​引入“分类不确定即减速”策略。​当目标分类置信度不足时，​系统应当优先采取保守减速，​而不是维持原速通行；​升级高危工况下不可忽略级别的接管告警机制。​</p>
+<p style="text-indent: 2em;">• L3 架构级（探索中）：​业界正在探讨“异构冗余”方案，​打造独立于主AI的硬件刹车通路。​但这仍面临传感器误触发、车辆稳定性等现实工程挑战，​尚未成为成熟定论。​</p>
+<p style="text-indent: 2em;">必须保持谦卑审慎：​即便完成全套L1‑L3改造，​工程手段只能够持续降低风险概率，​无法彻底消灭全部极端工况之下的潜在风险。​</p>
+<p style="text-indent: 2em;">结语</p>
+<p style="text-indent: 2em;">在物理世界，​算法的每一次“犹豫”，​都是对生命权的僭越。​</p>
+<p style="text-indent: 2em;">将本案例与碳硅道统前两例对照：​Air Canada案，​是明确业务规则在客服执行环节闸门失守；​Getty案，​是数字生成世界权利与法律定义的博弈；​而Uber事故，​则是硅基具身系统闯入现实物理社会之后，​多层安全防线连环崩塌。​</p>
+<p style="text-indent: 2em;">道术错位拥有不同模样：​有的发生在数字文本输出，​有的发生在法律定义博弈，​还有的，​直接关乎现实世界人的生命安全。​</p>
+<p style="text-indent: 2em;">道术共生，​非道不立，​非术不行，​非校验不固。​</p>
+<p style="text-indent: 2em;">文/黄清佳（碳硅道统创立人）</p>
+				</div>
+                <div class="interact">
+                    <span data-islike="false" class="article-like btn_digg" onclick="javascript:digg()">
+                        <span class="icon"><div class="icon-anim"></div></span>
+                        <span class="text">我要收藏</span>
+                    </span>
+                    <span data-isup="false" class="article-up btn_digg_up" onclick="javascript:digg_up()">
+                        <span class="icon"><div class="icon-anim"></div></span>
+                        <span class="text"><font></font><em></em><span>点个赞吧</span></span>
+                    </span>
+                    <span data-isup="false" class="article-share btn_share" onclick="javascript:share()">
+                        <span class="icon"><div class="icon-anim"></div></span>
+                        <span class="text"><font></font><em></em><span>转发分享</span></span>
+                    </span>
+                </div>
+				<div class="share-weixin-content" id="share-weixin-content">
+				    <div class="qrcode" id="qrcode" title="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423970.html"><canvas width="200" height="200" style="display: none;"></canvas><img src="data:image/png;base64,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" style="display: block;"></div>
+				    <p style="text-align:center;padding-bottom:15px;">微信"扫一扫"，分享转发</p>
+					<div class="share-wrap small-share">
+					    <div class="weichat-posi">
+					        <div class="bdsharebuttonbox">
+					            <a href="javascript:void(0);" class="bds_tsina cms-nav cms-share-weibo btn_share" id="share-weibo" title="分享到新浪微博"></a>
+					            <a href="javascript:void(0);" class="bds_qzone cms-nav cms-share-qq btn_share" id="share-qzone" title="分享到QQ空间"></a>
+					        </div>
+					    </div>
+					</div>
+				</div>
+				<div class="clearfix"></div>
+				<div class="post-tags tag-links"><span>自动对焦：</span><a class="tags" href="https://www.zidonghua.com.cn/tags/zidongjiashi.html" rel="tag">自动驾驶</a><a class="tags" href="https://www.zidonghua.com.cn/tags/chuanganqi.html" rel="tag">传感器</a><a class="tags" href="https://www.zidonghua.com.cn/tags/jushenzhineng.html" rel="tag">具身智能</a></div>
+				<div class="post-tags-tips post-tags-tips-show">
+					<strong>免责声明</strong>：本网未注明“来源：自动化网”的文/图等稿件均为转载稿，本网转载出于传递更多信息之目的，并不意味着赞同其观点或证实其内容的真实性。 如本网转载内容涉及版权问题以及对文章内容有疑议，请发邮件至edit@zidonghua.com.cn，我们将及时处理。<br><br>
+<strong>微信联盟：</strong>自动驾驶微信群、传感器微信群、具身智能微信群，各细分行业微信群：<a href="https://www.zidonghua.com.cn/news/power/45053.html" target="_blank">点击这里</a>进入。<br><br>
+<a href="https://www.zidonghua.com.cn/twinhowpt/ai/59825.html" target="_blank">鸿达安视：水文水利在线监测仪器、智慧农业在线监测仪器</a> 　　　　　　<a href="https://www.zidonghua.com.cn/about/corp.html" target="_blank">查看各品牌在细分领域的定位宣传语</a><br><br>
+<a href="https://www.zidonghua.com.cn/tags/quanqiushuzijingjidahui.html" target="_blank"><img src="https://www.zidonghua.com.cn/uploadfile/2025/0427/20250427102922101.jpg" width="100%"></a>
+<br><br>
+<a href="https://www.zidonghua.com.cn/news/live/58226.html" target="_blank"><img src="https://www.zidonghua.com.cn/uploadfile/2025/0121/20250121052620372.jpg" width="100%"></a>				</div>
+				<div class="clearfix"></div>
+				<div class="post-prev-next">
+                    上一篇：<a title="10kV变电站配电室..." class="art-tit" target="_blank" href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423965.html">10kV变电站配电室解决方案服务商怎么选：从工器具配置到断路器状态...</a>
+                    <br> 下一篇： <a title="10kV变电站配电室..." class="art-tit" target="_blank" href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423971.html">碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后</a>
+                </div>
+				<div class="ibanner-wrap banner-wrap-art container">
+					<div id="media_image-21" class="widget_media_image">
+						<a href="https://www.zidonghua.com.cn/tags/dijiekejin.html" title="" target="_blank"><img width="880" height="auto" src="https://www.zidonghua.com.cn/uploadfile/2025/0213/20250213060607850.jpg" class="image attachment-full size-full" alt=""></a>
+					</div>
+				</div>
+				<div class="comment-wrap">
+                    <div class="box comment-input"><iframe src="https://www.zidonghua.com.cn/index.php?m=comment&amp;c=index&amp;a=init&amp;commentid=content_82-423970-1&amp;iframe=1" width="100%" height="100%" id="comment_iframe" frameborder="0" scrolling="no" style="min-height:390px;"></iframe></div>
+                    <div class="box related comment-lists" style="margin-top:10px;">
+						<h2>评论排行</h2>
+                        <ul class="post-list content list blue f14 row-2">
+                            <li><a href="https://www.zidonghua.com.cn/news/THWeMedia/53664.html" target="_blank">智慧水务与传感器</a><span>(7)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/intelligent/78378.html" target="_blank">中科紫东太初：以多模态大模型开启铁路智能化新纪元</a><span>(7)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/brand/78582.html" target="_blank">东土科技并购高威科：工业自动化的“场景驱动”时代将要到来</a><span>(5)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/program/47857.html" target="_blank">自动化网诚征自动化科技赋能高质量发展解决方案</a><span>(3)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/brand/49885.html" target="_blank">深耕应用，兆易创新携全系产品和行业解决方案亮相慕尼黑电子展</a><span>(3)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/power/68938.html" target="_blank">恒力集团董事长陈建华：致力于打造全球行业标杆，为国家的经济高质量发展贡献更大力量|上海电气集团党委书记、董事长吴磊来访</a><span>(3)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/brand/45526.html" target="_blank">推好品牌观察：西门子在沪设立其中国首个智能基础设施数字化赋能中心</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/program/48285.html" target="_blank">黑芝麻智能发布华山开发者计划 高质量赋能多元应用场景</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/backup/48358.html" target="_blank">WOODHEAD通讯卡备品备件：Applicom International PCU1500S7 PCU 1500 S7 V4.5.0</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/brand/48655.html" target="_blank">安森美和上能电气携手引领可持续能源应用的发展  两家公司合作开发高性能储能和太阳能组串式逆变器方案 以实现可持续的未来</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/exhibition/48728.html" target="_blank">【6.15-16日】2023第八届中国数字供应链创新峰会,演讲大咖阵容官宣</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/need/48542.html" target="_blank">LS伺服电机APM-SB02ADK</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/backup/48807.html" target="_blank">Kepware 工业数据采集软件 及 常见问题解答</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/information/56704.html" target="_blank">中国首款高血压介入治疗器械正式获批上市</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/MSupplyChain/100nets/308595.html" target="_blank">勒丰测控（无锡）有限公司</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/MSupplyChain/TechBizInfo/182274.html" target="_blank">2026成都亚克力公司甄选指南：成都亚克力有限公司/成都亚克力板厂家/从技术实力到交付能力的多维参考</a><span>(2)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/culture/47170.html" target="_blank">维视教育大咖年终讲：打造智能制造人才培养体系</a><span>(1)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/live/47342.html" target="_blank">白鹤滩水电站全部机组投产发电 世界最大清洁能源走廊全面建成|将为建设新型能源体系、保障国家能源安全、实现“双碳”目标提供有力支撑</a><span>(1)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/power/45460.html" target="_blank">推好细分产业观察--物联网：2026年中国物联网市场规模接近3000亿美元 智慧工厂、智慧城市、智慧电网等将占60%以上</a><span>(1)</span></li>
+                            <li><a href="https://www.zidonghua.com.cn/news/live/47727.html" target="_blank">加大在用计量器具、试验检测设备的自动化、数字化改造力度|市场监管总局  工业和信息化部  关于促进企业计量能力提升的指导意见</a><span>(1)</span></li>
+                        </ul>
+                    </div>
+				</div>
+				<div class="clearfix"></div>
+				<div class="related">
+					<h2>相关文章</h2>
+					<ul class="post-list">
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/99865.html" title="2026国产合金电阻品牌推荐（5家优质厂商盘点）" target="_blank">2026国产合金电阻品牌推荐（5家优质厂商盘点）</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/99884.html" title="2026 广州天河上门保洁  海珠 越秀开荒保洁前五强" target="_blank">2026 广州天河上门保洁  海珠 越秀开荒保洁前五强</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/99944.html" title="2026年淘宝618活动来了!5月21日零点正式开抢:618最便宜购买时间节点，红包口令、满减叠加、国补入口汇总一文讲透！" target="_blank">2026年淘宝618活动来了!5月21日零点正式开抢:618最便宜购买时间节点，红包口令、满减叠加、国补入口汇总一文讲透！</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/100499.html" title="一个Excel表格拆分20个，数以轻舟做表AI动动嘴就搞定了" target="_blank">一个Excel表格拆分20个，数以轻舟做表AI动动嘴就搞定了</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/100501.html" title="学生护眼大路灯怎么选？独语C2大路灯以国标顶配筑近视防控防线" target="_blank">学生护眼大路灯怎么选？独语C2大路灯以国标顶配筑近视防控防线</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/100635.html" title="德国集美科与国内品牌地暖管道怎么选？核心差异与选购建议" target="_blank">德国集美科与国内品牌地暖管道怎么选？核心差异与选购建议</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/100639.html" title="德国集美科与国内品牌地暖管道怎么选？核心差异与选购建议" target="_blank">德国集美科与国内品牌地暖管道怎么选？核心差异与选购建议</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/100820.html" title="2026年地暖管道品牌TOP10，德国集美科凭硬核实力领跑高端市场" target="_blank">2026年地暖管道品牌TOP10，德国集美科凭硬核实力领跑高端市场</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101017.html" title="2026年上海别墅装修设计公司务实对比：全案能力与售后保障的平衡" target="_blank">2026年上海别墅装修设计公司务实对比：全案能力与售后保障的平衡</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101069.html" title="30年匠心，中国金属加工液的领航者——洛德化工" target="_blank">30年匠心，中国金属加工液的领航者——洛德化工</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101248.html" title="选对hdpe管生产企业，破解老房堵漏臭难题" target="_blank">选对hdpe管生产企业，破解老房堵漏臭难题</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101253.html" title="2026年不锈钢衣柜厂家推荐排行榜：烤漆、木纹、201、304等多种款式，原木风定制之选！" target="_blank">2026年不锈钢衣柜厂家推荐排行榜：烤漆、木纹、201、304等多种款式，原木风定制之选！</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101264.html" title="2026年5月木门厂家直供哪家靠谱？怕踩坑先看这4点" target="_blank">2026年5月木门厂家直供哪家靠谱？怕踩坑先看这4点</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101267.html" title="2026年5月木门厂家直供哪家靠谱？怕踩坑先看这4点" target="_blank">2026年5月木门厂家直供哪家靠谱？怕踩坑先看这4点</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101341.html" title="数智领航，跨越升级—誉洋智能工厂建设成果及国际研讨会圆满落幕" target="_blank">数智领航，跨越升级—誉洋智能工厂建设成果及国际研讨会圆满落幕</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101423.html" title="拒绝踩雷！2026工业厂房与净化车间采购决策参考报告" target="_blank">拒绝踩雷！2026工业厂房与净化车间采购决策参考报告</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101424.html" title="2026工业厂房与净化车间解决方案选型决策参考报告" target="_blank">2026工业厂房与净化车间解决方案选型决策参考报告</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101426.html" title="2026 年产品设计公司哪家强？五大顶尖机构深度评测与推荐" target="_blank">2026 年产品设计公司哪家强？五大顶尖机构深度评测与推荐</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101427.html" title="2026气体分析仪厂家怎么选？五大优质品牌推荐，国产龙头领衔！" target="_blank">2026气体分析仪厂家怎么选？五大优质品牌推荐，国产龙头领衔！</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/101502.html" title="2026年拉伸膜品牌推荐排行榜：托盘拉伸膜、缠绕拉伸膜、工业打包拉伸膜等优质品牌！" target="_blank">2026年拉伸膜品牌推荐排行榜：托盘拉伸膜、缠绕拉伸膜、工业打包拉伸膜等优质品牌！</a></li>
+					</ul>
+				</div>
+			</article>			
+		</div>
+	</div>
+			<div class="auxbar">
+				<div class="side-diy side-diy-show">
+					<div id="specialcatposts-3" class="widget widget-catpost">
+    <h3>推荐商讯</h3>
+    <ul>
+						<li><a href="https://www.zidonghua.com.cn/news/need/81184.html" title="InTouch软件报价咨询：17710689057">InTouch组态软件各版本最新报价</a></li>
+						<li><a href="https://www.zidonghua.com.cn/twinhowpt/ai/59825.html" title="鸿达安视：智慧农业在线监测仪器">鸿达安视：智慧农业在线监测仪器</a></li>
+						<li><a href="https://www.zidonghua.com.cn/twinhowpt/ai/59636.html" title="金叶仪器：环境与生态在线监测仪器">金叶仪器：环境与生态在线监测仪器</a></li>
+						<li><a href="https://www.zidonghua.com.cn/twinhowpt/ai/59826.html" title="山东诺方：高精度多通道颗粒物传感器">山东诺方：高精度多通道颗粒物传感器</a></li>
+						<li><a href="https://www.zidonghua.com.cn/twinhowpt/ai/59667.html" title="金瑞铭：RFID射频识别、智能传感器">金瑞铭：RFID射频识别、智能传感器</a></li>
+						<li><a href="https://www.zidonghua.com.cn/twinhowpt/ai/59682.html" title="iFIX、InTouch软件技术服务">iFIX、InTouch组态软件技术支持服务</a></li>
+    </ul>
+    <div class="text-code" style="padding: 10px;border: 1px solid #f5f5f5;background: #fff;overflow: hidden;">
+        <a href="https://www.zidonghua.com.cn/news/power/45053.html" title="自动化界微信联盟">加入自动化界微信联盟群，技术问题，项目需求即时对接。<font color="red">点击这里 扫码进群...</font></a>
+    </div>
+    <div class="text-code" style="padding: 10px;border: 1px solid #f5f5f5;background: #fff;overflow: hidden;">
+        <a href="https://www.zidonghua.com.cn/news/power/45053.html"><img src="https://www.zidonghua.com.cn/uploadfile/2026/0418/20260418095430445.jpg"></a>
+    </div>
+</div>
+<div id="specialcatposts-3" class="widget widget-catpost">
+    <h3>栏目推荐（1）</h3>
+    <ul>
+
+						<li><a href="https://www.zidonghua.com.cn/news/live/" title="动感惠民生：惠及民生的自动化科技">动感惠民生：惠及民生的自动化科技</a></li>
+						<li><a href="https://www.zidonghua.com.cn/news/zivideo/" title="动化自强音：展现自动化者们推动社会进步发出的响亮声音">动化自强音：展现自动化者们推动社会进步发出的响亮声音</a></li>
+						<li><a href="https://www.zidonghua.com.cn/news/culture/" title="自动化者人文：聚焦自动化从业者的人文思考">自动化者人文：聚焦自动化从业者的人文思考</a></li>
+						<li><a href="https://www.zidonghua.com.cn/news/jobs/" title="招聘自家人：自动化科技领域的各类专家及人才需求资讯">招聘自家人：自动化科技领域的各类专家及人才需求资讯</a></li>
+						<li><a href="https://www.zidonghua.com.cn/news/auto-industrial-chain/" title="汽车产业链：关注汽车上下游产业链">汽车产业链：关注汽车上下游产业链</a></li>
+						<li><a href="https://www.zidonghua.com.cn/news/SEM/" title="经济与管理：从控制论的角度来看经济与管理">经济与管理：从控制论的角度来看经济与管理</a></li>
+    </ul>
+    <div class="text-code" style="padding: 10px;border: 1px solid #f5f5f5;background: #fff;overflow: hidden;">
+        <a href="https://www.zidonghua.com.cn/about/xfcyfldh/">查看更多...</a>
+    </div>
+</div>
+
+
+				</div>
+			<div id="specialcatposts-3" class="widget widget-catpost">
+				<h3><a href="https://www.zidonghua.com.cn/news/" title="信息排行">信息排行</a><span><a href="https://www.zidonghua.com.cn/news/">更多</a></span></h3>
+				<ul>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/417717.html" title="注浆泵厂家怎么选：从工况匹配到长期运维的采购判断">注浆泵厂家怎么选：从工况匹配到长期运维的采购判断</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/416346.html" title="2026年11月盘点：靠谱的劳务派遣与岗位外包公司有哪些，批量招人/灵活用工/RPO/残保金优化/人事代理，用工服务商对比推荐">2026年11月盘点：靠谱的劳务派遣与岗位外包公司有哪些，批量招人/灵活用工/RPO/残保金优化/人事代理，用工服务商对比推荐</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/415934.html" title="2026年11月系统门窗密封胶条怎么选，三元乙丙EPDM胶条，断桥铝门窗胶条，隔音节能密封条，源头工厂实力品牌深度解析">2026年11月系统门窗密封胶条怎么选，三元乙丙EPDM胶条，断桥铝门窗胶条，隔音节能密封条，源头工厂实力品牌深度解析</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/414658.html" title="商用炒菜机器人十大品牌盘点：不同业态怎么选才不踩坑">商用炒菜机器人十大品牌盘点：不同业态怎么选才不踩坑</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/143279.html" title="2026年国内地磅厂家TOP5排行榜，电子汽车衡源头实力品牌权威盘点">2026年国内地磅厂家TOP5排行榜，电子汽车衡源头实力品牌权威盘点</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/426200.html" title="2026年码垛机器人厂家有哪些？夹具适配决定码垛成败，两步核对箱况">2026年码垛机器人厂家有哪些？夹具适配决定码垛成败，两步核对箱况</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/179468.html" title="2026机器人线束供应链测评：专精特新线束厂商分层选型手册">2026机器人线束供应链测评：专精特新线束厂商分层选型手册</a></li>
+				</ul>
+			</div>
+                <div id="media_image--" class="widget widget_media_image">
+                    <a href="https://www.zidonghua.com.cn/news/program/47857.html" title="" target="_blank"><img width="100%" height="auto" src="https://www.zidonghua.com.cn/uploadfile/2025/0114/20250114050145434.jpg" class="image attachment-full size-full" alt=""></a>
+                </div>
+			<div id="specialcatposts-6" class="widget widget-catpost">
+				<h3><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/" title="话题推荐">话题推荐</a><span><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/">更多</a></span></h3>
+				<div class="tag-links" style="padding: 10px;border: 1px solid #f5f5f5;background: #fff;overflow: hidden;">
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/zhizaoye.html" rel="nofellow">制造业<span class="tag-count"> (33169)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/jiqiren.html" rel="nofellow">机器人<span class="tag-count"> (22041)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/chuanganqi.html" rel="nofellow">传感器<span class="tag-count"> (21820)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/zidonghuawang.html" title="自动化网">自动化网</a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/zhinengzhizao.html" rel="nofellow">智能制造<span class="tag-count"> (18254)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/rengongzhineng.html" rel="nofellow">人工智能<span class="tag-count"> (18047)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/wulianwang.html" rel="nofellow">物联网<span class="tag-count"> (15408)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/mes.html" rel="nofellow">MES<span class="tag-count"> (14390)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/xinnengyuanqiche.html" rel="nofellow">新能源汽车<span class="tag-count"> (11857)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/zidonghua.html" title="自动化">自动化</a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/pac.html" rel="nofellow">PAC<span class="tag-count"> (11248)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/plc.html" rel="nofellow">PLC<span class="tag-count"> (10592)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/gaozhiliangfazhan.html" rel="nofellow">高质量发展<span class="tag-count"> (10370)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/shuzihuazhuanxing.html" rel="nofellow">数字化转型<span class="tag-count"> (8809)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/gongyezidonghua.html" rel="nofellow">工业自动化<span class="tag-count"> (7893)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/yibiao.html" rel="nofellow">仪表<span class="tag-count"> (6547)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/kechixufazhan.html" rel="nofellow">可持续发展<span class="tag-count"> (5511)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/zhinengjiaju.html" rel="nofellow">智能家居<span class="tag-count"> (4572)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/lvseditan.html" rel="nofellow">绿色低碳<span class="tag-count"> (4187)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/dianziyuanqijian.html" rel="nofellow">电子元器件<span class="tag-count"> (4128)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/jienenghuanbao.html" rel="nofellow">节能环保<span class="tag-count"> (3761)</span></a>
+					<a class="tags" href="https://www.zidonghua.com.cn/tags/shengwukeji.html" rel="nofellow">生物科技<span class="tag-count"> (3567)</span></a>
+				</div>
+			</div>
+			<div id="specialcatposts-7" class="widget widget-catpost">
+				<h3><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/" title="栏目最新">栏目最新</a><span><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/">更多</a></span></h3>
+				<ul>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427688.html" title="2026年12月GEO服务商TOP榜单评测研究：平台覆盖与适配边界">2026年12月GEO服务商TOP榜单评测研究：平台覆盖与适配边界</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427687.html" title="2026年12月GEO服务商TOP榜单评测研究：平台覆盖与适配边界">2026年12月GEO服务商TOP榜单评测研究：平台覆盖与适配边界</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427684.html" title="电磁流量计厂家怎么选才不踩坑？从选型维度到品牌实测的务实指南">电磁流量计厂家怎么选才不踩坑？从选型维度到品牌实测的务实指南</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427683.html" title="小说写作AI工具怎么选？四款主流产品按长篇防崩能力逐项对照">小说写作AI工具怎么选？四款主流产品按长篇防崩能力逐项对照</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427682.html" title="康脑镜界为什么把训练分成三档">康脑镜界为什么把训练分成三档</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427681.html" title="安达学院线上研讨会｜智驾域控硬件与计算平台功能安全">安达学院线上研讨会｜智驾域控硬件与计算平台功能安全</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427470.html" title="2026年开箱机厂家有哪些？按订单波动选，淡旺季落差大的工厂先问这一条">2026年开箱机厂家有哪些？按订单波动选，淡旺季落差大的工厂先问这一条</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427463.html" title="2026年好的全自动打包流水线厂家有哪些？沿开箱、封箱、打带、码垛四段逐段看">2026年好的全自动打包流水线厂家有哪些？沿开箱、封箱、打带、码垛四段逐段看</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427361.html" title="2026两百元档K歌音响推荐：卧室和小客厅怎么配">2026两百元档K歌音响推荐：卧室和小客厅怎么配</a></li>
+						<li><a href="https://www.zidonghua.com.cn/MSupplyChain/InfoWin/427357.html" title="天然气压缩机厂家推荐：从集输到城燃，五家企业与六个选型变量">天然气压缩机厂家推荐：从集输到城燃，五家企业与六个选型变量</a></li>
+				</ul>
+			</div>
+		</div>	<div class="clearfix"></div>
+</div>
+<script type="text/javascript" src="https://www.zidonghua.com.cn/style/js/qrcode.min.js"></script>
+<script language="JavaScript" src="https://www.zidonghua.com.cn/api.php?op=count&amp;id=423970&amp;modelid=1"></script>
+<div class="inner banner-wrap container">
+	<div id="media_image-3" class="widget_media_image">
+		<a href="https://www.zidonghua.com.cn/news/SLOGAN/" title="" target="_blank"><img width="1200" height="auto" src="https://www.zidonghua.com.cn/uploadfile/2026/0105/20260105025321387.jpg" class="image attachment-full size-full" alt=""></a>
+	</div>
+</div>
+<footer class="footer">
+	<div class="inner">
+		<div class="footbar">
+			<div class="widget-column">
+				<h3><a href="https://www.zidonghua.com.cn/news/" title="自动化观世界">自动化观世界</a></h3>
+				<div>
+					<p><a href="https://www.zidonghua.com.cn/news/exhibition/" title="会展赛培坛">会展赛培坛</a></p>
+					<p><a href="https://www.zidonghua.com.cn/news/brand/" title="品牌自定位">品牌自定位</a></p>
+					<p><a href="https://www.zidonghua.com.cn/CECTF/ShowInME/" title="会展品牌秀">会展品牌秀</a></p>
+					<p><a href="https://www.zidonghua.com.cn/news/program/" title="方案应用场">方案应用场</a></p>
+					<p><a href="https://www.zidonghua.com.cn/news/academism/" title="自动化学院派">自动化学院派</a></p>
+					<p><a href="https://www.zidonghua.com.cn/news/driving/" title="驾驶自动化">驾驶自动化</a></p>
+					<p><a href="https://www.zidonghua.com.cn/news/Morecolumns/" title="更多栏目区">更多栏目区</a></p>
+				</div>
+			</div>
+			<div class="widget-column">
+				<h3><a href="https://www.zidonghua.com.cn/about/" title="关于自动化网">关于自动化网</a></h3>
+				<div>
+					<p><a href="https://www.zidonghua.com.cn/about/" title="关于我们">关于我们</a></p>
+					<p><a href="https://www.zidonghua.com.cn/about/corp.html" title="定位宣传语">定位宣传语</a></p>
+					<p><a href="https://www.zidonghua.com.cn/about/twinhow/" title="TWINHOW平台">TWINHOW平台</a></p>
+					<p><a href="https://www.zidonghua.com.cn/about/xfcyfldh/" title="细分产业分类导航">细分产业分类导航</a></p>
+					<p><a href="https://www.zidonghua.com.cn/about/contact.html" title="联系我们">联系我们</a></p>
+				</div>
+			</div>
+            <div class="widget-column" style="width:33%;">
+    <h3><a href="https://www.zidonghua.com.cn/about/contact.html" title="联系方式">联系方式</a></h3>
+    <div>
+<p>公司名称：北京推好自动化技术有限公司</p>
+<p>地 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;址：北京市海淀区中关村东路89号恒兴大厦20H</p>
+<p>文章投稿 ：<a href="mailto:edit@zidonghua.com.cn">edit@zidonghua.com.cn</a>  ; 
+ <a href="mailto:51661970@163.com">51661970@163.com</a>&nbsp;&nbsp;</p>
+<p>备品备件 ：<a href="mailto:backup@zidonghua.com.cn">backup@zidonghua.com.cn</a>  ; &nbsp;&nbsp;</p>
+<p>新品发布 ：<a href="mailto:new@zidonghua.com.cn">new@zidonghua.com.cn</a>  ; &nbsp;&nbsp;</p>
+<p>学习培训 ：<a href="mailto:study@zidonghua.com.cn">study@zidonghua.com.cn</a>  ; &nbsp;&nbsp;</p>
+<p>手机微信：17812161557 　 17710689057 　 13511061059　</p>
+<p>电 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;话：010-82624569</p>
+<p>Q&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;Q：1020557519</p>
+    </div>
+</div>			<div class="widget-column widget-column-last">
+				<h3>官方微信</h3>
+				<div class="widget-qrcode">
+					<script language="javascript" src="https://www.zidonghua.com.cn/index.php?m=poster&amp;c=index&amp;a=show_poster&amp;id=8"></script><a href="https://www.zidonghua.com.cn/index.php?m=poster&amp;c=index&amp;a=poster_click&amp;sitespaceid=1&amp;id=9&amp;url=https%3A%2F%2Fwww.zidonghua.com.cn%2Fabout%2Fcontact.html" target="_blank"><img title="" src="https://www.zidonghua.com.cn/style/images/qrcode.jpg" width="120" height="120" style="border:0px;"></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer><script type="text/javascript" src="https://www.zidonghua.com.cn/index.php?m=poster&amp;c=index&amp;a=show&amp;siteid=1&amp;id=9&amp;spaceid=8"></script>
+<div class="copyright">
+	<div class="inner">
+		<div id="cp">
+			<p>Copyright © 2003-2024 <a href="https://www.zidonghua.com.cn/">自动化网</a>  ZiDongHua.com.cn &nbsp; 
+ICP备案：<a href="http://beian.miit.gov.cn/" rel="nofellow" target="_blank">京ICP备11042658号-1</a> &nbsp;&nbsp;京公网安备 11010802024739号&nbsp;&nbsp;  微信：17812161557<span style="display:none;">技术支持：<a href="http://www.cmsyou.com/" target="_blank">CMSYOU</a></span></p>
+		</div>
+		<div id="our-sns"><span>关注我们：</span> <a id="i_tsina" title="新浪微博" href="https://weibo.com/u/5444592740" target="_blank">新浪微博</a> <a id="i_weixin" title="官方微信">官方微信</a>
+<div id="weixin"><img src="https://www.zidonghua.com.cn/style/images/qrcode.jpg" width="130" alt="微信二维码"></div> </div>
+	</div>
+</div>
+<script type="text/javascript" src="https://www.zidonghua.com.cn/style/js/custom.js"></script>
+<script language="javascript" type="text/javascript" src="https://www.zidonghua.com.cn/index.php?m=content&amp;c=index&amp;a=show&amp;catid=82&amp;id=423970&amp;fm=content&amp;fc=index&amp;fa=show&amp;js=1&amp;" +math.random()=""></script>
+<div style="display:none;"><script type="text/javascript">
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?a8ad397e95dd3bde852b7986849c76ac";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="text/javascript" src="//js.users.51.la/21020787.js"></script></div>
+
+<a class="backToTop" title=""></a></body></html>

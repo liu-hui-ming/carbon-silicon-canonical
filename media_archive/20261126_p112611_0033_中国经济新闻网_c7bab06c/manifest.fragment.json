@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 33,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "中国经济新闻网",
+  "url": "https://new.cet.com.cn/cms/show-10677835.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_中国经济新闻网.md": {
+      "sha256": "afbcfccf7942911f787068a8d208572c5a5a566cb1018996425f733b6a0f1732",
+      "bytes": 20083
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_中国经济新闻网_snapshot.png": {
+      "sha256": "c5b78a7eca61493b6b3f13193cf2f23e1aedce2386f579950b4278ebbbf0b742",
+      "bytes": 1968851
+    }
+  }
+}

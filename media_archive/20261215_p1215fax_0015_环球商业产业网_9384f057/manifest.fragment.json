@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 15,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2222.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_环球商业产业网.md": {
+      "sha256": "744dd3db799fbd875f93125b306f9e9c2d88044c69088c2bfef4b22e0fbd688f",
+      "bytes": 349
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_环球商业产业网_snapshot.png": {
+      "sha256": "ef815cb10e8d04537b1176adec6f38e4ddbe26f80f97df6312fd6de97319aa66",
+      "bytes": 1675322
+    }
+  }
+}

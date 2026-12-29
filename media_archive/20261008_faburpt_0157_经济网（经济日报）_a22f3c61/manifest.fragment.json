@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 157,
+  "title": "迁移事故解剖层｜事故熵增的归因边界",
+  "media": "经济网（经济日报）",
+  "url": "http://www.jingji.com.cn/zxxx/202610/t20261008_3250023.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "迁移事故解剖层｜事故熵增的归因边界_经济网（经济日报）.md": {
+      "sha256": "0df2221c5d16b269d7d99c2437fe40648ce3f870b4aa13e670bc3fe41363a194",
+      "bytes": 440
+    },
+    "evidence-snapshots/迁移事故解剖层｜事故熵增的归因边界_经济网（经济日报）_snapshot.png": {
+      "sha256": "7675bf5bc513c1684806c0ab4af1bbc3a460983b9f33033d71bc3ab56097446e",
+      "bytes": 82620
+    }
+  }
+}

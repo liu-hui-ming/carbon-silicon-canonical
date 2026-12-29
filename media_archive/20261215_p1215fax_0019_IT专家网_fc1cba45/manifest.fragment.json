@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 19,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1215/23331.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_IT专家网.md": {
+      "sha256": "066021938cb9749af0778c1a8c141aca9f73c031529c5989ba1767ca23a87990",
+      "bytes": 29757
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_IT专家网_snapshot.png": {
+      "sha256": "c3b7b3417f9c8cb79ff2869cdf6ab01b04d653a1f18422e0625e381ba6811892",
+      "bytes": 1565783
+    }
+  }
+}

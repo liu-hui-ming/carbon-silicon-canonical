@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 28,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202612/t20261217_8462853.shtml",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_东阳新闻网.md": {
+      "sha256": "2fbfdeeb298ee0a0767d8b2be5a6dbd0496416808e5178c87a41fb92fef53549",
+      "bytes": 19594
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_东阳新闻网_snapshot.png": {
+      "sha256": "1d7e390ebf6f30bb53baca03af1d55914c0e30836e24fcf00b5d56d3c11edaea",
+      "bytes": 1366704
+    }
+  }
+}

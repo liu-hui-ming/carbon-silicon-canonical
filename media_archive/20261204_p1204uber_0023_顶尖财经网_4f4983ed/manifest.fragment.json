@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 23,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2072.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_顶尖财经网.md": {
+      "sha256": "1699e76888cde69e5a755c054d80d4537f4d6f476a80a96c8c1644e1e069f35f",
+      "bytes": 7347
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_顶尖财经网_snapshot.png": {
+      "sha256": "e8965e85d2d54e6b92f91e80d1046dbb28997e4af537b8d596bb0c0d0037317a",
+      "bytes": 1218054
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 19,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1217/23447.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_IT专家网.md": {
+      "sha256": "c702f0cd1641c5f4e41131a2a076d5cc2ddd1724b00a0cffecbe6d834018b743",
+      "bytes": 23946
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_IT专家网_snapshot.png": {
+      "sha256": "a7cae653d2dd4fb61a21a2616f34080bf6df1d0bb76da00e329fedb611531e4f",
+      "bytes": 1439127
+    }
+  }
+}

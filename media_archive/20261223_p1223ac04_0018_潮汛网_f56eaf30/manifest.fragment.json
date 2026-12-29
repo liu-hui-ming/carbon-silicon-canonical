@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 18,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/z1y97gpc",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_潮汛网.md": {
+      "sha256": "77a4472353557e4057d9d1da2becaec84c4e997ffb93831a5e1318f3f3d6fecc",
+      "bytes": 48384
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_潮汛网_snapshot.png": {
+      "sha256": "0ca90de4442a116137bf3843e75df41c48dcdaebb8117ee8ca6705606d9c6360",
+      "bytes": 1598426
+    }
+  }
+}

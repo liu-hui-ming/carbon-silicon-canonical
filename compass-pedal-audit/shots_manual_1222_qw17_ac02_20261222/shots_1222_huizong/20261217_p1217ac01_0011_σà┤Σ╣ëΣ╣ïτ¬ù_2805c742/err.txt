@@ -1,0 +1,39 @@
+[80592:19398763:1222/204540.534132:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[80592:19398763:1222/204540.537943:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[80592:19398763:1222/204540.538038:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[80592:19398763:1222/204540.538142:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[80586:19398696:1222/204541.739302:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204541.739402:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204543.224880:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204543.380632:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80593:19398770:1222/204545.528498:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -200
+[80586:19398696:1222/204614.601771:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204614.752340:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.640842:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.641101:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.813024:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.819684:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.819735:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.820910:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80586:19398696:1222/204644.820967:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.823 s for parse_start 0.01 s
+[80646:19401387:1222/204646.250267:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[80646:19401387:1222/204646.253421:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[80646:19401387:1222/204646.256809:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[80646:19401387:1222/204646.256912:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[80640:19401254:1222/204647.436030:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204647.436099:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204649.005369:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204649.156873:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80647:19401379:1222/204651.221003:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -200
+[80640:19401254:1222/204720.193674:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204720.193864:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.240016:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.240082:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.720532:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.722137:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.722175:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.722959:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+[80640:19401254:1222/204750.722979:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.875 s for parse_start 0.01 s
+1791228 bytes written to file shots_1222_huizong/20261217_p1217ac01_0011_兴义之窗_2805c742/page_screenshot.png

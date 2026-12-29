@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-uber-1530",
+  "seq": 22,
+  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3208",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_果壳科技网.md": {
+      "sha256": "72454ddd6fcbe746b258d8fb262e65412701d960bc6e14ae8c8f2ddceb4cc78f",
+      "bytes": 403
+    },
+    "evidence-snapshots/碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_果壳科技网_snapshot.png": {
+      "sha256": "2f0985bbc6c0c97fd7c8ac85b41366b5f071eb6bf888e6ea0cb5b30808b3a9e4",
+      "bytes": 2514199
+    }
+  }
+}

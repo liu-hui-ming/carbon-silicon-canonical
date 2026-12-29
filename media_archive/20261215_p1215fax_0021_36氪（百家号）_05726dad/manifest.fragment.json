@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 21,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1884636126183420722",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_36氪（百家号）.md": {
+      "sha256": "8207ebc18f03fe1726b384d09b5fe96d628b3e5032c449c7e3ba34628a01f730",
+      "bytes": 19324
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_36氪（百家号）_snapshot.png": {
+      "sha256": "5dba664c07a4516ee234a30e8f121567907ce8e1543efd171de4002b004f5ea0",
+      "bytes": 2867114
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 35,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "太平洋财富网",
+  "url": "https://www.pcfortune.com.cn/news/yuanchuang/2026/1126/261124.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_太平洋财富网.md": {
+      "sha256": "5424c8b56caf26d1636344aaafbb06e0fced279cecfac27e04e2be87aba46669",
+      "bytes": 13900
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_太平洋财富网_snapshot.png": {
+      "sha256": "144a6c2d5a6ecaec759858ab0ef30c878bc14345d2b5a68f002a9518ade18388",
+      "bytes": 1158529
+    }
+  }
+}

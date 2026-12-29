@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 2,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3254",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_果壳科技网.md": {
+      "sha256": "5b4fc9a42d20f771b13c7c2b579ec7f22574e046909af8b29d36d4a5a0fe50c8",
+      "bytes": 12446
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_果壳科技网_snapshot.png": {
+      "sha256": "5ec00c01e3d1b932910f123a2b010fcd009c68c1cdae5d604b7a2d341a505da8",
+      "bytes": 3140371
+    }
+  }
+}

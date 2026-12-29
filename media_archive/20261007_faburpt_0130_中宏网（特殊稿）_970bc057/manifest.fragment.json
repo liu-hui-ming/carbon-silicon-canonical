@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-07",
+  "campaign": "fabu-report",
+  "seq": 130,
+  "title": "碳硅道统《AI安全与文明治理法典》188集 · 七层体系目录",
+  "media": "中宏网（特殊稿）",
+  "url": "https://www.zhonghongwang.com/show-140-474162-1.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统《AI安全与文明治理法典》188集 · 七层体系目录_中宏网（特殊稿）.md": {
+      "sha256": "1a70a2c78d01e4ed033a1b12328c12743e0e8495fa6e70b96176395d2bd50668",
+      "bytes": 12464
+    },
+    "evidence-snapshots/碳硅道统《AI安全与文明治理法典》188集 · 七层体系目录_中宏网（特殊稿）_snapshot.png": {
+      "sha256": "9bfe3d48ab5e7ad1c0585a842a371565b926416a95ee72e98c69932354944cc2",
+      "bytes": 1016474
+    }
+  }
+}

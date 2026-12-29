@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 33,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37639.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_虎嗅科技日报.md": {
+      "sha256": "e6e704acd6ec905cb502d8150c74796c3dad31ee97d66f473ac13ca0d6bc840f",
+      "bytes": 25629
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_虎嗅科技日报_snapshot.png": {
+      "sha256": "a9676e3ee3a9c42fb7d4c8b3a9ac66ab5b8f121a4938dc07766e537883e8cac2",
+      "bytes": 1452068
+    }
+  }
+}

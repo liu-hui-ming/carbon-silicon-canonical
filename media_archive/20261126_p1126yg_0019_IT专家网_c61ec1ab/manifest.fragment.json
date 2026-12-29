@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1126/22066.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_IT专家网.md": {
+      "sha256": "e96e80e1cbc1b78319769a057bc9cf48eb75bcc9462ef83da06a1a5b18285596",
+      "bytes": 23199
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_IT专家网_snapshot.png": {
+      "sha256": "927809a1754c68441cfb43fe8550ae0ca910d36e5d4825a32b7151d430978785",
+      "bytes": 1379743
+    }
+  }
+}

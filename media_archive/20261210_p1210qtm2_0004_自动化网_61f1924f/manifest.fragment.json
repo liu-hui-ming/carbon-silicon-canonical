@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-10",
+  "campaign": "pub-1210-quantum-guoneng2",
+  "seq": 4,
+  "title": "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）",
+  "media": "自动化网",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/BizChan/429098.html",
+  "submit_batch": "12月10号量子计算机算力版图二媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_自动化网.md": {
+      "sha256": "c228fcfe40f4da7a0ed46e59487abb8f3d2a8b3a644fcaf7ae3bb29a695a457e",
+      "bytes": 471
+    },
+    "evidence-snapshots/【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_自动化网_snapshot.png": {
+      "sha256": "945266dc8aeeec4863442c0bfea5f244b8f12610fc98275c9a4170d1d425fc6f",
+      "bytes": 1622236
+    }
+  }
+}

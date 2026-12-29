@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 137,
+  "title": "跨域顶层监管层｜监管者自身的跨域审计规则",
+  "media": "中宏网（特殊稿）",
+  "url": "https://www.zhonghongwang.com/show-140-474209-1.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "跨域顶层监管层｜监管者自身的跨域审计规则_中宏网（特殊稿）.md": {
+      "sha256": "4536bb8e1feaaaa103bcdeb6aba155c443278a10e6faca1f68a20e50fc6948e5",
+      "bytes": 5349
+    },
+    "evidence-snapshots/跨域顶层监管层｜监管者自身的跨域审计规则_中宏网（特殊稿）_snapshot.png": {
+      "sha256": "220f882ece7384b593f666a7637fb4851bfe45935a28baf34bfa8eaa00ae9115",
+      "bytes": 716984
+    }
+  }
+}

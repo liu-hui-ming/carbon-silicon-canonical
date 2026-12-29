@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 8,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "华讯科技网",
+  "url": "http://www.pgkeji.cn/n/3250.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_华讯科技网.md": {
+      "sha256": "b1b72c7d8b662cc0c3ec28e94c3203b50d004be41bf3b7ebd51f203cb3a71269",
+      "bytes": 6709
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_华讯科技网_snapshot.png": {
+      "sha256": "7833af17b02e5933ccf5f83b4fde03c942ceed54db6c45a2be82685eb0568c48",
+      "bytes": 875613
+    }
+  }
+}

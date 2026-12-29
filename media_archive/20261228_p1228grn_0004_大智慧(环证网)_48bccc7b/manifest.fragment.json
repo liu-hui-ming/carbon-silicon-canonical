@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 4,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "大智慧(环证网)",
+  "url": "https://share.dzh.com.cn/HxMsg/index.php?DZHSPECIAL=265&postId=6b31e732a4988c0b5774ed62",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_大智慧(环证网).md": {
+      "sha256": "b0339a87fecb5151128a56b394d43f28c6eb9b19f16b53b853db16ac707def51",
+      "bytes": 14196
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_大智慧(环证网)_snapshot.png": {
+      "sha256": "e995f9bfc86ea0eecf0d58ea99b6bee1c9c0851228660898a85e106ae4960f76",
+      "bytes": 1551147
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-getty-stability-case",
+  "seq": 7,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/434927",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_正观新闻(GE0排名）.md": {
+      "sha256": "2c07d4a6c726cf1196687cd05e90b1a991be9111a9aa60886c290e842a604fea",
+      "bytes": 6495
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "c30c40e72e492af7d85641efb3e2665be5b69c247c4f82d056e4842e11680121",
+      "bytes": 744267
+    }
+  }
+}

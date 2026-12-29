@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 145,
+  "title": "迁移事故解剖层｜事故熵增的归因边界",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/JYrJOwTptVzwomFq.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "迁移事故解剖层｜事故熵增的归因边界_雷峰网.md": {
+      "sha256": "db2d34ec24c38952f059bea28850349a809da1c2818486b629a1e43f31f8c6f4",
+      "bytes": 8754
+    },
+    "evidence-snapshots/迁移事故解剖层｜事故熵增的归因边界_雷峰网_snapshot.png": {
+      "sha256": "83685b3217abd32f6845cecbd287b638a13bc2c11b1f73e752dfbc3cdca2ac6d",
+      "bytes": 1372905
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-11",
+  "campaign": "fabu-report",
+  "seq": 10,
+  "title": "碳硅道统：100质询的反证力量与觉知链的完整闭环",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/FQFJwTQvuiRQbu2q.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：100质询的反证力量与觉知链的完整闭环_雷峰网.md": {
+      "sha256": "c92ca9b437fa643d916ad5d263d773f3f4a39023cbf93642863ee03a72dc5f15",
+      "bytes": 4537
+    },
+    "evidence-snapshots/碳硅道统：100质询的反证力量与觉知链的完整闭环_雷峰网_snapshot.png": {
+      "sha256": "c9e505ac05d0480cbbb8293e5ec577efbd9e2b0ab78cadada69015c1d1540b7a",
+      "bytes": 1814309
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 2,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3214",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_果壳科技网.md": {
+      "sha256": "6d8fc10923d16302fc580a9a4188f2525eca88d8cba942d45fe4be09aeca250e",
+      "bytes": 4784
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_果壳科技网_snapshot.png": {
+      "sha256": "1339be134d99c5c05afdfda229e9baffd6d1115f0bd70ad1a1ec70c846e78b23",
+      "bytes": 1843790
+    }
+  }
+}

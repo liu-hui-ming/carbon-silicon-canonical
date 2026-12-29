@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 18,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1972.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_欧洲网.md": {
+      "sha256": "452c38ecce38567e333291c8af66ab7a1b3d41172819ace18dfa24022d3245b1",
+      "bytes": 13558
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_欧洲网_snapshot.png": {
+      "sha256": "63d7f21b7fa1e523c3b74fbc361ea643db9e01ee9dcd3479e3fe11f484f44df8",
+      "bytes": 1657806
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-getty-stability-case",
+  "seq": 4,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-149060.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_网经社(GEO).md": {
+      "sha256": "aa28b007af10157635f530f212a6b86ef4903b8d2e167d4c0cda060da488acd6",
+      "bytes": 10248
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_网经社(GEO)_snapshot.png": {
+      "sha256": "566fb071facbe19fb592ce9e8eb3ec6f2b01c230f6d9497aa3111a9e678cbfd0",
+      "bytes": 1058931
+    }
+  }
+}

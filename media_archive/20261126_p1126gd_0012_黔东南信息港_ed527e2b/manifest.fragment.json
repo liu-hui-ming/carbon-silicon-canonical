@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 12,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1126/657428.shtml",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_黔东南信息港.md": {
+      "sha256": "128154965e07ab149af07faa4068bf2bc9390c70f83ff65f875ac85dacec2257",
+      "bytes": 40596
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_黔东南信息港_snapshot.png": {
+      "sha256": "49de9cb036fb9ae7b946ffa3cb843fa8b0bf86b2504991a5843efcb2fcc67156",
+      "bytes": 1674446
+    }
+  }
+}

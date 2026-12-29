@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 6,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1967.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_欧洲网.md": {
+      "sha256": "89b57d094860917b08523502b4f2a8976fda8645977f359d2b0fbcb22e8f98fc",
+      "bytes": 23764
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_欧洲网_snapshot.png": {
+      "sha256": "b21d313e7ac1b5c9813ae55966ca666b7326abe663e1b4ea66076a8f9fafe138",
+      "bytes": 1680957
+    }
+  }
+}

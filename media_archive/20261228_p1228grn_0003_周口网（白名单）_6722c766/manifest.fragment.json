@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 3,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "周口网（白名单）",
+  "url": "http://www.zkxww.com/news/zhzx/2026-12-28/24999.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_周口网（白名单）.md": {
+      "sha256": "21dbf4f134147e41bd307aa3c8a24ed6a97fc25712c98a92113cad5b9c7b7080",
+      "bytes": 16612
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_周口网（白名单）_snapshot.png": {
+      "sha256": "1b5551eb6b7a044d6fdb9eeb8628c4266b99d9f853f045c3a7543e0daf771cfa",
+      "bytes": 1331443
+    }
+  }
+}

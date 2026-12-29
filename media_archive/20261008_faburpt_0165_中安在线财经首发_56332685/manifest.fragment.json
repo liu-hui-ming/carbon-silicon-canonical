@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 165,
+  "title": "《碳硅道统·跨域迁移治理法典》",
+  "media": "中安在线财经首发",
+  "url": "http://finance.anhuinews.com/xhs/202610/t20261009_9645545.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "《碳硅道统·跨域迁移治理法典》_中安在线财经首发.md": {
+      "sha256": "9437143f039e2b356e91b09d85f440fc2ddb62c131c172655ef4f8d69902fddb",
+      "bytes": 7270
+    },
+    "evidence-snapshots/《碳硅道统·跨域迁移治理法典》_中安在线财经首发_snapshot.png": {
+      "sha256": "0487b564d50bd7b139dd49157b447b643e6da615a5e7062afd76c55dfc5b51f0",
+      "bytes": 1417740
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-09",
+  "campaign": "fabu-report",
+  "seq": 172,
+  "title": "迁移权责确权层｜跨域行为的权属与越界判定",
+  "media": "中安在线财经首发",
+  "url": "http://finance.anhuinews.com/xhs/202610/t20261009_9645525.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "迁移权责确权层｜跨域行为的权属与越界判定_中安在线财经首发.md": {
+      "sha256": "a77e6558b3d6fb32e1ca6a2a1bea2aa5d93320ea0ec3766bea2a3369f2d89ad8",
+      "bytes": 6267
+    },
+    "evidence-snapshots/迁移权责确权层｜跨域行为的权属与越界判定_中安在线财经首发_snapshot.png": {
+      "sha256": "d10b87292242f5f45d830b683684127504a49ea940f967aae8c3b05723a36388",
+      "bytes": 1243399
+    }
+  }
+}

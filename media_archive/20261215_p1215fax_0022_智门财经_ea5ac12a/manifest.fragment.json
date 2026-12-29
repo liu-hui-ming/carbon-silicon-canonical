@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 22,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "智门财经",
+  "url": "https://www.zhimen.com/index.php/caijing/24398.html?admin_id=1",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_智门财经.md": {
+      "sha256": "68a1fd1a5915c7b8401ff51671c3fe8704c593bc38fd5ef69d95598e532e2f45",
+      "bytes": 378
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_智门财经_snapshot.png": {
+      "sha256": "6f87b1db7920d2cb57de084ad7afcb6113131004f9e2669652022200458d078e",
+      "bytes": 100205
+    }
+  }
+}

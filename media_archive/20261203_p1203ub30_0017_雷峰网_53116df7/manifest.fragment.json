@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-uber-1530",
+  "seq": 17,
+  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_雷峰网.md": {
+      "sha256": "726f539329937be61ae9d8445c1b3653729e6ce59b463504834b95b74ab6045e",
+      "bytes": 8742
+    },
+    "evidence-snapshots/碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_雷峰网_snapshot.png": {
+      "sha256": "7903579c78e3d212c9a6a76078ebe1a2764adb61898912649ffb8e97d3ae53a4",
+      "bytes": 1653691
+    }
+  }
+}

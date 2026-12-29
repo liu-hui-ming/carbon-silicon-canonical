@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 4,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-197594.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_网经社(GEO).md": {
+      "sha256": "d878ff2cba767b46cac86067648a84ae791bd294b7e07ab7b7336ca8e8df7e74",
+      "bytes": 27010
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_网经社(GEO)_snapshot.png": {
+      "sha256": "24e3c401d491b33b6796ad2105169b75cea18a3932eb194cbddb2b2b9dea549a",
+      "bytes": 1366009
+    }
+  }
+}

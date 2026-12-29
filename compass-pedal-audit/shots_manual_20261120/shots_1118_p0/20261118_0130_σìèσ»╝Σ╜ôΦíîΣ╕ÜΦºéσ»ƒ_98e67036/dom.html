@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8" />
+	<title>碳硅道统｜EUV光刻膜寿命评判隐患：加速实验的标尺，缺一条长时稳态基准线 - 半导体行业观察</title>
+	<meta name="keywords" content="半导体，微电子，芯片，集成电路，元器件，晶圆，封装，测试，EDA，IP，射频，模拟，数字，射频，通信，AI，汽车，测试测量">
+	<meta name="description" content="【导读】当前EUV光刻领域，行业大量采用短脉冲加速辐照实验，筛选Ru封帽、碳插层、B₄C阻隔层等改性Mo Si多层反射镜方案。加速实验具备高效   ">
+	<link rel="stylesheet" href="/statics/style2017/css/reset.css" />
+	<link rel="stylesheet" href="/statics/style2017/css/jalendar.css" />
+	<link rel="stylesheet" href="/statics/style2017/css/shouye.css" />
+	<script src="/statics/style2017/js/jquery.1.8.js" type="text/javascript" ></script>
+	<script src="/statics/style2017/js/common.js" type="text/javascript" ></script>
+</head>
+<body>
+
+		<div id="wrap" class="content">
+			<!--头部开始-->
+			<div class="header">
+				<div class="header-cont clearfix">
+					<a href="/"  class="logo"></a>
+					<div class="h-right clearfix">
+						<form name="search" action="/index.php" id="search" type="get">
+						   <input name="m" value="search" type="hidden">
+						   <input name="c" value="index" type="hidden">
+						   <input name="a" value="init" type="hidden">
+						   <input name="typeid" value="" id="typeid" type="hidden">
+						   <input name="siteid" value="1" id="siteid" type="hidden">
+						    <div class="search">
+							<input class="txt" name="q" type="text" placeholder="猜你喜欢的" />
+							<a href="javascript:;" onclick='$("#search").submit();' class="search-sure"></a>
+						   </div>
+						</form>
+						<!--<div class="user">
+							<a href="javascript:;" class="sign user-btn">注册</a>
+							<a href="javascript:;" class="login user-btn">登录</a>
+						</div>-->
+					</div>
+				</div>
+			</div>
+			<!--头部结束-->
+
+			<div class="cont clearfix">
+				<!--内容区左边开始-->
+				<div class="c-l">
+					
+										<!--导航开始-->
+					<ul class="l-nav clearfix">
+						<li class=" com">
+							<a href="/" target="_blank">首页</a>
+						</li>
+																		   																<li class=" com">
+									<a href="http://www.semi-insights.com/list/19.shtml" class="btn-more" target="_blank">设备材料</a>
+																											   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   									      									   																		   									      									   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																												<div class="more-c">
+																																	<a href="http://www.semi-insights.com/list/20.shtml" target="_blank">设备</a>
+																																	<a href="http://www.semi-insights.com/list/21.shtml" target="_blank">材料</a>
+																					</div>
+																	</li>
+						   																<li class=" com">
+									<a href="http://www.semi-insights.com/list/22.shtml" class="btn-more" target="_blank">芯片设计</a>
+																											   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   									      									   																		   									      									   																		   									      									   																		   									      									   																		   									      									   																		   									      									   																		   									      									   																		   									      									   																		   									      									   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																												<div class="more-c">
+																																	<a href="http://www.semi-insights.com/list/23.shtml" target="_blank">电子元件</a>
+																																	<a href="http://www.semi-insights.com/list/24.shtml" target="_blank">EDA工具</a>
+																																	<a href="http://www.semi-insights.com/list/25.shtml" target="_blank">模拟电路</a>
+																																	<a href="http://www.semi-insights.com/list/26.shtml" target="_blank">微处理器</a>
+																																	<a href="http://www.semi-insights.com/a/Logic_IC/" target="_blank">逻辑IC</a>
+																																	<a href="http://www.semi-insights.com/list/28.shtml" target="_blank">存储器</a>
+																																	<a href="http://www.semi-insights.com/list/29.shtml" target="_blank">传感器</a>
+																																	<a href="http://www.semi-insights.com/list/30.shtml" target="_blank">分立器件</a>
+																																	<a href="http://www.semi-insights.com/list/31.shtml" target="_blank">光学器件</a>
+																					</div>
+																	</li>
+						   																<li class=" com">
+									<a href="http://www.semi-insights.com/list/32.shtml" class="btn-more" target="_blank">芯片制造</a>
+																											   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   									      									   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																												<div class="more-c">
+																																	<a href="http://www.semi-insights.com/list/33.shtml" target="_blank">芯片制造</a>
+																					</div>
+																	</li>
+						   																<li class=" com">
+									<a href="http://www.semi-insights.com/list/34.shtml" class="btn-more" target="_blank">封装测试</a>
+																											   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   									      									   																		   																		   																		   																		   																		   																		   																		   																		   																												<div class="more-c">
+																																	<a href="http://www.semi-insights.com/list/35.shtml" target="_blank">封装测试</a>
+																					</div>
+																	</li>
+						   																<li class=" com">
+									<a href="http://www.semi-insights.com/list/47.shtml" class="btn-more" target="_blank">湾芯展</a>
+																											   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																										</li>
+						   																<li class=" com">
+									<a href="http://www.semi-insights.com/list/48.shtml" class="btn-more" target="_blank">WAIC 2026</a>
+																											   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																		   																										</li>
+						   											</ul>
+					<!--导航结束-->					
+					<!--页面导航开始-->
+					<div class="page-nav">
+						<a href="http://www.semi-insights.com">首页</a><span>&nbsp;&nbsp;&gt;&nbsp;&nbsp; </span><a href="http://www.semi-insights.com/list/15.shtml">半导体</a> > 						<span>正文</span>
+					</div>
+					<!--页面导航结束-->
+					<!--正文开始-->
+					<div class="article">
+						<h1>碳硅道统｜EUV光刻膜寿命评判隐患：加速实验的标尺，缺一条长时稳态基准线</h1>
+						<div class="a-nav clearfix">
+							<div class="left">
+
+							</div>
+							<div class="right">
+																<span class="date">2026-11-09</span>
+								<span class="time">15:21:04</span>
+								<span class="source">来源: 黄清佳</span>
+							</div>
+						</div>
+						<div class="a-cont clearfix">
+							<div class="left">
+								<div class="click">
+									<span class="num" id="hits"></span><span>点击</span>
+								</div>
+							</div>
+
+							<div class="right news_content">
+							    								<div >【导读】当前EUV光刻领域，行业大量采用短脉冲加速辐照实验，筛选Ru封帽、碳插层、B₄C阻隔层等改性Mo/Si多层反射镜方案。加速实验具备高效、低成本的优势，适合海量材料初筛。但脉冲辐照和量产机台的连续稳态辐照，二者的物理损伤机制并不完全等同。</div>
+<div >&nbsp;</div>
+<div >如果长期缺失量产工况下长时稳态实测的共同参照基线，当产业推进到量产寿命评估阶段，很有可能出现不同实验室对同一种改性膜的寿命排序互相矛盾的局面，进而引发样机反复试错、技术路线判断分歧等现实工程代价。本文基于工程现实推演潜在风险，不否定现有的改性技术路线，也不要求即刻开展新的专项实验。</div>
+<div >&nbsp;</div>
+<div ><strong>脉冲与稳态：不可忽略的物理鸿沟</strong></div>
+<div >&nbsp;</div>
+<div >Mo/Si多层反射镜是13.5nm EUV光刻光学系统的核心部件。在EUV光子持续轰击下，薄膜内部会发生界面原子互扩散、空位聚集气泡成核、残余气体诱发氧化、热循环带来表面粗糙度抬升等多重损伤。多种损伤会互相耦合放大，损伤发展快慢，和光子入射方式、热累积过程、腔内气体环境紧密相关。</div>
+<div >&nbsp;</div>
+<div >短脉冲高通量加速实验，是现在行业主流的评估手段。它的优势十分突出：样品消耗少、实验周期短，可以快速完成大批量候选材料的海选过滤。但必须正视一个客观物理现实：脉冲工况与量产连续稳态工况之间存在难以忽略的鸿沟。</div>
+<div >&nbsp;</div>
+<div >两种工况下光子入射时序、瞬态热累积、缺陷成核长大模式、残余气体化学反应路径处于不同物理边界。部分高通量加速条件下被激活的损伤通道，在量产稳态功率下并不会成为主导失效模式。加速‑稳态外推偏差不存在普适的换算常数，偏差会随着功率密度、累积剂量、膜系结构、腔内气氛动态发生变化。</div>
+<div >&nbsp;</div>
+<div >换言之，脉冲实验测出来的损伤阈值优势，并不能直接等同于器件在量产环境下的长期服役增益。仿真推演可以辅助理解物理机理，但不能替代实测证据。</div>
+<div >&nbsp;</div>
+<div ><strong>行业当下的现实选择</strong></div>
+<div >&nbsp;</div>
+<div >受制于设备成本、运行门槛，量产级长时连续EUV辐照实验开展难度很高。工程实践当中，本应只承担材料初筛功能的加速实验，正在被用来评判改性膜的长期量产寿命。也就是用初筛级别的实验证据，直接推导量产寿命的终判结论。</div>
+<div >&nbsp;</div>
+<div ><strong>产业演进的三阶段推演</strong></div>
+<div >&nbsp;</div>
+<div >我们可以把改性膜评估的产业演进，划分为可以观测的三个阶段，风险会沿着工程链条逐步递延。</div>
+<div >&nbsp;</div>
+<div >阶段一：材料初筛</div>
+<div >&nbsp;</div>
+<div >行业依靠短脉冲损伤阈值完成海量改性方案海选，淘汰明显劣化的样品。这个阶段，外推偏差带来的矛盾并不会凸显，行业关注点集中在脉冲损伤阈值的高低。当大量候选完成筛选，少数头部方案收敛之后，产业必然会进入更贴近整机真实条件的样机验证环节。</div>
+<div >&nbsp;</div>
+<div >阶段二：子系统样机验证</div>
+<div >&nbsp;</div>
+<div >部分在加速实验中表现优异的改性膜进入样机长时测试，会出现性能无法复现，甚至性能排序反转的现象。在实际工作中，这类不一致往往会被简单归因为样品批次差异、机台工艺波动、样机固有数据波动。异常现象被记录归档，但很少向上追溯评估标尺本身的系统偏差。矛盾不会消失，只是向后递延。</div>
+<div >&nbsp;</div>
+<div >阶段三：量产服役寿命评判</div>
+<div >&nbsp;</div>
+<div >当矛盾递延到最终决策环节，到了需要做量产寿命预算、运维周期规划、技术路线取舍的阶段，被递延的矛盾将会集中暴露。</div>
+<div >&nbsp;</div>
+<div >如果行业仍沿用未经长时稳态校准的加速标尺，不同实验室对同一改性膜的寿命排序将出现不可调和的分歧</div>
+<div >&nbsp;</div>
+<div >（寿命排序不可比）。</div>
+<div >&nbsp;</div>
+<div >这种分歧并非来自操作人员的实验失误。不同机构采用的加速工况条件存在差异，系统偏移就会带来互斥的评估结果，随之而来的是技术路线僵持、重复立项投入、样机工时浪费、运维预算预估失准等次生工程代价，而问题的根源来自连续辐照基准缺失。</div>
+<div >&nbsp;</div>
+<div ><strong>现实启示</strong></div>
+<div >&nbsp;</div>
+<div >想要客观判别各类改性方案真实的长期服役增益，行业需要建立一套共同的参照原点：一组工艺受控、可复现的Si封帽Mo/Si多层膜参考样品，在量产级功率密度的连续EUV辐照条件下，采集包含多组非端点中间采样点的剂量‑反射率衰减实测序列。</div>
+<div >&nbsp;</div>
+<div >在这套稳态参照基线完整建立之前，各类改性多层膜宣称的&quot;长期服役寿命提升&quot;，只能算作候选工程判断，并不具备跨实验室横向对比的确定性效力。即便开展样机测试，不同样机之间工况条件很难完全对齐，样机数据本身也不能直接充当全行业公共比对基准。</div>
+<div >&nbsp;</div>
+<div ><strong>留给未来检验</strong></div>
+<div >&nbsp;</div>
+<div >以上全部为开放工程推演，不输出确定性结论，留给未来实测工程结果做检验。随着EUV光学工程持续向前迭代，这套推演是否成立，会在产业实践中得到验证。若产业推进至阶段三时，跨实验室寿命排序分歧仍未被正视，则本文所描述的认知惯性与风险递延机制本身，将得到最直接的验证。<br />
+<br />
+（本文作者：黄清佳）</div>
+								<div class="editor">责任编辑：SemiInsights</div>
+							</div>
+							<script language="JavaScript" src="http://www.semi-insights.com/api.php?op=count&id=51077&modelid=1"></script>
+						</div>
+					</div>
+					<!--正文结束-->
+					<!--相关文章开始-->
+					<div class="info-spe info">
+						<h3>相关文章</h3>
+						<div class="spe-nav">
+													</div>
+						
+						<ul class="info-spe-c clearfix">
+						  							  						  						</ul>
+					</div>
+					<!--相关文章结束-->
+
+				</div>
+				<!--内容区左边结束-->
+				
+				<!--内容区右边开始-->
+				<div class="c-r">
+					<!--专栏开始-->
+						<div class="aside-title m_b_40">
+		<a href="/list/41.shtml" class="spe">申请专栏作者</a>
+	</div>
+	<!-- <div class="aside aside-clu">
+		<h3>专栏<a href="/wiriterlist" class="btn-more">更多</a></h3>
+		<ul class="aside-clu-c">
+												<li>
+						<div class="c-left">
+							<a href="/showeditorlist/marketrealist"><img src="/uploadfile//author_avatar/2018/0129/thumb_100_100_avator1517194363.jpeg" alt="marketrealist" /></a>
+						</div>
+						<div class="c-right">
+							<h5><a href="/showeditorlist/marketrealist" title="marketrealist">marketrealist</a></h5>
+																					<div class="c-d">
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/microprocessor/26/29207.shtml" title="AMD的2018将走向何方？">AMD的2018将走向何方？</a></p>
+															</div>
+													</div>
+					</li>
+									<li>
+						<div class="c-left">
+							<a href="/showeditorlist/anandtech"><img src="/uploadfile//author_avatar/2018/0129/thumb_100_100_avator1517207416.png" alt="anandtech" /></a>
+						</div>
+						<div class="c-right">
+							<h5><a href="/showeditorlist/anandtech" title="anandtech">anandtech</a></h5>
+																					<div class="c-d">
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/28964.shtml" title="Kirin 970的NPU实力究竟如何？">Kirin 970的NPU实力究竟如何？</a></p>
+															</div>
+													</div>
+					</li>
+									<li>
+						<div class="c-left">
+							<a href="/showeditorlist/nextplatform"><img src="/uploadfile//author_avatar/2018/0129/thumb_100_100_avator1517208805.jpeg" alt="nextplatform" /></a>
+						</div>
+						<div class="c-right">
+							<h5><a href="/showeditorlist/nextplatform" title="nextplatform">nextplatform</a></h5>
+																					<div class="c-d">
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/33406.shtml" title="[原创] 交换机芯片探秘">[原创] 交换机芯片探秘</a></p>
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/28581.shtml" title="从高通Centriq芯片看ARM服务器生态">从高通Centriq芯片看ARM服务器生态</a></p>
+															</div>
+													</div>
+					</li>
+									<li>
+						<div class="c-left">
+							<a href="/showeditorlist/胡说"><img src="/uploadfile//author_avatar/2018/0129/thumb_100_100_avator1517207895.jpeg" alt="胡说" /></a>
+						</div>
+						<div class="c-right">
+							<h5><a href="/showeditorlist/胡说" title="胡说">胡说</a></h5>
+																					<div class="c-d">
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/30618.shtml" title="[原创] 国产存储将要面临的大考验">[原创] 国产存储将要面临的大考验</a></p>
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/29781.shtml" title="[原创] 最具发展潜力的中国半导体新贵盘点">[原创] 最具发展潜力的中国半导体新贵盘点</a></p>
+															</div>
+													</div>
+					</li>
+									<li>
+						<div class="c-left">
+							<a href="/showeditorlist/semiengineering"><img src="/uploadfile//author_avatar/2018/0129/thumb_100_100_avator1517194056.jpeg" alt="semiengineering" /></a>
+						</div>
+						<div class="c-right">
+							<h5><a href="/showeditorlist/semiengineering" title="semiengineering">semiengineering</a></h5>
+																					<div class="c-d">
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/31021.shtml" title="AI正在改变芯片设计">AI正在改变芯片设计</a></p>
+																	<p class="zl_item"><a href="http://www.semi-insights.com/s/foundry/33/30881.shtml" title="[原创] EUV的新挑战">[原创] EUV的新挑战</a></p>
+															</div>
+													</div>
+					</li>
+									</ul>
+	</div> -->					<!--专栏结束-->
+					<!--二维码开始-->
+						<div class="aside aside-ewm clearfix">
+		<dl>
+			<dt>
+				<img src="/statics/style2017/images/aside-qrcode1.jpeg" alt="" />
+			</dt>
+			<dd>半导体行业观察</dd>
+		</dl>
+		<dl>
+			<dt>
+				<img src="/statics/style2017/images/aside-qrcode2.jpeg" alt="" />
+			</dt>
+			<dd>摩尔芯闻</dd>
+		</dl>
+	</div>					<!--二维码结束-->
+					<!--日期开始-->
+					<div id="jalendar" class="aside aside-date jalendar"></div>
+					<!--日期结束-->
+						<div class="aside latested info">
+		<h3>最新新闻</h3>
+		<ul class="info-hot-c">
+						  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51152.shtml" title="[原创] EUV的新挑战">从数字钥匙到整车通感一体，恩智浦UWB重构汽车近场感知新范式</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51151.shtml" title="[原创] EUV的新挑战">里程碑进展｜迈特芯MEGA188（国产3D-TPU）端侧AI芯片成功点亮，向量产迈出关键一步</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/foundry/33/51150.shtml" title="[原创] EUV的新挑战">中国高端光掩模版突围战，睿晶半导体跑出加速度</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51149.shtml" title="[原创] EUV的新挑战">国产晶圆键合设备商，获亿元融资，已批量交付量产线！</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51148.shtml" title="[原创] EUV的新挑战">第六代 AMD EPYC 处理器技术峰会在京举行</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51147.shtml" title="[原创] EUV的新挑战">智能体时代，端侧芯片的下一战：龙擎空天的LQAPU路径</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51146.shtml" title="[原创] EUV的新挑战">达尼森推出可测量高达1.5 A 的全新高精度交直流漏电流传感器</a>
+				</li>
+			  				<li>
+					<i class="num one"></i><a href="http://www.semi-insights.com/s/bdt/15/51145.shtml" title="[原创] EUV的新挑战">睿芯数据流智能技术与生态研讨会 在苏州举行</a>
+				</li>
+			  			 		</ul>
+	</div>					 
+					
+					<!--热门文章开始-->
+					<div class="aside aside-hot">
+						<h3>热门文章
+							<a href="javascript:;" class="btn-time btn-t on">本日</a>
+							<a href="javascript:;" class="btn-time btn-s">七天</a>
+							<a href="javascript:;" class="btn-time btn-m">本月</a>
+						</h3>
+						<ul class="aside-hot-c cur">
+																																  <li class="one">
+										  <i class="num one">1</i>
+										  <a href="" target="_blank">敢为人先，江北新政对集成电路产业发展的利好</a>
+									  </li>
+									  																	  <li >
+										  <i class="num two">2</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51147.shtml" target="_blank">智能体时代，端侧芯片的下一战：龙擎空天的LQAPU路径</a>
+									  </li>
+									  																					</ul>
+						<ul class="aside-hot-c">
+																																  <li class="one">
+										  <i class="num one">1</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51147.shtml" target="_blank">智能体时代，端侧芯片的下一战：龙擎空天的LQAPU路径</a>
+									  </li>
+									  																	  <li >
+										  <i class="num two">2</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51145.shtml" target="_blank">睿芯数据流智能技术与生态研讨会 在苏州举行</a>
+									  </li>
+									  																	  <li >
+										  <i class="num three">3</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51128.shtml" target="_blank">龙擎空天发布LQAPU技术白皮书及首款芯片LQ7000</a>
+									  </li>
+									  																	  <li >
+										  <i class="num ">4</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51121.shtml" target="_blank">京东物流，啃下半导体智能仓储这块“硬骨头”</a>
+									  </li>
+									  																	  <li >
+										  <i class="num ">5</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51132.shtml" target="_blank">STM32，重大战略升级！以统一的 STM32 MCU 平台释放物理AI潜能</a>
+									  </li>
+									  																					</ul>
+						<ul class="aside-hot-c">
+																																  <li class="one">
+										  <i class="num one">1</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51081.shtml" target="_blank">NI Days 2026：解码AI浪潮下测试测量的范式变革</a>
+									  </li>
+									  																	  <li >
+										  <i class="num two">2</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51120.shtml" target="_blank">CEPEA/CSEAC落子苏州，共塑半导体产业协同新格局</a>
+									  </li>
+									  																	  <li >
+										  <i class="num three">3</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51070.shtml" target="_blank">张江AI创新小镇亮相第九届进博会：十余家生态企业首发首秀，以“范式外溢”重构AI出海路径</a>
+									  </li>
+									  																	  <li >
+										  <i class="num ">4</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51053.shtml" target="_blank">算力竞争步入系统级时代，芯和半导体以“STCO+AI”重构智能设计范式</a>
+									  </li>
+									  																	  <li >
+										  <i class="num ">5</i>
+										  <a href="http://www.semi-insights.com/s/bdt/15/51071.shtml" target="_blank">光引科技便携式肌光仪亮相进博会，硅光技术加速走向消费市场</a>
+									  </li>
+									  																					</ul>
+					</div>
+					<!--热门文章结束-->
+					<!--热门评论开始-->
+					<div class="aside aside-com">
+						<h3>热门评论</h3>
+						<ul class="aside-com-c">
+																											</ul>
+					</div>
+					<!--热门评论结束-->
+					<!--热门搜索开始-->
+					<div class="aside aside-search">
+	<h3>热门搜索</h3>
+	<ul class="aside-search-c clearfix">
+		<li class="on"><a href="/tags/半导体">半导体</a></li>
+		<li class="on"><a href="/tags/小米">小米</a></li>
+		<li class="on"><a href="/tags/高通">高通</a></li>
+		<li class="on"><a href="/tags/安卓">安卓</a></li>
+		<li><a href="/tags/芯片">芯片</a></li>
+		<li><a href="/tags/摄像头">摄像头</a></li>
+		<li><a href="/tags/融资">融资</a></li>
+		<li><a href="/tags/出门问问">出门问问</a></li>
+		<li><a href="/tags/24K">24K</a></li>
+		<li><a href="/tags/游戏">游戏</a></li>
+		<li><a href="/tags/半导体">半导体</a></li>
+		<li><a href="/tags/摄像头">摄像头</a></li>
+	</ul>
+</div>					<!--热门搜索结束-->
+				</div>
+				<!--内容区右边结束-->
+			</div>
+			
+			<div class="footer">
+                <p class="f-mod">
+	<span>©2025 半导体行业观察</span>
+	<span class="f-ba">Copyright©2023 芯算智能科技（扬州）有限公司 
+	<a href="https://beian.miit.gov.cn" style="color: #3a5795">苏ICP备2025200240号-2</a> <a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=34019202000656" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;"><img src="" /><span style="height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#939393;">皖公网安备 34019202000656号</span></a>
+</span>
+</p>
+<div class="tab-footer f-info">
+	<dl>
+		<dd><a href="/list/41.shtml" target="_blank">联系我们</a></dd>
+	</dl>
+</div>			</div>
+			
+		</div>
+		
+	<script src="/statics/style2017/js/jquery.SuperSlide.2.1.1.js" type="text/javascript"></script>
+	<script src="/statics/style2017/js/jalendar.js" type="text/javascript"></script>
+	<script type="text/javascript">
+
+		$(function(){
+			function toggle(event,ele,tog){
+				if(tog){
+					$(event).hover(function(){
+						$(this).addClass(ele).siblings().removeClass(ele);
+					})
+				}else{
+					$(event).click(function(){
+						$(this).addClass(ele).siblings().removeClass(ele);
+					})
+				}
+				
+			}
+			/*首页导航切换*/
+			toggle('.cont .l-nav li','on');
+			/*更多内容中切换*/
+			toggle('.cont .l-nav .more-c a','on');
+
+			/*选项卡右侧*/
+			 /*热门文章切换*/
+			var selCon=$('.aside-hot-c');
+			var selList=$('.aside-hot .btn-time');
+			for(var i=0;i<selList.length;i++){
+				(function(i){
+					selList.eq(i).click(function(){
+						$(this).addClass('on').siblings().removeClass('on');
+						for(var j=0;j<selCon.length;j++){
+							selCon.eq(j).removeClass('cur');
+							selCon.eq(i).addClass('cur')
+						}
+					})
+				})(i)
+			}
+			
+			/*日历*/
+			$('#jalendar').jalendar({
+				//可以填入自定义时间
+		        // customDay: '2017/12/01',  // Format: Year/Month/Day
+		    });
+		    
+		});
+	</script>
+		
+	</body>
+</html>

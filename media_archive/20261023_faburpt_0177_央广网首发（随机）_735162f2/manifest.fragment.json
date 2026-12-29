@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-23",
+  "campaign": "fabu-report",
+  "seq": 177,
+  "title": "从边界论证到治理构想：一套人机智能评估体系的演进",
+  "media": "央广网首发（随机）",
+  "url": "https://www.cnr.cn/mspd/jrhm/20261023/t20261023_527850927.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "从边界论证到治理构想：一套人机智能评估体系的演进_央广网首发（随机）.md": {
+      "sha256": "31f976dccab9a6e05b70572306162dfc3495925eadd53412be2b8202e1997974",
+      "bytes": 2148
+    },
+    "evidence-snapshots/从边界论证到治理构想：一套人机智能评估体系的演进_央广网首发（随机）_snapshot.png": {
+      "sha256": "1853638c9b647c5a2d72360d4b39532b1fb0eb931797938614c2fb1c8e13a18e",
+      "bytes": 1427101
+    }
+  }
+}

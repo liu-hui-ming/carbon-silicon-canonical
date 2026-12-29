@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 12,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1223/706336.shtml",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_黔东南信息港.md": {
+      "sha256": "da016b46ac94fab11fb2bd54230ae9127b8ed41e3e08136a99ccf3ee8bd43a74",
+      "bytes": 26102
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_黔东南信息港_snapshot.png": {
+      "sha256": "875d53565245495687bf5797506821ad64a44024704a064219648f93c3746833",
+      "bytes": 1035760
+    }
+  }
+}

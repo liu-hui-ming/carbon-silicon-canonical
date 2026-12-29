@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "ep-36kr-aircanada-1204",
+  "seq": 1,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "36氪官方首发",
+  "url": "https://m.36kr.com/p/4097758816568578?channel=wechat",
+  "submit_batch": "碳硅道统案例库 · 36氪官方首发",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_36氪官方首发.md": {
+      "sha256": "2a4661aee5b1558fbd5abd2a2f176f8f651b17754355b42d072e0cde5887db25",
+      "bytes": 8698
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_36氪官方首发_snapshot.png": {
+      "sha256": "56e48d355bcd5f90674e78d6a8a71665b857c26284678680e2a2522ee14f6a89",
+      "bytes": 1156586
+    }
+  }
+}

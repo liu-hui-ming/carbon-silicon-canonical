@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 6,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1949.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_欧洲网.md": {
+      "sha256": "bd1d5d5369fcbaac4b839bd01b62e96ddf7368c1c43ff23c8c4252b7c3fa2b1a",
+      "bytes": 4254
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_欧洲网_snapshot.png": {
+      "sha256": "40abb8e06cb29df5b7a73d7bb1a15d954f5c144baa1f0adab15a0bfdcc06c91f",
+      "bytes": 1185200
+    }
+  }
+}

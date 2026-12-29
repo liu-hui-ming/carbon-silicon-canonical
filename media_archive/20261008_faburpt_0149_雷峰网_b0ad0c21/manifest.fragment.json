@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 149,
+  "title": "跨域顶层监管层｜监管者自身的跨域审计规则",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/aemAabCklwZCGjIm.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "跨域顶层监管层｜监管者自身的跨域审计规则_雷峰网.md": {
+      "sha256": "5e38c7480cd51401150ea2fb8c320ca875f7f2bb5007a5beefb3ebeb12b86807",
+      "bytes": 7231
+    },
+    "evidence-snapshots/跨域顶层监管层｜监管者自身的跨域审计规则_雷峰网_snapshot.png": {
+      "sha256": "f1a7fe5016f32291f3362428841efc3535bbbb63673b33d5aaf9f3f1186a1c08",
+      "bytes": 1479898
+    }
+  }
+}

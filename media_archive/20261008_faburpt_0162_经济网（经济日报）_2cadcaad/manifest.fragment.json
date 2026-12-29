@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 162,
+  "title": "文明级迁移风控层｜长周期不可逆的文明扰动识别",
+  "media": "经济网（经济日报）",
+  "url": "http://www.jingji.com.cn/zxxx/202610/t20261008_3249908.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "文明级迁移风控层｜长周期不可逆的文明扰动识别_经济网（经济日报）.md": {
+      "sha256": "2335e5b6878898306daba3a4329029d47b0e2476eb7f20da614ecdc52f6e265b",
+      "bytes": 470
+    },
+    "evidence-snapshots/文明级迁移风控层｜长周期不可逆的文明扰动识别_经济网（经济日报）_snapshot.png": {
+      "sha256": "c96f94a9a14ec310d0ca8e806066909203ce47793555c7c0b8b746b003092288",
+      "bytes": 82901
+    }
+  }
+}

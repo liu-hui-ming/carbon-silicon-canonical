@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 15,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2204.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_环球商业产业网.md": {
+      "sha256": "c8cc87d540ccb4e98091a9ee18d7370e284c7065190fb67e584801c34327c78f",
+      "bytes": 340
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_环球商业产业网_snapshot.png": {
+      "sha256": "6574c810118d1ea37c323a72eb76061516ee2941e22779d5f06f723b3396feae",
+      "bytes": 1993799
+    }
+  }
+}

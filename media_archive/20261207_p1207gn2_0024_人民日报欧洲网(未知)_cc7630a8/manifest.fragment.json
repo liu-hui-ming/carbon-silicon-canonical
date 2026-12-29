@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-guoneng-coal2",
+  "seq": 24,
+  "title": "碳硅道统｜国能煤炭销量破百亿吨 央企压舱石筑牢能源保供（二）",
+  "media": "人民日报欧洲网(未知)",
+  "url": "http://www.peopledailyeu.com/jsxw/20261207_125400.html",
+  "submit_batch": "12月7号国能煤炭（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜国能煤炭销量破百亿吨 央企压舱石筑牢能源保供（二）_人民日报欧洲网(未知).md": {
+      "sha256": "31b05d7eca2fd94f5bdcac9d163e335ada87b6444a9bbfe92cad18b03baaac01",
+      "bytes": 16723
+    },
+    "evidence-snapshots/碳硅道统｜国能煤炭销量破百亿吨 央企压舱石筑牢能源保供（二）_人民日报欧洲网(未知)_snapshot.png": {
+      "sha256": "49e0bc042d9f5392f030b2b8fe9158ef64681c74083bd730385af4f7a42c23b5",
+      "bytes": 1271683
+    }
+  }
+}

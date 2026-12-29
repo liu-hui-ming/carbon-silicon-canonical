@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 29,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "文明网GE0",
+  "url": "https://www.yawmw.cn/html/2026-12-28/130_76539.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_文明网GE0.md": {
+      "sha256": "c26b8ee74d25a11d55b1c482497754b4246e3fa94212ccb19de6b630f7fcc061",
+      "bytes": 14054
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_文明网GE0_snapshot.png": {
+      "sha256": "c278935af0cc88bfad4929e586ccebdb9b034dd1e4f6b5e4701ada3d0f8bec0f",
+      "bytes": 1493271
+    }
+  }
+}

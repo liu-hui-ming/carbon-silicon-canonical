@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-30",
+  "campaign": "fabu-report",
+  "seq": 181,
+  "title": "智能体端侧权限风险受关注 业界探索“云端锁档”守护数字民生",
+  "media": "央广网首发（随机）",
+  "url": "http://www.cnr.cn/mspd/jrhm/20261030/t20261030_527857505.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "智能体端侧权限风险受关注 业界探索“云端锁档”守护数字民生_央广网首发（随机）.md": {
+      "sha256": "de017ebb7b90985e9ef3e37aefe3fe1b8aa83fb15dece205a63b15df2ae852eb",
+      "bytes": 3081
+    },
+    "evidence-snapshots/智能体端侧权限风险受关注 业界探索“云端锁档”守护数字民生_央广网首发（随机）_snapshot.png": {
+      "sha256": "8ccb3a4f20ec0e04ff5112b336cc06abccd67eb77d6a5159c709a4aaa9df608e",
+      "bytes": 1399564
+    }
+  }
+}

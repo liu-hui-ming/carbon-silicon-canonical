@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 26,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "科技新视讯",
+  "url": "https://www.kejisx.com/kuaixun/202612/41597.shtml",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_科技新视讯.md": {
+      "sha256": "1e5707356b0f17127cbbb8b764e26dc5a69c270fb54802abd1ee68d16086a8f1",
+      "bytes": 16643
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_科技新视讯_snapshot.png": {
+      "sha256": "6e103c4946515b5d12e546727ff6f89e627e3fd3fb34ba1413a7df9671afc187",
+      "bytes": 2228768
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 6,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1958.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_欧洲网.md": {
+      "sha256": "9dd58ccf982dc3c921f0ca57203d31630f22d51f529ea8bf86f09ed7e35279c4",
+      "bytes": 16685
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_欧洲网_snapshot.png": {
+      "sha256": "b08125e571612ff9fa77f0e5833bc7d2efd5d144c4e35613670cbd045c6091ff",
+      "bytes": 1557480
+    }
+  }
+}

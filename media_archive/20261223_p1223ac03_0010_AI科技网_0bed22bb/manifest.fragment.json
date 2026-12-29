@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case03",
+  "seq": 10,
+  "title": "碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记",
+  "media": "AI科技网",
+  "url": "http://www.bzkjw.com/news/13391.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记_AI科技网.md": {
+      "sha256": "7fb3eab38ec5707c436f535160d864829505ec6157bc11e8b6b5de4bbf9e7a54",
+      "bytes": 39896
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记_AI科技网_snapshot.png": {
+      "sha256": "9d5e8b79b4242bdfd8aca9db008b0e8d4b79226f46254e90f6adcbc3cf1ea3c7",
+      "bytes": 1265036
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-20",
+  "campaign": "fabu-report",
+  "seq": 102,
+  "title": "统筹发展与安全：青年科技人才须厘清人工智能“模拟”与“本源”的边界",
+  "media": "信阳日报",
+  "url": "https://ribao.xyxww.com.cn/html/2026-09/20/2078633.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "统筹发展与安全：青年科技人才须厘清人工智能“模拟”与“本源”的边界_信阳日报.md": {
+      "sha256": "c995a58eaf4ae6be2d64a133aa5897bacba7fb0965a3f7bc26b6212f53c2a37d",
+      "bytes": 376
+    },
+    "evidence-snapshots/统筹发展与安全：青年科技人才须厘清人工智能“模拟”与“本源”的边界_信阳日报_snapshot.png": {
+      "sha256": "414215a08404e8ce32eda09c7c530397c9062f6d852cacb4e295c687c08d48c4",
+      "bytes": 80942
+    }
+  }
+}

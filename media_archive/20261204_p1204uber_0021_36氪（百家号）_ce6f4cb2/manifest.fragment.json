@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 21,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1883615314404768072",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_36氪（百家号）.md": {
+      "sha256": "70ee9cc5418df0bd1a5dd02e6ba7c5d1b24e83e32f131b2ea3d773bf348ecf1d",
+      "bytes": 4739
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_36氪（百家号）_snapshot.png": {
+      "sha256": "142f2b65de182feaed99e4313adcf89bd30297d95aed0de9115de782ca6abcdc",
+      "bytes": 1488687
+    }
+  }
+}

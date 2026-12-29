@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 14,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261215/2695.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_第一财经新闻网.md": {
+      "sha256": "7f48ad1e9c0bb214f568f25d29485a4b5658cbc74086bb72945c5cac7e2ac89d",
+      "bytes": 375
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_第一财经新闻网_snapshot.png": {
+      "sha256": "d5d40795033d16b744553c24f3195f3beec2f94966d6ecf1efbb386f17a94d40",
+      "bytes": 1442427
+    }
+  }
+}

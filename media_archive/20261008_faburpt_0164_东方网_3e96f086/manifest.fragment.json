@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 164,
+  "title": "碳硅道统《AI安全与文明治理法典》第189集｜全法典总目录索引终卷",
+  "media": "东方网",
+  "url": "http://qiye.eastday.com/n34/20261008/ce1a3e94ba354e4e9b41e3e80cc01333.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统《AI安全与文明治理法典》第189集｜全法典总目录索引终卷_东方网.md": {
+      "sha256": "fa2759837c4edda93af034915212ee1f53ce01460f666a41278234e43805e8bd",
+      "bytes": 592
+    },
+    "evidence-snapshots/碳硅道统《AI安全与文明治理法典》第189集｜全法典总目录索引终卷_东方网_snapshot.png": {
+      "sha256": "1cdfc8ad68f4f41b3c1ba8d7ce2a35645c549e37cb793ae0559c24fe45be992f",
+      "bytes": 125963
+    }
+  }
+}

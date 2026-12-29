@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 13,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "北部工业网",
+  "url": "http://www.bjphw.com/n/3332.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_北部工业网.md": {
+      "sha256": "ee1f49620ebac81695b9d06d7d24e35d1316fab2e952dc5b463e5f7110e22425",
+      "bytes": 368
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_北部工业网_snapshot.png": {
+      "sha256": "203ba38782a0a8f5ac1a38a1d778b6d4fad773a8f990167a58b33ea90e13c1f3",
+      "bytes": 1644907
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "done_urls": {
+    "https://share.gmw.cn/economy/2026-12/16/content_39156992.htm": {
+      "folder": "20261216_p1218mep_0001_光明网首发_708502b2",
+      "md_sha256": "f766494a8d41fca5f81f7cb84fab60e5eca414ce2f1d7fca829ee51b2ff9ddcd",
+      "png_sha256": "e32e20e8244c404b1823f87fb8cd68ffb5f06b5fd2d4f08caf6a882900f14bc5"
+    },
+    "https://jingji.cctv.com/2026/12/16/ARTIybTVW0vLgbEzyQ1UCe3P261216.shtml": {
+      "folder": "20261216_p1218mep_0002_央视网（首发）_54795db0",
+      "md_sha256": "9297edeeb88337df78c0fab43544853bb1c19ab6729ec94f5e5d37b2264f1f1f",
+      "png_sha256": "16e33cb23317e37b0997ea2555b283af1dd4883525e25be27fd8008efe24ddd3"
+    },
+    "https://www.cnr.cn/shanghai/shzx/zq/20261217/t20261217_527907512.shtml": {
+      "folder": "20261217_p1218mep_0003_央广网转载_bcc823c2",
+      "md_sha256": "f5e16477f7a79c9e96d387703f1195a2c86111859c83b82e540575ab9b7e75b5",
+      "png_sha256": "c0fb245037e6f986c66457f9fcd8a045564efb34ef741fc27bc9c037b98717c1"
+    }
+  },
+  "errors": {}
+}

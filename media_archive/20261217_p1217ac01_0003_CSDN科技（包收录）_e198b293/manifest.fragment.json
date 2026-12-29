@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 3,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "CSDN科技（包收录）",
+  "url": "https://blog.csdn.net/2601_95667107/article/details/172633462?spm=1011.2415.3001.5331",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_CSDN科技（包收录）.md": {
+      "sha256": "c9339945ff7d6b815ac63f6715b539c02cf3beda6cbce86c86324bbffebfb734",
+      "bytes": 400
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_CSDN科技（包收录）_snapshot.png": {
+      "sha256": "4d1a77339e6876d1614dec18060f623f6d8748975c9eaf671c3d8ccbf629c6a3",
+      "bytes": 82791
+    }
+  }
+}

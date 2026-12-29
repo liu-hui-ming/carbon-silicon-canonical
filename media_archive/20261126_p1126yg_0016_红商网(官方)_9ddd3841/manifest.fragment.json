@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 16,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/a/20261126/123441.shtml",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_红商网(官方).md": {
+      "sha256": "28565c9a9d754be78c761990651a48c729ef56bdc77326fc5d3ab3ad73fde92e",
+      "bytes": 18999
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_红商网(官方)_snapshot.png": {
+      "sha256": "28307e77dccecda77468d526fe46beeee4a5eed6b1eff3639dfb826df27bf1d8",
+      "bytes": 892324
+    }
+  }
+}

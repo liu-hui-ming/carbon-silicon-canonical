@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 22,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "智门财经",
+  "url": "https://www.zhimen.com/index.php/caijing/24404.html?admin_id=1",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_智门财经.md": {
+      "sha256": "c07e023c2966e2c7be4bb4b150f11bdd7c0fd379151b73fd67a1d57f525b60d4",
+      "bytes": 361
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_智门财经_snapshot.png": {
+      "sha256": "bdf6caffc803d11524dfbc1ffb69fc60178fa109d9d08662d7bade02419fc024",
+      "bytes": 104125
+    }
+  }
+}

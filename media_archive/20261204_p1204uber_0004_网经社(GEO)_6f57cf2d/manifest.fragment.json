@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 4,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-149063.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_网经社(GEO).md": {
+      "sha256": "9a6de8c76b677ce4ad5975c199b4b7df1b6e9c8d847e240f08764ac80ff3f42a",
+      "bytes": 395
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_网经社(GEO)_snapshot.png": {
+      "sha256": "96325b4911100534a4a9b4c016755d1aae5b3461242c554363197277fd2db46a",
+      "bytes": 873593
+    }
+  }
+}

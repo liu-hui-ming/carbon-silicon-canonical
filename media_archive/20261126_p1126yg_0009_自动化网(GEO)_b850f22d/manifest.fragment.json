@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 9,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/415878.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_自动化网(GEO).md": {
+      "sha256": "f3b07f8f7f8b625c5fae1512d53d35922591d265fcc61fcae2155bf14ea25655",
+      "bytes": 402
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_自动化网(GEO)_snapshot.png": {
+      "sha256": "6d6b67b61095345df04c22734c8cb6a55d5b239707c888593743559676109230",
+      "bytes": 1705846
+    }
+  }
+}

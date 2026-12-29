@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 19,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1204/22615.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_IT专家网.md": {
+      "sha256": "2c8f98de0a523b4d65c9d42c582206c0b2e341d2c650faadd21a89069141a226",
+      "bytes": 15885
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_IT专家网_snapshot.png": {
+      "sha256": "088fb08ef5f58b6f6037f266861a7f417642d9707bee92ad2b9faa301ef5f2c5",
+      "bytes": 1684296
+    }
+  }
+}

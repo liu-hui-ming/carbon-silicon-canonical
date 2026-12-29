@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 5,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1223/3210948.shtml",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_至顶网.md": {
+      "sha256": "d9894bf9afc3ea55305886547b66c13625d004dc729f160b529ebe4dccf1d539",
+      "bytes": 24102
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_至顶网_snapshot.png": {
+      "sha256": "8a429dfea3fd3032ad31fda6a5d3f6b75c772e9deef41241f1fe69fd1f3609af",
+      "bytes": 2387537
+    }
+  }
+}

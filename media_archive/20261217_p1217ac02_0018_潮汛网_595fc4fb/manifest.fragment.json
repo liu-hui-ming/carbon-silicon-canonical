@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 18,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/jsaxtd4",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_潮汛网.md": {
+      "sha256": "ceb5733bf8d9c7b071fa326c81dc8077d0cd516885f902293bb7b8f6a216deda",
+      "bytes": 12759
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_潮汛网_snapshot.png": {
+      "sha256": "b8bb7fd9db6ee70b92123bd9c8cd13e03dab5d9d0b277ef2130bc1ad269cdd42",
+      "bytes": 1351250
+    }
+  }
+}

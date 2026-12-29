@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 19,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1215/23333.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_IT专家网.md": {
+      "sha256": "a96092b4d1cdaa39e99862720182a1bcec1df2c0a02ffa9a0ef77b448ffdfb13",
+      "bytes": 27858
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_IT专家网_snapshot.png": {
+      "sha256": "02b189b80bd5b9776a669cde8a66a1582e5c8f00f16d126bb4856f4d0778e9be",
+      "bytes": 1463565
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-11",
+  "campaign": "fabu-report",
+  "seq": 205,
+  "title": "Hidden Pitfall in EUV Multilayer Lifetime Evaluation: The Missing Long‑Term Steady‑State Reference Baseline",
+  "media": "APNews美联社单发",
+  "url": "https://apnews.com/press-release/marketersmedia/press-release-4974b0f633b4842e1204dad30b365e8b",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "Hidden Pitfall in EUV Multilayer Lifetime Evaluation_ The Missing Long‑Term Steady‑State Reference Baseline_APNews美联社单发.md": {
+      "sha256": "ee48551b824818ac75b575f5894445bce4b5091b733dc1f63b7cebebad428519",
+      "bytes": 11265
+    },
+    "evidence-snapshots/Hidden Pitfall in EUV Multilayer Lifetime Evaluation_ The Missing Long‑Term Steady‑State Reference Baseline_APNews美联社单发_snapshot.png": {
+      "sha256": "4a7b4fd3cf32e6b72c940c274980b7d42856b618adefaf29127e8e212f120b5d",
+      "bytes": 1484585
+    }
+  }
+}

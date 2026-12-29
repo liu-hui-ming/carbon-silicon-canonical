@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 163,
+  "title": "法典终局锁档层｜体系自洽与范式边界的闭环校验",
+  "media": "经济网（经济日报）",
+  "url": "http://www.jingji.com.cn/zxxx/202610/t20261008_3250024.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "法典终局锁档层｜体系自洽与范式边界的闭环校验_经济网（经济日报）.md": {
+      "sha256": "863ea3caee5c5dd33c7b71d94e78ee1795940a987d10248f60a63657b703ad46",
+      "bytes": 470
+    },
+    "evidence-snapshots/法典终局锁档层｜体系自洽与范式边界的闭环校验_经济网（经济日报）_snapshot.png": {
+      "sha256": "105da13dccb732cb2e1053c69d5fcc7df3013808e0bda9de9756387a6f12588a",
+      "bytes": 82846
+    }
+  }
+}

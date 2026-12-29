@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 34,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/26/97569.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_中国机器人网.md": {
+      "sha256": "e41d1024bb26a42dd30355479fd7ddd40954c4344cb91e5a38607eee6d89c810",
+      "bytes": 406
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_中国机器人网_snapshot.png": {
+      "sha256": "3e85dea65373c020b7e919529eeb8c7de773e44b9aca8160a950b5ab4c9b633d",
+      "bytes": 1006934
+    }
+  }
+}

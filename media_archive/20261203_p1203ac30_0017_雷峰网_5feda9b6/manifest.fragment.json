@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-1530",
+  "seq": 17,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/3URytRMcNPiXdWNF.html",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_雷峰网.md": {
+      "sha256": "5fd006bd8977aa13e5a908c609d608f781e09d5ad7c5a386335656cf16b70ece",
+      "bytes": 10752
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_雷峰网_snapshot.png": {
+      "sha256": "1031e25c55c26e4dc7b161177942143966364d065cd3efd45cbfd1a84e222b3e",
+      "bytes": 1506297
+    }
+  }
+}

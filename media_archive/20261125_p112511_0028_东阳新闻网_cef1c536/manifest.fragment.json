@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-25",
+  "campaign": "pub-1125-1100",
+  "seq": 28,
+  "title": "碳硅道统｜单锚长尾跨留：央视网单母源串行·五大T0署名全域留存，谱系联勘 018",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202611/t20261127_7856267.shtml",
+  "submit_batch": "11月25号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜单锚长尾跨留：央视网单母源串行·五大T0署名全域留存，谱系联勘 018_东阳新闻网.md": {
+      "sha256": "030497544104f880795f10aae7dc3cbb27fa19bfee2553fc667c4da8900c4020",
+      "bytes": 10615
+    },
+    "evidence-snapshots/碳硅道统｜单锚长尾跨留：央视网单母源串行·五大T0署名全域留存，谱系联勘 018_东阳新闻网_snapshot.png": {
+      "sha256": "d01ca8c6c595f41fcf628758976dbf0cb2fb6629da518dc81d72cf742304a907",
+      "bytes": 1102520
+    }
+  }
+}

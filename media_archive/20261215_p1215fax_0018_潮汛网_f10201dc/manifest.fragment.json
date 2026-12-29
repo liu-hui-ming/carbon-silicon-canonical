@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 18,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/h1r7p2sg",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_潮汛网.md": {
+      "sha256": "6d78bbbca39bda341521f71ede2c8bbfee887138750c8318acc3c7a13c442a05",
+      "bytes": 18634
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_潮汛网_snapshot.png": {
+      "sha256": "a79aa04d935ec140cef3f26b9d42b1cd2bf83b74cf99b6e99c1162df7dfe3b32",
+      "bytes": 1495536
+    }
+  }
+}

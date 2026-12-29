@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 21,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1885330304948793395",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_36氪（百家号）.md": {
+      "sha256": "88e80b6f09b7f132f9a4937b91b6839d9d1bcfaeacf5e0e8ef2d2bf4673abb81",
+      "bytes": 48228
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_36氪（百家号）_snapshot.png": {
+      "sha256": "b9f0b486c2a2a941e90c16a407b920ccacbf05feb606467bb23e03569ca367e9",
+      "bytes": 2756165
+    }
+  }
+}

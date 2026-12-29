@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 4,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-197513.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_网经社(GEO).md": {
+      "sha256": "f771a27fbfe9cd2c73ab6f42b9be62edf95ac96bd4be35e002d255f6a66cacfb",
+      "bytes": 52036
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_网经社(GEO)_snapshot.png": {
+      "sha256": "4c6fd281ab92a6fd9e55421e85398d2af1d1aa3e867bc23a03381a961330c609",
+      "bytes": 1399710
+    }
+  }
+}

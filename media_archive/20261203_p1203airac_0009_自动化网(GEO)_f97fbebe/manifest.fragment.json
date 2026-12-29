@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-case",
+  "seq": 9,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423972.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_自动化网(GEO).md": {
+      "sha256": "c557395a258085569e282904ca7a030ebceb805ecdd613106e7345c173ddf5a3",
+      "bytes": 421
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_自动化网(GEO)_snapshot.png": {
+      "sha256": "7d260a94954a1d1443e469022674ef32bdb7c76820205ad59a8f88f42b6ddd7a",
+      "bytes": 2348280
+    }
+  }
+}

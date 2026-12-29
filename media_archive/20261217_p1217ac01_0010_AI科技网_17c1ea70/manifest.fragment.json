@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 10,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "AI科技网",
+  "url": "https://cms.chaojimeijie.com/vip/order/media",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_AI科技网.md": {
+      "sha256": "1d946877457b10d6b841d4a4caeb596d6803dd6e3ecb9ee89e3b9fb7d8be9ea6",
+      "bytes": 374
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_AI科技网_snapshot.png": {
+      "sha256": "de41e6746c41a140a90a53368029d76239285e200cee02b832358d80df739b79",
+      "bytes": 106682
+    }
+  }
+}

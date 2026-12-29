@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 5,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1215/3209852.shtml",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_至顶网.md": {
+      "sha256": "0198c47968532f090b5e359e2532261bf7a79e03223f129a23c714870442d6fc",
+      "bytes": 17682
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_至顶网_snapshot.png": {
+      "sha256": "05bc8fa8eaca79b350b6f9091e0c091b64a2890e71ec4c7c213f82acd55cfb2f",
+      "bytes": 2239780
+    }
+  }
+}

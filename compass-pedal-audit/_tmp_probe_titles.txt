@@ -1,0 +1,10 @@
+﻿python :   File "<string>", line 14
+所在位置 C:\Users\user\AppData\Local\Temp\ps-script-5e634dba-e429-43b7-99be-3b04dcb676d3.ps1:99 字符: 1
++ python -c "
++ ~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (  File "<string>", line 14:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    h=pg.evaluate('() => document.querySelector(" h1\)?.innerText
+                  ^
+SyntaxError: unterminated string literal (detected at line 14)

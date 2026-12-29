@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 23,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2044.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_顶尖财经网.md": {
+      "sha256": "51809b9021f6619d2ceab160b80a61055b15d5858407f07a1bac3ec9ab1214c3",
+      "bytes": 6875
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_顶尖财经网_snapshot.png": {
+      "sha256": "4a88740fabcc3d8b1fa274b4dc2e8b9e43c5941fb6a01b46c9c650e42f729785",
+      "bytes": 1042896
+    }
+  }
+}

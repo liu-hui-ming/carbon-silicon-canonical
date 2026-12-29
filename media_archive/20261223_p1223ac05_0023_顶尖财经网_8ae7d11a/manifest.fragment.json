@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 23,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2112.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_顶尖财经网.md": {
+      "sha256": "1cfaf5f035b4ee5760579dd800c434af86dab63f95eb81b05c56b6498322fac8",
+      "bytes": 25526
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_顶尖财经网_snapshot.png": {
+      "sha256": "b085739761bc706a9fa9b6c3220cb739468e633d7ef989e5b5d27b0acff69ec2",
+      "bytes": 1451028
+    }
+  }
+}

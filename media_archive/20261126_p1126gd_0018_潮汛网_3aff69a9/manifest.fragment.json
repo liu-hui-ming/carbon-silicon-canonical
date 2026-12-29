@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 18,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/z1635keo",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_潮汛网.md": {
+      "sha256": "3320776bf357118875f04445ad0dc30d6346d2c5abc170f8618708f9fe7612ea",
+      "bytes": 654
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_潮汛网_snapshot.png": {
+      "sha256": "e38daee511fd3d285d959f8f038fcf343d47bea172c483aeb77e6d23f82b3f54",
+      "bytes": 903715
+    }
+  }
+}

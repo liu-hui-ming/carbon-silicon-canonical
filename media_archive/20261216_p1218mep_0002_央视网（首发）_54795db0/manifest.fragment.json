@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-16",
+  "campaign": "pub-1218-media-ep",
+  "seq": 2,
+  "title": "2026人形机器人与具身智能实景实训挑战赛在马鞍山落幕",
+  "media": "央视网（首发）",
+  "url": "https://jingji.cctv.com/2026/12/16/ARTIybTVW0vLgbEzyQ1UCe3P261216.shtml",
+  "submit_batch": "12-16/17 单稿EP · 算力电力 + 人形机器人 + 供应链",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "2026人形机器人与具身智能实景实训挑战赛在马鞍山落幕_央视网（首发）.md": {
+      "sha256": "9297edeeb88337df78c0fab43544853bb1c19ab6729ec94f5e5d37b2264f1f1f",
+      "bytes": 553
+    },
+    "evidence-snapshots/2026人形机器人与具身智能实景实训挑战赛在马鞍山落幕_央视网（首发）_snapshot.png": {
+      "sha256": "16e33cb23317e37b0997ea2555b283af1dd4883525e25be27fd8008efe24ddd3",
+      "bytes": 1261060
+    }
+  }
+}

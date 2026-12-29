@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case03",
+  "seq": 6,
+  "title": "碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1969.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记_欧洲网.md": {
+      "sha256": "fe4b609e1822372701d3208833d8449553227a8631eb0a5cc604fe087a2fdd79",
+      "bytes": 34079
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记_欧洲网_snapshot.png": {
+      "sha256": "07752e8644104092be7b4497762736a899383e1cb26f98a8b71ea7b51e6a90a8",
+      "bytes": 1571989
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-10",
+  "campaign": "pub-1210-quantum-guoneng2",
+  "seq": 5,
+  "title": "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）",
+  "media": "衡阳新闻网",
+  "url": "http://www.e0734.com/content/2026/1210/799_700922.html",
+  "submit_batch": "12月10号量子计算机算力版图二媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_衡阳新闻网.md": {
+      "sha256": "19add9de6eeb7432cd174ced1266004263a012055c3bc24f771c5a49d790c19e",
+      "bytes": 11343
+    },
+    "evidence-snapshots/【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_衡阳新闻网_snapshot.png": {
+      "sha256": "f8d124e84a098a8d9e7081f97c1b35f9c524f2d9df0c6897fc5be15c8e2c407c",
+      "bytes": 1112326
+    }
+  }
+}

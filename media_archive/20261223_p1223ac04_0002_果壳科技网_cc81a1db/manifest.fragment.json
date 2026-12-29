@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 2,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3260",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_果壳科技网.md": {
+      "sha256": "8a7daa4dc0030541cb5c063cd633768e45511c38d0e7e73f8cd58b6c0b54af91",
+      "bytes": 48058
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_果壳科技网_snapshot.png": {
+      "sha256": "6e687efdd429b933d7515808c31dec6bbc91a4e19f34908e33cffc7dd961e37c",
+      "bytes": 3675387
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-getty-stability-case",
+  "seq": 6,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1952.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_欧洲网.md": {
+      "sha256": "546c9ed46d9295c0644b951252adfe8cf28b1acf2586d5635b4dc4bb4e4bccca",
+      "bytes": 6070
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_欧洲网_snapshot.png": {
+      "sha256": "d643aa8ea54d4dc5f70bd22ca83f922df33712ccbc4e862b75d057a87c4174d2",
+      "bytes": 1271539
+    }
+  }
+}

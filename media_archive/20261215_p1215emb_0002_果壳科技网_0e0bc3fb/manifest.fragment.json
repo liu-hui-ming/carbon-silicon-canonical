@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-embodied",
+  "seq": 2,
+  "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3236",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？_果壳科技网.md": {
+      "sha256": "186e2c77b8e83899eaf6533c8b23d18e11502981249c3d28ab98b8a8878a1547",
+      "bytes": 422
+    },
+    "evidence-snapshots/碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？_果壳科技网_snapshot.png": {
+      "sha256": "b40636e7a7775252090655488c5a476e19c0a92c7ab7e3a73471fa4501642a04",
+      "bytes": 3440168
+    }
+  }
+}

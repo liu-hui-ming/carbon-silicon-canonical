@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-workday",
+  "seq": 18,
+  "title": "碳硅道统｜Mobley v. Workday：当算法成为“隐形雇主”，谁来为歧视买单？",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/s17c416u",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Mobley v. Workday：当算法成为“隐形雇主”，谁来为歧视买单？_潮汛网.md": {
+      "sha256": "76476001a855796b424d19331e71d62062c5f54edc9420c013d67eb302f2be0f",
+      "bytes": 678
+    },
+    "evidence-snapshots/碳硅道统｜Mobley v. Workday：当算法成为“隐形雇主”，谁来为歧视买单？_潮汛网_snapshot.png": {
+      "sha256": "db978d3fba9c33be6327aea184c6eedda2d82a8aff680df1a70795791acfc9c6",
+      "bytes": 1025187
+    }
+  }
+}

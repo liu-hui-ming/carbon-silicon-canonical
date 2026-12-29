@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber2",
+  "seq": 14,
+  "title": "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261204/2669.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_第一财经新闻网.md": {
+      "sha256": "e81c256f786a80a505fa8fe6ff911ddb9ee95a2b980db85bb941aa76e1b7712b",
+      "bytes": 394
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_第一财经新闻网_snapshot.png": {
+      "sha256": "57645c79b1eed3300c0010643558e16218f0dd4372860211d499030329792f87",
+      "bytes": 2132911
+    }
+  }
+}

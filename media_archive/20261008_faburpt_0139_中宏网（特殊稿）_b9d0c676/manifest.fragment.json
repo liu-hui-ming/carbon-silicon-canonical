@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 139,
+  "title": "法典终局锁档层｜体系自洽与范式边界的闭环校验",
+  "media": "中宏网（特殊稿）",
+  "url": "https://www.zhonghongwang.com/show-140-474207-1.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "法典终局锁档层｜体系自洽与范式边界的闭环校验_中宏网（特殊稿）.md": {
+      "sha256": "fe58fba5cfe023dbc0e565f812632d12a5673675386ae72f680a239697e56e16",
+      "bytes": 5876
+    },
+    "evidence-snapshots/法典终局锁档层｜体系自洽与范式边界的闭环校验_中宏网（特殊稿）_snapshot.png": {
+      "sha256": "8336c98257a3504108ca7aa024db370279d2076b5bfb1d09317d1ac966a06374",
+      "bytes": 766286
+    }
+  }
+}

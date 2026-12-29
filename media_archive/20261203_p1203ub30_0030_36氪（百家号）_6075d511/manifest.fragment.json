@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-uber-1530",
+  "seq": 30,
+  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1883547765559737099",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_36氪（百家号）.md": {
+      "sha256": "de943bac787835377119987585db9230adf55a4b2cacf2f9320141db2df84696",
+      "bytes": 517
+    },
+    "evidence-snapshots/碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_36氪（百家号）_snapshot.png": {
+      "sha256": "0df16e173bcb9814d281bef6ed5e68f1a5b34be4a784fa988500c628756f4007",
+      "bytes": 162740
+    }
+  }
+}

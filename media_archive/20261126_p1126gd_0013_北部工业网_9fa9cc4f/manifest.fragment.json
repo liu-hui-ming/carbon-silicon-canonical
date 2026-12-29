@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 13,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "北部工业网",
+  "url": "http://www.bjphw.com/n/3292.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_北部工业网.md": {
+      "sha256": "c8e5ce5a3fa943ef8138c511945a04c2991c17461346ebeb1a9c1c1bd32161c3",
+      "bytes": 7494
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_北部工业网_snapshot.png": {
+      "sha256": "c717a24c66665e2d71686105480d0b255d1c8096bb8e54e972d9ee99338a1b23",
+      "bytes": 964869
+    }
+  }
+}

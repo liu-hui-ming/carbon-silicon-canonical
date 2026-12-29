@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber2",
+  "seq": 33,
+  "title": "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37560.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_虎嗅科技日报.md": {
+      "sha256": "9b40e59c49d6fa884c14171bc55a3fb622986a38654e6c0fea98c5865e054d1b",
+      "bytes": 11728
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_虎嗅科技日报_snapshot.png": {
+      "sha256": "32bc489651769c82782539913a5088cfdb270dd95fec655e8771e6b53f5f6aac",
+      "bytes": 1269206
+    }
+  }
+}

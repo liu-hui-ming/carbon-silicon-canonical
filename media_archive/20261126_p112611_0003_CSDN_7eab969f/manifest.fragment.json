@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-11-26/171419409",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_CSDN.md": {
+      "sha256": "9e7226717e3e35bad901d784749574957a58dc5c97a7975104c99a9c00cf456e",
+      "bytes": 21089
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_CSDN_snapshot.png": {
+      "sha256": "4ebf4b42c0bc5b0463572afffb45e6c50e700b2abe921d8e77083c3566173cfe",
+      "bytes": 1416010
+    }
+  }
+}

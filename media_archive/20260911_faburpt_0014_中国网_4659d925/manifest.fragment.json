@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-11",
+  "campaign": "fabu-report",
+  "seq": 14,
+  "title": "碳硅道统：中层拟合域的现实回响 | 标尺不动，事件自行抵达",
+  "media": "中国网",
+  "url": "http://news.china.com.cn/mts/2026-09/11/content_1223139.htm",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：中层拟合域的现实回响 _ 标尺不动，事件自行抵达_中国网.md": {
+      "sha256": "2a37d65ad08ee284abb1e6967bc0720d935eb817cb2399fabf2d2b49e66d7ab9",
+      "bytes": 6576
+    },
+    "evidence-snapshots/碳硅道统：中层拟合域的现实回响 _ 标尺不动，事件自行抵达_中国网_snapshot.png": {
+      "sha256": "ab6f2e9f189e784f678c74a890717f7d98d6479fd9f591900c9a762d30758adc",
+      "bytes": 1155498
+    }
+  }
+}

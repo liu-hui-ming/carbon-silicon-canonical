@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 17,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19754.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_大王财经.md": {
+      "sha256": "29275f71a03c1b4fb8127ed4b361f8bc47a105ed9b27e64fc04ef55747d720da",
+      "bytes": 32394
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_大王财经_snapshot.png": {
+      "sha256": "e1ce38c5964eb85066125251f28d4fb32dee5a1fbaf2c1a5596041e701dd120e",
+      "bytes": 1673868
+    }
+  }
+}

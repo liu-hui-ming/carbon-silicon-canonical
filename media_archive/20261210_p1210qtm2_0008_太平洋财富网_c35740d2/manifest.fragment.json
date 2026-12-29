@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-10",
+  "campaign": "pub-1210-quantum-guoneng2",
+  "seq": 8,
+  "title": "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）",
+  "media": "太平洋财富网",
+  "url": "http://www.pcfortuna.com.cn/news/202612/102117.html",
+  "submit_batch": "12月10号量子计算机算力版图二媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_太平洋财富网.md": {
+      "sha256": "0c95f16de604793128b0bc30d8d4458c23de1d6f524c618897f5153d1d0735fd",
+      "bytes": 15035
+    },
+    "evidence-snapshots/【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_太平洋财富网_snapshot.png": {
+      "sha256": "f2082381ce21e5bcc65dc4ca86ab193044956565f104fe931a70c26c528352a1",
+      "bytes": 1425484
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-18",
+  "campaign": "fabu-report",
+  "seq": 95,
+  "title": "十维框架厘清AI“模拟”与“觉知”边界",
+  "media": "科技日报客户端首发（全国可发）",
+  "url": "https://app.kjrb.com.cn/app/template/displayTemplate/news/newsDetail/137/583077.html?isShare=true",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "十维框架厘清AI“模拟”与“觉知”边界_科技日报客户端首发（全国可发）.md": {
+      "sha256": "3d275c703f5e1200df86d56ffa0eb5d6924a2f36cfee10a4c2b61671a7de4aec",
+      "bytes": 481
+    },
+    "evidence-snapshots/十维框架厘清AI“模拟”与“觉知”边界_科技日报客户端首发（全国可发）_snapshot.png": {
+      "sha256": "952ae49f5ccef3aeb360e85749e0ed2f2888b1eaaae29c480a391462fb541495",
+      "bytes": 949689
+    }
+  }
+}

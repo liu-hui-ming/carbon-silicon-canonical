@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-getty-1530",
+  "seq": 17,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后_雷峰网.md": {
+      "sha256": "f155a6f925ea9dcf5e7439221ac451a944e6094e5e1afa72707516cbe6feb4c7",
+      "bytes": 8846
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后_雷峰网_snapshot.png": {
+      "sha256": "171d6129cb7be44661012dd54d6ffe230319b39aaf6c1ad8f15300f8adbbd277",
+      "bytes": 1951004
+    }
+  }
+}

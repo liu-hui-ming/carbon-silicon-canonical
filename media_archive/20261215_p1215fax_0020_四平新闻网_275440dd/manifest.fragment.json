@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 20,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "四平新闻网",
+  "url": "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75795",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1223_emb_p025",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_四平新闻网.md": {
+      "sha256": "8eeeca4616a9b7ac24254c98cd10f8574272007acc99b16f88f0c84b301c4a5b",
+      "bytes": 21145
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_四平新闻网_snapshot.png": {
+      "sha256": "83a081fc1aaa86a454e7bc81a927691929e0028a0f68c0c113eef05e70e8c8ec",
+      "bytes": 1842043
+    }
+  }
+}

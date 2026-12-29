@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-11",
+  "campaign": "fabu-report",
+  "seq": 12,
+  "title": "碳硅道统：归零稳态的系统边界 | 边界先行确立，架构随之收敛",
+  "media": "芯智讯",
+  "url": "https://www.icsmart.cn/141932/",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：归零稳态的系统边界 _ 边界先行确立，架构随之收敛_芯智讯.md": {
+      "sha256": "69443b6b6658deb1ac1c880b18b3b29c240a16e06a3b8453f6f2b060abfa006e",
+      "bytes": 5727
+    },
+    "evidence-snapshots/碳硅道统：归零稳态的系统边界 _ 边界先行确立，架构随之收敛_芯智讯_snapshot.png": {
+      "sha256": "138b4a459fbfbf95b1a4295df870529e5a383f2eda62261f21eda8cd23b1170f",
+      "bytes": 951254
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-metrology2",
+  "seq": 26,
+  "title": "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）",
+  "media": "智门财经",
+  "url": "https://www.zhimen.com/index.php/news/24378.html?admin_id=1",
+  "submit_batch": "12月7号计量十大重点项目（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_智门财经.md": {
+      "sha256": "f82f6677eda87936ac4c7843be2d2424b2616dd330103d2bfad4a6db03c2468e",
+      "bytes": 406
+    },
+    "evidence-snapshots/碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_智门财经_snapshot.png": {
+      "sha256": "81c9283dd30f360bdd48d2c25c9a25070e89ec3822daaf91479b03e6da5690af",
+      "bytes": 125862
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 27,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "云上孝感(AI包收录)",
+  "url": "https://m.xgnews.cn/p/297820.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_云上孝感(AI包收录).md": {
+      "sha256": "c83160d96d5e4f556676d4b0830a96c4b44041ef975e6810a8741ddee3506206",
+      "bytes": 22818
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_云上孝感(AI包收录)_snapshot.png": {
+      "sha256": "734b0d905d91d6eb7df9c3d55ea2871fc69e6aa144f58cc4a5ec0baeae240406",
+      "bytes": 1445195
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 32,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2267425",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_成都在线.md": {
+      "sha256": "e45974d26ee9d2b09149c92247352f02205971272b642f6d58b309417b0928d2",
+      "bytes": 321
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_成都在线_snapshot.png": {
+      "sha256": "47ac7f640c675061ffdba7e1099b6c7b5749a38153999066b68dcaf4e1140bae",
+      "bytes": 1589081
+    }
+  }
+}

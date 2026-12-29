@@ -1,0 +1,28 @@
+[42823:21361750:1229/224612.375342:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42823:21361750:1229/224612.376469:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42823:21361750:1229/224612.376568:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42823:21361750:1229/224612.379447:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[42824:21361738:1229/224615.560342:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -200
+[42816:21361715:1229/224644.823582:ERROR:base/process/process_mac.cc:45] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[42816:21361715:1229/224644.823743:ERROR:base/process/process_mac.cc:90] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[42857:21362986:1229/224646.418677:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42857:21362986:1229/224646.423487:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42857:21362986:1229/224646.424569:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42857:21362986:1229/224646.424773:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[42851:21362854:1229/224647.589619:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224647.589679:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224648.321759:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224648.472164:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42858:21362998:1229/224649.725946:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -200
+[42851:21362854:1229/224718.740240:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224718.895408:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.354102:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.354143:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.563885:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.565996:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.566093:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.570252:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+[42851:21362854:1229/224722.570307:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 0.839 s for parse_start 0.002 s
+1853451 bytes written to file shots_1229_huizong/20261223_p1223ac05_0011_兴义之窗_7d14111b/page_screenshot.png

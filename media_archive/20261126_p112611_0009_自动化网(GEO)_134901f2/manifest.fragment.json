@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 9,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/415889.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_自动化网(GEO).md": {
+      "sha256": "b762eda20c1650c2349fe522dcaaabb663fc3e61f25f5741fcb26a5c10e73859",
+      "bytes": 23373
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_自动化网(GEO)_snapshot.png": {
+      "sha256": "f46939ea35bf0a78dcbcf0c33db76e7d46b745620d97622b9b5f53b9d6be22a9",
+      "bytes": 1705321
+    }
+  }
+}

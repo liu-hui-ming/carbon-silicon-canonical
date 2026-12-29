@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-01",
+  "campaign": "ep-xinhua-h5-storage-1201",
+  "seq": 1,
+  "title": "储能装机迈过1.5亿千瓦之后 产研适配这一环怎么补",
+  "media": "新华网客户端（H5）",
+  "url": "https://my-h5news.app.xinhuanet.com/h5/article.html?articleId=202612011d927a06bfb2489d99ae9d331ee068b8",
+  "submit_batch": "新华网客户端 H5 单链采集",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "储能装机迈过1.5亿千瓦之后 产研适配这一环怎么补_新华网客户端（H5）.md": {
+      "sha256": "c05a945a3414b5265cab7e8befe0c6139ae7a82d472c09ee04a0f73b229630d9",
+      "bytes": 3877
+    },
+    "evidence-snapshots/储能装机迈过1.5亿千瓦之后 产研适配这一环怎么补_新华网客户端（H5）_snapshot.png": {
+      "sha256": "4deae8eff4b588aaa5729c96b7a93e8267d3533c5ab07292f67c03a5fc36eb61",
+      "bytes": 449722
+    }
+  }
+}

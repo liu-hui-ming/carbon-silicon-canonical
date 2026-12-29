@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-qw20",
+  "seq": 6,
+  "title": "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1964.html",
+  "submit_batch": "12月17号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论_欧洲网.md": {
+      "sha256": "3a26e8d00018d6d919ba1bdb48983278bdce64c3e08a65d45daac0951ce3773b",
+      "bytes": 7641
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论_欧洲网_snapshot.png": {
+      "sha256": "9870920e489ca0cccbabb7696f7dc26388fe2d2c46ea5ba863648e0a1a91f3cb",
+      "bytes": 1596506
+    }
+  }
+}

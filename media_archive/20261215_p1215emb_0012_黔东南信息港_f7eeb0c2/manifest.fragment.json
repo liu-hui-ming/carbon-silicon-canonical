@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-embodied",
+  "seq": 12,
+  "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1215/691075.shtml",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？_黔东南信息港.md": {
+      "sha256": "98b97431a21bbdab15290f16f26d1a08b8c4b0144e9cc44886d3cb57911f31c2",
+      "bytes": 22119
+    },
+    "evidence-snapshots/碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？_黔东南信息港_snapshot.png": {
+      "sha256": "9aa200a7a423affb1afd998265e2a4c2b549f59bbe4d18e7003a9f70334300c3",
+      "bytes": 947736
+    }
+  }
+}

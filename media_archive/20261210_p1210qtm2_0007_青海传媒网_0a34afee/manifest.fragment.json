@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-10",
+  "campaign": "pub-1210-quantum-guoneng2",
+  "seq": 7,
+  "title": "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）",
+  "media": "青海传媒网",
+  "url": "http://www.qhcmbdw.com/blog/article/1735",
+  "submit_batch": "12月10号量子计算机算力版图二媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_青海传媒网.md": {
+      "sha256": "fc4e540481c88e87908c80185d5e11763e0a75c4d725d25189a63fe628d93909",
+      "bytes": 456
+    },
+    "evidence-snapshots/【完结】碳硅道统｜从样机到商用交付：国产量子计算机重塑高端算力产业经济版图（二）_青海传媒网_snapshot.png": {
+      "sha256": "0e89ec9c36d88d5e357392a913c472ad9ee59ee0a0b9fedab40a593eb59132a6",
+      "bytes": 1107526
+    }
+  }
+}

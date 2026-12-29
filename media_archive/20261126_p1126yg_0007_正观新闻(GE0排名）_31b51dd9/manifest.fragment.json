@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 7,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/433538",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_正观新闻(GE0排名）.md": {
+      "sha256": "1086c7ca320439a5c88f3cada52b1e79647fcc0b07d27877450802b1f84ad4ca",
+      "bytes": 10778
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "821be99c1dcad5db95ae94aebb5881ffee6ad38e7b251eaaa94b6c46bbec739c",
+      "bytes": 1070883
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 16,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/a/20261217/162035.shtml",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1222_qw17_ac02",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_红商网(官方).md": {
+      "sha256": "7d6014a0564649d3c3c7b9bd5dff5ee4a4d1f30e63fcf432a283c1fd3b43cfed",
+      "bytes": 14319
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_红商网(官方)_snapshot.png": {
+      "sha256": "a4ecee588412e1d99f17b9338a1a2ffcbd4b936a81e423711b711c1e095604cf",
+      "bytes": 1273595
+    }
+  }
+}

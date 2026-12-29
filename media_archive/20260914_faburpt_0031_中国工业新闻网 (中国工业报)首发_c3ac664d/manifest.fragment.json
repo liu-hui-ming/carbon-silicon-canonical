@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-14",
+  "campaign": "fabu-report",
+  "seq": 31,
+  "title": "碳硅道统：100质询的反证力量与觉知链的完整闭环",
+  "media": "中国工业新闻网 (中国工业报)首发",
+  "url": "https://www.cinn.cn/hz/2026/09-14/zDPpjGXD.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：100质询的反证力量与觉知链的完整闭环_中国工业新闻网 (中国工业报)首发.md": {
+      "sha256": "4c9bdd4215a8365c016cd1917770749b2a2009e743cc222786450003ba492d41",
+      "bytes": 5388
+    },
+    "evidence-snapshots/碳硅道统：100质询的反证力量与觉知链的完整闭环_中国工业新闻网 (中国工业报)首发_snapshot.png": {
+      "sha256": "81910d88cc646df62153ef7c394c790e2cd44ef74ac41616e1106bac27b65921",
+      "bytes": 1189830
+    }
+  }
+}

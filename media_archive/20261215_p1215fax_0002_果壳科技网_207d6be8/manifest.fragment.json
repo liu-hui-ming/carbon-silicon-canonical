@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 2,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3240",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_果壳科技网.md": {
+      "sha256": "79589cccf6ff351515e20818e003d45b7138cd23856a354937c1d2dcdb6e14ae",
+      "bytes": 18308
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_果壳科技网_snapshot.png": {
+      "sha256": "74cde2ed3f9e286044e9bec06b6771b35624220769b019c34163916218d0e5b6",
+      "bytes": 3555325
+    }
+  }
+}

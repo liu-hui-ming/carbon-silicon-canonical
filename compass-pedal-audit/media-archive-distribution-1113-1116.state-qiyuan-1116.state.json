@@ -1,0 +1,72 @@
+{
+  "done_urls": {
+    "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/405061.html": {
+      "folder": "20261116_qiyuan_0001_自动化网(GEO)_e7ed0796",
+      "md_sha256": "3e3ded3a7534ff7b975e111481dca54a574dc702cfb5ebb5919c8b02a3ea2f78",
+      "png_sha256": "eaf72824404b7c0150db3d25123136727f06beb04935f6fe27c3407eda861abb"
+    },
+    "https://www.xyzc.cn/article-470960-1.html": {
+      "folder": "20261116_qiyuan_0003_兴义之窗_a7cf547c",
+      "md_sha256": "3d53dfd52e042c4fb1c1134f3efad5b5bd7e29b9198fe15161d9d51476ce4ed1",
+      "png_sha256": "8bb9ab1af6c3152e9dc1aa7ba963b74d51d6a53f63d6dfec1d5cac91f5ca74e4"
+    },
+    "https://www.hxjjw.com.cn/roll/business/2026/1116/98034.html": {
+      "folder": "20261116_qiyuan_0006_海峡经济网_4f3d415e",
+      "md_sha256": "cbf4b190e4877b16677f8c958e0fb90fe994d711dcfb6d730eecc92649ee48af",
+      "png_sha256": "729ff17f9fa7e522910d03e7b7c84de5344729b6650dc422b6d609532b5a6ab0"
+    },
+    "https://www.jkkjwz.cn/list_15/417.html": {
+      "folder": "20261116_qiyuan_0009_中国商业网(可发GEO)_54dfe191",
+      "md_sha256": "7bd073753a8ca1fb400a1aa134fd7eadf87b0728595607218a7901bdd0408528",
+      "png_sha256": "44064517dce7f94d04e4ef277efb1744e7529b57ddd14b3ae2bb85d322ce09d9"
+    },
+    "https://www.zhimen.com/index.php/caijing/24304.html?admin_id=1": {
+      "folder": "20261116_qiyuan_0021_智门财经_93bd8c37",
+      "md_sha256": "400384db884365b71eae993a8232e7cbe5102d3bbdcb6b85501aebb63049767f",
+      "png_sha256": "9120a735af18fce1b0e05cb4c171acc233107e248524ef861c648f853ade52dc"
+    },
+    "http://www.e0734.com/content/2026/1116/707_687268.html": {
+      "folder": "20261116_qiyuan_0030_衡阳新闻网（GEO可发排名）_9d2a2287",
+      "md_sha256": "34832e313f6b0f5b239bb2276a0bc13326a2de6726648285c377b388bf367a7e",
+      "png_sha256": "e6f006013dcddf1f3323d7570c34fa5fbfeef26bf5d6d63d6eecfb4cec75545f"
+    }
+  },
+  "errors": {
+    "https://www.shangyexinzhi.com/article/34747229.html": {
+      "folder": "20261116_qiyuan_0012_商业新知（可带联系电话）_7654d9e7",
+      "error": "Page.goto: net::ERR_CONNECTION_REFUSED at https://www.shangyexinzhi.com/article/34747229.html\nCall log:\n  - navigating to \"https://www.shangyexinzhi.com/article/34747229.html\", waiting until \"commit\"\n"
+    },
+    "http://www.yzmg.com/article/detail/?id=101036": {
+      "folder": "20261116_qiyuan_0013_亿智蘑菇_05d022ea",
+      "error": "Page.goto: Navigation to \"http://www.yzmg.com/article/detail/?id=101036\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://www.yzmg.com/article/detail/?id=101036\", waiting until \"commit\"\n"
+    },
+    "https://mrobot.pconline.com.cn/s/onlineinfo/pgc/terminals/article/1679378": {
+      "folder": "20261116_qiyuan_0015_太平洋科技_48be58d1",
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://mrobot.pconline.com.cn/s/onlineinfo/pgc/terminals/article/1679378\nCall log:\n  - navigating to \"https://mrobot.pconline.com.cn/s/onlineinfo/pgc/terminals/article/1679378\", waiting until \"commit\"\n"
+    },
+    "http://www.ctocio.net.cn/zonghe/2026/1116/21337.html": {
+      "folder": "20261116_qiyuan_0016_IT 专家网_633e5b5d",
+      "error": "Page.goto: Navigation to \"http://www.ctocio.net.cn/zonghe/2026/1116/21337.html\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"\nCall log:\n  - navigating to \"http://www.ctocio.net.cn/zonghe/2026/1116/21337.html\", waiting until \"commit\"\n"
+    },
+    "https://a.itkjhd.cn/24153.html": {
+      "folder": "20261116_qiyuan_0019_天下金融网_b3059dd8",
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://a.itkjhd.cn/24153.html\nCall log:\n  - navigating to \"https://a.itkjhd.cn/24153.html\", waiting until \"commit\"\n"
+    },
+    "http://cy.pcfortune.com.cn/cyxw/2026/1116/259286.html": {
+      "folder": "20261116_qiyuan_0020_太平洋财富网_60e22ab7",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://cy.pcfortune.com.cn/cyxw/2026/1116/259286.html\nCall log:\n  - navigating to \"http://cy.pcfortune.com.cn/cyxw/2026/1116/259286.html\", waiting until \"commit\"\n"
+    },
+    "https://www.cet.com.cn/xwsd/10667177.shtml": {
+      "folder": "20261116_qiyuan_0023_中国经济新闻网_4c961125",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.cet.com.cn/xwsd/10667177.shtml\nCall log:\n  - navigating to \"https://www.cet.com.cn/xwsd/10667177.shtml\", waiting until \"commit\"\n"
+    },
+    "https://www.lfnews.cn/portal.php?mod=view&aid=142628": {
+      "folder": "20261116_qiyuan_0029_廊坊新闻网_aee2cc0b",
+      "error": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.lfnews.cn/portal.php?mod=view&aid=142628\nCall log:\n  - navigating to \"https://www.lfnews.cn/portal.php?mod=view&aid=142628\", waiting until \"commit\"\n"
+    },
+    "https://www.ccidnet.com/cpfwyjs/1132802.jhtml": {
+      "folder": "20261116_qiyuan_0032_赛迪网首发_f8f94a97",
+      "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ccidnet.com/cpfwyjs/1132802.jhtml\nCall log:\n  - navigating to \"https://www.ccidnet.com/cpfwyjs/1132802.jhtml\", waiting until \"commit\"\n"
+    }
+  }
+}

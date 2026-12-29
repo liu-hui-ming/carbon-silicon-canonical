@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 6,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1962.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_欧洲网.md": {
+      "sha256": "e3dae01e8c43943d9f46695d91f6e6d6c6503012e2f4c0484e6b65af0b3a1dea",
+      "bytes": 15712
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_欧洲网_snapshot.png": {
+      "sha256": "01e2234f5cec275c80e93c5b6e7dfe4c5c72f91e6085c89dbf7e65e248644ab0",
+      "bytes": 1586642
+    }
+  }
+}

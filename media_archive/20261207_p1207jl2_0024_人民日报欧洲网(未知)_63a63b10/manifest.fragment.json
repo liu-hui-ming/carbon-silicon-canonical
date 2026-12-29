@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-metrology2",
+  "seq": 24,
+  "title": "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）",
+  "media": "人民日报欧洲网(未知)",
+  "url": "http://www.peopledailyeu.com/jsxw/20261207_125399.html",
+  "submit_batch": "12月7号计量十大重点项目（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_人民日报欧洲网(未知).md": {
+      "sha256": "dabef0cf90a8fe7a3b019ee62bf656f3b3df0c54b44ae6ccf374efb69ca14688",
+      "bytes": 15233
+    },
+    "evidence-snapshots/碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_人民日报欧洲网(未知)_snapshot.png": {
+      "sha256": "d84efa1bb23973a753885eeb83099c9fa380aa939c98b2f7a7759bb396835a70",
+      "bytes": 1268496
+    }
+  }
+}

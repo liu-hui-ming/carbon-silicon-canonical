@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-metrology2",
+  "seq": 10,
+  "title": "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19721.html",
+  "submit_batch": "12月7号计量十大重点项目（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_大王财经.md": {
+      "sha256": "007a9af10ebbefe0cf37563dfe349bb1c29725911aec8c15f746969cdede7d96",
+      "bytes": 541
+    },
+    "evidence-snapshots/碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_大王财经_snapshot.png": {
+      "sha256": "4211e91516714538219739794a671a4b511facb20fb4c08956f296be599f118b",
+      "bytes": 1601337
+    }
+  }
+}

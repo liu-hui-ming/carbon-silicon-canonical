@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 9,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/433866.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_自动化网(GEO).md": {
+      "sha256": "844b626b945b85456fb7f7062744e7c9462311fa78609f52054f16a06c559374",
+      "bytes": 420
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_自动化网(GEO)_snapshot.png": {
+      "sha256": "74c8e540ff1e8b185e9b32e1bd1910fe4398725baf2d6a3d041384897f69f4e7",
+      "bytes": 1915410
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 19,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1885793166020767480",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_36氪（百家号）.md": {
+      "sha256": "8da99a0dbe1d1fec124f18a09fed14a874e3630443f6877c17db82dc5c3a3a00",
+      "bytes": 15229
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_36氪（百家号）_snapshot.png": {
+      "sha256": "127a481ee7610bd67518d1a22d0362ef262e4eb900cda1e8b166b3d9ea4404b9",
+      "bytes": 2493690
+    }
+  }
+}

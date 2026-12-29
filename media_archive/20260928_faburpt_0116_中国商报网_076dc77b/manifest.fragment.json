@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-28",
+  "campaign": "fabu-report",
+  "seq": 116,
+  "title": "碳硅道统050.5公理母本定稿 构建人机碳硅共生可溯源研究基线",
+  "media": "中国商报网",
+  "url": "https://www.zgswcn.com/news.html?aid=373837",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统050.5公理母本定稿 构建人机碳硅共生可溯源研究基线_中国商报网.md": {
+      "sha256": "d1cdeead0324701989078a729a4870c6884eb082d8dd65618e7a1d75fa5fd515",
+      "bytes": 396
+    },
+    "evidence-snapshots/碳硅道统050.5公理母本定稿 构建人机碳硅共生可溯源研究基线_中国商报网_snapshot.png": {
+      "sha256": "23806175eeea400dd92892fcc4963d5c71ebaea8086e352643b390988105952e",
+      "bytes": 1245839
+    }
+  }
+}

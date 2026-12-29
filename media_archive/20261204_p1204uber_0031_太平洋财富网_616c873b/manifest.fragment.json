@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 31,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "太平洋财富网",
+  "url": "http://cy.pcfortune.com.cn/cyxw/2026/1204/262162.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_太平洋财富网.md": {
+      "sha256": "d4d958d7da77d63bbd4f9edeeaa02ebea6574e2c8e37a596416938d06e27fb7e",
+      "bytes": 405
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_太平洋财富网_snapshot.png": {
+      "sha256": "5b9253e5648191b3160d260502f794abb59c2233d1a3c2554228eb9371950e42",
+      "bytes": 1303161
+    }
+  }
+}

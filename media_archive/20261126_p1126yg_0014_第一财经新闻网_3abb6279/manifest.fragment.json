@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 14,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261126/2617.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_第一财经新闻网.md": {
+      "sha256": "15a9e90722035fcf1483b2ca14bab3cecb4948a50bbdd0c2cbfdec5586e1d34e",
+      "bytes": 13786
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_第一财经新闻网_snapshot.png": {
+      "sha256": "2a03fa27acc916f12aaa068c00849eee482b034bf00d2bd41e7faeb6ca63b823",
+      "bytes": 1066283
+    }
+  }
+}

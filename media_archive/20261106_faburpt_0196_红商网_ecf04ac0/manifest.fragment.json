@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-06",
+  "campaign": "fabu-report",
+  "seq": 196,
+  "title": "碳硅道统｜智能体身份确权：构建人机权责共生的底层契约",
+  "media": "红商网",
+  "url": "http://www.redsh.com/a/20261106/013156.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜智能体身份确权：构建人机权责共生的底层契约_红商网.md": {
+      "sha256": "41b5ef132c3fff7bf95ce24edc8898cb672b3c2bcea7c19d57189ab962b1c741",
+      "bytes": 4357
+    },
+    "evidence-snapshots/碳硅道统｜智能体身份确权：构建人机权责共生的底层契约_红商网_snapshot.png": {
+      "sha256": "7e748488ee3cfd19c779f6c799151f418171bea95fff1b73d443e9d07104ce15",
+      "bytes": 927821
+    }
+  }
+}

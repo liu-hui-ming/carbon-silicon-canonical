@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-qw20",
+  "seq": 14,
+  "title": "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261217/2704.html",
+  "submit_batch": "12月17号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论_第一财经新闻网.md": {
+      "sha256": "29166c067cf9c329790100759a0bf1bfa91503069dc49742cc7369ef6eafe3b8",
+      "bytes": 403
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论_第一财经新闻网_snapshot.png": {
+      "sha256": "45f9a87eca2959d832615e7dde62953218f15ca13d8b85d90d0539b529d90958",
+      "bytes": 1504297
+    }
+  }
+}

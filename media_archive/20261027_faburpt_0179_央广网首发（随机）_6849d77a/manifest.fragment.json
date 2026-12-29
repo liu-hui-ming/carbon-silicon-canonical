@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-27",
+  "campaign": "fabu-report",
+  "seq": 179,
+  "title": "算力观察：存算一体与材料约束",
+  "media": "央广网首发（随机）",
+  "url": "https://www.cnr.cn/mspd/jrhm/20261027/t20261027_527854453.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "算力观察：存算一体与材料约束_央广网首发（随机）.md": {
+      "sha256": "52f8a62c51c8d4579bf92b041fbdca0eb30f051a5e113fd604f6db72649479a1",
+      "bytes": 2513
+    },
+    "evidence-snapshots/算力观察：存算一体与材料约束_央广网首发（随机）_snapshot.png": {
+      "sha256": "ef782d63604810a2040f9a5e626870de705882244392331e04527ce9b88bb08f",
+      "bytes": 1410955
+    }
+  }
+}

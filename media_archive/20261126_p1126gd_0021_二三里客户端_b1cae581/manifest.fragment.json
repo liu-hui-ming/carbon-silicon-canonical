@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 21,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "二三里客户端",
+  "url": "https://www.ersanli.cn/longtext/detail.html?feedId=226521245205582&type=11&appId=1",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_二三里客户端.md": {
+      "sha256": "c5cdf5663d7a32bb71325c48a872cb1941dfb78da1ef588fc3f64c743a685050",
+      "bytes": 4591
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_二三里客户端_snapshot.png": {
+      "sha256": "9510bfe6c25a415df7728f8c1a6813785ada4085b2f064d1802c3c2d6f2ef436",
+      "bytes": 2649892
+    }
+  }
+}

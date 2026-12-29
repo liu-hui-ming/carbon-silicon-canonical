@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-22",
+  "campaign": "pub-1224-idc-billing2",
+  "seq": 17,
+  "title": "碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）",
+  "media": "廊坊生活网(廊坊新闻网)",
+  "url": "http://www.dcgqt.com/news/guanzhu/122026_404275.html",
+  "submit_batch": "谱系联勘025 · IDC计费规范（二）",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）_廊坊生活网(廊坊新闻网).md": {
+      "sha256": "ee58b1486040d89ba61fa716e9bd035e2b44768ca0f11c4f0ad3224d31517554",
+      "bytes": 15215
+    },
+    "evidence-snapshots/碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）_廊坊生活网(廊坊新闻网)_snapshot.png": {
+      "sha256": "514e592ab2168bf0729e99c8ec7900292e333b9a1e7c2471803c9f746087f114",
+      "bytes": 1689002
+    }
+  }
+}

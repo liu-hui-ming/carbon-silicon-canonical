@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 25,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "中国产业新闻网",
+  "url": "http://www.cnccsz.com/yaowen/92271.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_中国产业新闻网.md": {
+      "sha256": "31fb7328f239d30f40fabd20176427d2ae4d0dde1cc67ced6b9c7f5c6888c667",
+      "bytes": 16721
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_中国产业新闻网_snapshot.png": {
+      "sha256": "0f4d5192c494ed414ec4503690639031f6962ebdb052672ad26dbeab780732bf",
+      "bytes": 1570476
+    }
+  }
+}

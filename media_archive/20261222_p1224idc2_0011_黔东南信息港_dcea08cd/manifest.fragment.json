@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-22",
+  "campaign": "pub-1224-idc-billing2",
+  "seq": 11,
+  "title": "碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1222/704400.shtml",
+  "submit_batch": "谱系联勘025 · IDC计费规范（二）",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）_黔东南信息港.md": {
+      "sha256": "f02f51f46cf8f6faefb913d69b82c46c50751777c24780979208983c1e071809",
+      "bytes": 18191
+    },
+    "evidence-snapshots/碳硅道统｜IDC计费规范持续完善 算力交易走向透明可核验（二）_黔东南信息港_snapshot.png": {
+      "sha256": "13871f67f89baa5057813c45cf905259fad40e246e904e307a89377d5a52e811",
+      "bytes": 993453
+    }
+  }
+}

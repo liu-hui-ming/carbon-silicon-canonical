@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-05",
+  "campaign": "fabu-report",
+  "seq": 191,
+  "title": "碳硅道统｜热物理稳态筑基算力产业硬核底座",
+  "media": "中国经济新闻网",
+  "url": "https://www.cet.com.cn/wzsy/cyzx/10649399.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜热物理稳态筑基算力产业硬核底座_中国经济新闻网.md": {
+      "sha256": "a4e7d5f06996e8f8e050bea7e7f5963bb76237b7a778f1452702ee649251ba3a",
+      "bytes": 4251
+    },
+    "evidence-snapshots/碳硅道统｜热物理稳态筑基算力产业硬核底座_中国经济新闻网_snapshot.png": {
+      "sha256": "5c965b4be0d5b547e32d74f09c85d48180dc0c063daf00a9407013367595dfe0",
+      "bytes": 998788
+    }
+  }
+}

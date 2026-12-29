@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 9,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/440140.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_自动化网(GEO).md": {
+      "sha256": "726e95bfb992a09f556bc382ceab950940f908af9bc6dd26868c3f42fa409e72",
+      "bytes": 27468
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_自动化网(GEO)_snapshot.png": {
+      "sha256": "1446194736c870a11632a1f69de00583815c721cebf7dc5b7a5eab682ec14e0e",
+      "bytes": 1948298
+    }
+  }
+}

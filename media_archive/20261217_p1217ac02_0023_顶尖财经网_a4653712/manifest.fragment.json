@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 23,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2107.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_顶尖财经网.md": {
+      "sha256": "27b8ab8a69eb9525a5218de66dd8cb333a026701c5980f671bff1a1515f854f7",
+      "bytes": 15174
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_顶尖财经网_snapshot.png": {
+      "sha256": "47d60d71bcb82b14c89a1b04a96c5e8ab95b575bf349aa93f69f795b26728067",
+      "bytes": 1318193
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-case",
+  "seq": 17,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19707.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_大王财经.md": {
+      "sha256": "b547609136d1039d9d03aa8729c0679774f12f45d6f2757c245e2337792216c4",
+      "bytes": 511
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_大王财经_snapshot.png": {
+      "sha256": "a3002b5a99a9f4297fee6c055c65cf51225560f3605e34bd061cecd5a67af4e0",
+      "bytes": 1068010
+    }
+  }
+}

@@ -1,0 +1,31 @@
+2026-12-08T23:19+08:00 puxi batch queue=24 campaign=pub-1207-metrology2 edge=0 bundled=1
+ok folder=20261207_p1207jl2_0001_中华网投资(网页)_c365f67d url=https://mtz.china.com/toutiaos/20261207/1207268128.html md=34de91a384d7d3f58643f3408e49d1d1534699a34d226c2d8f6d570f0b201a30
+ok folder=20261207_p1207jl2_0002_网经社(GEO)_38856c26 url=https://www.100ec.cn/wjs-hy/detail-154752.html md=95309f30c2658a02c2c3fbb48cdb6af5a2e6e67b7fe3da69489c39b7528380ea
+ok folder=20261207_p1207jl2_0005_潮汛网_90404b93 url=https://www.chxwang.com/article/m19om3py md=635c5a8dbdf12fee681a5c19dcf86d9fbdff52ad5bdb806478d5949e5c198879
+ok folder=20261207_p1207jl2_0008_自动化网_137ea8a2 url=https://www.zidonghua.com.cn/MSupplyChain/BizChan/426020.html md=f88a623fe2c5f8ba3598436a39980c20f48390077395ec17a34c32e21fcbe0b0
+ok folder=20261207_p1207jl2_0009_衡阳新闻网_a88297bb url=http://www.e0734.com/content/2026/1207/799_698696.html md=065ee7adc38b27415e3a6c093f4f89c0c8efee3ea97f332d0edd5bafa8cf763d
+ok folder=20261207_p1207jl2_0010_大王财经_81806f22 url=https://www.kingcaijing.com/mingjia/19721.html md=007a9af10ebbefe0cf37563dfe349bb1c29725911aec8c15f746969cdede7d96
+ok folder=20261207_p1207jl2_0012_青海传媒网_8048e8c6 url=http://www.qhcmbdw.com/blog/article/1727 md=83610a335f89730d4d7931ff2b7c5068938f31d30d7abfd92c69b51e7d4d68b5
+ok folder=20261207_p1207jl2_0014_太平洋财富网_2dd38b0b url=http://www.pcfortuna.com.cn/news/202612/072103.html md=b661e2bcee27bab72d47707feb036c019cff599fe27591b43669599c5d6a04ba
+ok folder=20261207_p1207jl2_0016_IT专家网_b518df60 url=http://www.ctocio.net.cn/zonghe/2026/1207/22768.html md=dad379f82315634697b16a118a556e9d7e3f190ae9d1d6e68949dbef002c7059
+ok folder=20261207_p1207jl2_0017_黔东南信息港_cdc0b42f url=http://www.qdn.cn/html/2026/hyzx_1207/676945.shtml md=bcf4bbfe4f9aa30fc800d8b4c58d16445bd62aa02f1f208abd3b8338f12a2c1f
+ok folder=20261207_p1207jl2_0020_CSDN(出稿快)_c3b3595b url=https://www.csdn.net/article/2026-12-07/171983285 md=712fb55fc0f0672bccfd192b2b03bbeb29b6cd6faa7a87333020207e7bc18dea
+err folder=20261207_p1207jl2_0021_赛迪网首发_665a06e7 url=https://www.ccidnet.com/hlw/102102.jhtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.ccidnet.com/hlw/102102.jhtml
+Call log:
+  - navigating to "https://www.ccidnet.com/hlw/102102.jhtml", waiting until "commit"
+
+ok folder=20261207_p1207jl2_0023_InfoQ极客网(极客邦)_a62d3766 url=https://xie.infoq.cn/article/379ab049636edd400e60e3e62 md=42e2cf642795d7a8fa2245f70f7fe77c9fe396ca6655a81930da7ec43cb67a94
+ok folder=20261207_p1207jl2_0024_人民日报欧洲网(未知)_63a63b10 url=http://www.peopledailyeu.com/jsxw/20261207_125399.html md=dabef0cf90a8fe7a3b019ee62bf656f3b3df0c54b44ae6ccf374efb69ca14688
+ok folder=20261207_p1207jl2_0026_智门财经_03dd2d44 url=https://www.zhimen.com/index.php/news/24378.html?admin_id=1 md=f82f6677eda87936ac4c7843be2d2424b2616dd330103d2bfad4a6db03c2468e
+ok folder=20261207_p1207jl2_0028_廊坊生活网(廊坊新闻网)_479263fd url=http://www.dcgqt.com/news/guanzhu/122026_402118.html md=77814bff8a30a96c0420792aee891259287a491e82853b42d6a8310bdd0a2086
+ok folder=20261207_p1207jl2_0030_大众财经网_ec442f8b url=http://www.dzwcj.cn/ds/202612/500723023.html md=b8281411872c04456e3908f0068bf53ac305817f8e81f488859e19c3f4ae3eab
+ok folder=20261207_p1207jl2_0031_成都在线_f7792d8b url=http://www.cdzxws.cn/nm/2026/501116403.html md=be31e249021b9f4bce715d664e187bc8d153313b032939c15e2c77c2cb0753ca
+ok folder=20261207_p1207jl2_0032_至顶网_1b2f71a4 url=https://www.zhiding.cn/cooperation/2026/1207/3208728.shtml md=0afef172e00747dcae7128ec138875eb66b889702863f5e721caf82f4c3054bf
+ok folder=20261207_p1207jl2_0033_顶尖财经网_839f6f64 url=http://www.58i88.com/news/2026/12-07/3784.html md=29892d5f56d51824fac755d9e8f46f0f2f3f14249d2fbc86e251b2110ea2e249
+err folder=20261207_p1207jl2_0034_红商网(3图内)_ed6f91b2 url=http://www.redsh.com/a/20261207/182856.shtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://www.redsh.com/a/20261207/182856.shtml
+Call log:
+  - navigating to "http://www.redsh.com/a/20261207/182856.shtml", waiting until "commit"
+
+ok folder=20261207_p1207jl2_0037_环球商业产业网_87dcb0c1 url=http://www.sycyw.com.cn/n/2211.html md=dc410e8e64342ec11c13c391a27d9c59cb2aa58a9542ada1a71c3cb4e0031fc7
+ok folder=20261207_p1207jl2_0038_第一财经新闻网_97b7a24c url=http://www.zgcaishang.cn/n/20261207/2679.html md=55316c113ed77d570f67177735cee05c86477ee0e291d603e6b126799bbbaa6f
+ok folder=20261207_p1207jl2_0039_华讯科技网_834b872a url=http://www.pgkeji.cn/n/3280.html md=307858734bb8156b628db91a56979994ad51c91b70693b92e5da525d3fe43b14

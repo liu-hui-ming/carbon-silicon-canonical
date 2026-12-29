@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 26,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1215/707_705233.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "d1b26abd7014b1fede4bd70767dee2ac4b517b191589d10237d47c8ead82c395",
+      "bytes": 18249
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "66e807225e42ee50ba7bc9b5f0c4193b092de1c8baf091b151c2387262449490",
+      "bytes": 2605034
+    }
+  }
+}

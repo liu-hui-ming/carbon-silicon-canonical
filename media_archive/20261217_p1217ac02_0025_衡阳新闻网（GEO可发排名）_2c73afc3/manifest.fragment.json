@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 25,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1217/707_706616.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "bb93dd44e69ae441e77e74beaa1ee65545f850bcec38b53d2c11a485147e6d4a",
+      "bytes": 12318
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "4bcecfcc82a99020ed1a2373485ba75624a7ec6c150bb5088da049c8a9428727",
+      "bytes": 2177857
+    }
+  }
+}

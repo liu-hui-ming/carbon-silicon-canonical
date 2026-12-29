@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 17,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19661.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_大王财经.md": {
+      "sha256": "fc0a784dc4283af2f18113cb75d520b83d59b299921b6cd096a15517414a33b5",
+      "bytes": 24138
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_大王财经_snapshot.png": {
+      "sha256": "e65a9705eaeefdb7b58de67a98d33626e5e2ca87839bf8dd81f1a88f8c7db9ff",
+      "bytes": 1498529
+    }
+  }
+}

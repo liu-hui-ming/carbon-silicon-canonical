@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 16,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1228/24026.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_IT专家网.md": {
+      "sha256": "3f9d5a870b5e3595e573e2551ef8a3e819d58ba5acdd90752c748b94bc6e8b2b",
+      "bytes": 25478
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_IT专家网_snapshot.png": {
+      "sha256": "30773e5999a6985885501ec4ff7d8f69817494cb087a96ffc610fcb0f28f658c",
+      "bytes": 1555723
+    }
+  }
+}

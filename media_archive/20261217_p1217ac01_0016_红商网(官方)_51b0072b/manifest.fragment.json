@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 16,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/a/20261217/155531.shtml",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1222_qw17_ac02",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_红商网(官方).md": {
+      "sha256": "24ae60ce3e4c1550931ea03973cb59f3812adb3ff95e5cb487a241f4a179b7a6",
+      "bytes": 26548
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_红商网(官方)_snapshot.png": {
+      "sha256": "2fa665e563e44a34630a78f83afcdbe5fda4529c10e3101d372de345d43806e9",
+      "bytes": 1578894
+    }
+  }
+}

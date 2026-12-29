@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-16",
+  "campaign": "fabu-report",
+  "seq": 61,
+  "title": "碳硅道统：中层拟合域的现实回响 | 标尺不动，事件自行抵达",
+  "media": "新民周刊（官媒）",
+  "url": "http://www.xinminweekly.com.cn/shenghuo/2026/09/16/52172.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：中层拟合域的现实回响 _ 标尺不动，事件自行抵达_新民周刊（官媒）.md": {
+      "sha256": "e1a474bdd2c3e624e3b0a78e98fb80688d8d749c2cfbe056e969692d55606e33",
+      "bytes": 7585
+    },
+    "evidence-snapshots/碳硅道统：中层拟合域的现实回响 _ 标尺不动，事件自行抵达_新民周刊（官媒）_snapshot.png": {
+      "sha256": "c3d85f3c91d61e13467fbab084889155a51d7b908e2ccd689a0f3ce56203b88a",
+      "bytes": 1825241
+    }
+  }
+}

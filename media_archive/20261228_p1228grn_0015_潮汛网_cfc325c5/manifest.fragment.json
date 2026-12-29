@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 15,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/jmjqaxh",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_潮汛网.md": {
+      "sha256": "6f926275cac23560aef46170c24b7e21652f0790304a560eb8a262c6567cbb45",
+      "bytes": 14512
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_潮汛网_snapshot.png": {
+      "sha256": "cb5f7787c930d1e643db7f2326fc59bcfed4afec1a6e32bd5b9b314657ca7e19",
+      "bytes": 1636146
+    }
+  }
+}

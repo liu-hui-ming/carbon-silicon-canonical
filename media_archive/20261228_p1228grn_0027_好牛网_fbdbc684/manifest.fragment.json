@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 27,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "好牛网",
+  "url": "https://www.haoniujinfu.com/Home/News/6871",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_好牛网.md": {
+      "sha256": "b5d1c9c759f80f8174556200c1628274aa819a7fc31afdee069fb6c07722e10c",
+      "bytes": 16503
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_好牛网_snapshot.png": {
+      "sha256": "8f7a301e6f20337429517b93e31f5641a7a9d6aa13a2ff5676a4198bfc5a9cde",
+      "bytes": 1779281
+    }
+  }
+}

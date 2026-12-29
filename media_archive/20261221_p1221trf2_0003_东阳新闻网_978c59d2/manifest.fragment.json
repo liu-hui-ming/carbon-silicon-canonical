@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-21",
+  "campaign": "pub-1221-transformer2",
+  "seq": 3,
+  "title": "碳硅道统｜变压器出口数据走高 算力浪潮倒逼电力装备升级（二）",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202612/t20261222_8474802.shtml",
+  "submit_batch": "谱系联勘025 · 文章3 · 变压器出口（二）",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜变压器出口数据走高 算力浪潮倒逼电力装备升级（二）_东阳新闻网.md": {
+      "sha256": "eb4ca4844b7183b8038f069d86ffa35f4cfb8bd9381d0c010aab60f339e6a3a9",
+      "bytes": 16562
+    },
+    "evidence-snapshots/碳硅道统｜变压器出口数据走高 算力浪潮倒逼电力装备升级（二）_东阳新闻网_snapshot.png": {
+      "sha256": "907161d4f61385373208da255fc785ca0ec0f6f3bf60d9680a639250eb5be3eb",
+      "bytes": 777931
+    }
+  }
+}

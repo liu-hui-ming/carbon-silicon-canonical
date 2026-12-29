@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 32,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2269475",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_成都在线.md": {
+      "sha256": "33259bd658d642ed51315a3ac94895247816c88f1fc087292b3491a74d0b64d2",
+      "bytes": 352
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_成都在线_snapshot.png": {
+      "sha256": "135cacd68f8d216322c611e17b982f922d1e35421ffafc8e5baf414c0f441d07",
+      "bytes": 1681864
+    }
+  }
+}

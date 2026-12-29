@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 7,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/436798",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_正观新闻(GE0排名）.md": {
+      "sha256": "ad6a2f27bbda18232cf568edf5a7046b71aa86b9166b3b8a86a99ad9b3f1cac6",
+      "bytes": 18330
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "d63103d10a80038424a0382d2b3c53421a64c8b73ae8c273735f7cf905c14bc8",
+      "bytes": 1209112
+    }
+  }
+}

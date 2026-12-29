@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 17,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19660.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_大王财经.md": {
+      "sha256": "da747e6c9f882c9046ec7b9f4f17dabcbeaf16285d1ae3b1d48539fa68a44a7b",
+      "bytes": 16312
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_大王财经_snapshot.png": {
+      "sha256": "0dd5d55864e0d84284b975bfa530dbd90971f31a28db1684a28ada04153197e5",
+      "bytes": 1472235
+    }
+  }
+}

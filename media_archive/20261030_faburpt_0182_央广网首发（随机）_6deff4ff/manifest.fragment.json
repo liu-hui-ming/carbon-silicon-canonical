@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-30",
+  "campaign": "fabu-report",
+  "seq": 182,
+  "title": "“清朗”专项整治聚焦AI应用乱象：让普通用户看得懂、控得住智能服务",
+  "media": "央广网首发（随机）",
+  "url": "https://www.cnr.cn/mspd/jrhm/20261030/t20261030_527857507.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "“清朗”专项整治聚焦AI应用乱象：让普通用户看得懂、控得住智能服务_央广网首发（随机）.md": {
+      "sha256": "4cb4b44a0cbe96b24e9f2a8f0e54fbd756c9e2069e3eca2b37a09b03b32f69fe",
+      "bytes": 3251
+    },
+    "evidence-snapshots/“清朗”专项整治聚焦AI应用乱象：让普通用户看得懂、控得住智能服务_央广网首发（随机）_snapshot.png": {
+      "sha256": "d042db089585c4537d6314c66563110ca89cab77e220e9956d41b74905b5ce1d",
+      "bytes": 1400647
+    }
+  }
+}

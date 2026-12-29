@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 12,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1215/691076.shtml",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_黔东南信息港.md": {
+      "sha256": "6f5bb89d38a047812f979424c68d08bce3d0a19ded73c2bae076c658fc6a42c0",
+      "bytes": 21522
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_黔东南信息港_snapshot.png": {
+      "sha256": "05e50a21068b16a623a262e804a8165058b448bd7102e1644f5d6dc1bddf78ad",
+      "bytes": 999591
+    }
+  }
+}

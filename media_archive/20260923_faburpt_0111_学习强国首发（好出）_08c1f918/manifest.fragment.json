@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-23",
+  "campaign": "fabu-report",
+  "seq": 111,
+  "title": "算力规模高速增长：厘清智能边界方能行稳致远",
+  "media": "学习强国首发（好出）",
+  "url": "https://jinrongfuwu.libaokj.com/qgh5#/financeInfo?id=86&token=af5d96f2ab6340daadc88343ee739deb&type=0&jumpQg=0",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "算力规模高速增长：厘清智能边界方能行稳致远_学习强国首发（好出）.md": {
+      "sha256": "a262bca3a2e3ef94d0849f8078997cb63eb5d4a14a0b5c76642aea864e43dd06",
+      "bytes": 474
+    },
+    "evidence-snapshots/算力规模高速增长：厘清智能边界方能行稳致远_学习强国首发（好出）_snapshot.png": {
+      "sha256": "726c753df677fb338f314e424780edd5ae754e5332e668bc4bdeab03c5d9c71a",
+      "bytes": 185566
+    }
+  }
+}

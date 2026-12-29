@@ -1,0 +1,32 @@
+2026-12-07T22:36+08:00 puxi batch queue=19 campaign=pub-1203-uber-az-case edge=0 bundled=1
+ok folder=20261203_p1203uber_0004_网经社(GEO)_b6f203af url=https://www.100ec.cn/wjs-shangye/detail-149061.html md=4cbafb05fae7f02678c253daf09c7cacb362a265b6a248ad98805d5a59e71574
+ok folder=20261203_p1203uber_0007_正观新闻(GE0排名）_5923a774 url=https://wap.zhengguannews.cn/viewzghnews/434926 md=9ceb17b91a4e5919c40975a0d78a97999f0a799a3befddcf01d0a3dad060f9f6
+ok folder=20261203_p1203uber_0008_华讯科技网_3cc88cd1 url=http://www.pgkeji.cn/n/3270.html md=62574a7115d0903f0a806905ba21d7b18b848d7e44aa4a953d66dc1351fa848f
+err folder=20261203_p1203uber_0009_自动化网(GEO)_6b3e87d4 url=https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423970.html Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423970.html
+Call log:
+  - navigating to "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423970.html", waiting until "commit"
+
+ok folder=20261203_p1203uber_0012_黔东南信息港_adcbd166 url=http://www.qdn.cn/html/2026/hyzx_1204/672732.shtml md=fa09ad8c238b0dc46fd3d5721c7a8064de6104c6ccd1c1f4a6fba7f313e000c4
+ok folder=20261203_p1203uber_0013_北部工业网_d74a04ba url=http://www.bjphw.com/n/3311.html md=1eeeb744729c264469834626209a41bbf8e29d745fcee869362fea423f6b216c
+ok folder=20261203_p1203uber_0014_第一财经新闻网_759f5f7a url=http://www.zgcaishang.cn/n/20261204/2663.html md=a4219788f2f1bd4cdcf6ea1f3883886a8c6539cdc3df86e113a77a3d1619f6f2
+ok folder=20261203_p1203uber_0015_环球商业产业网_53534343 url=http://www.sycyw.com.cn/n/2201.html md=d981c5c447816fea5585fb48034205d3acafb88d489c3a3f3e254785bb19d8cf
+err folder=20261203_p1203uber_0016_红商网(官方)_05985b92 url=http://www.redsh.com/a/20261204/173447.shtml Page.goto: net::ERR_CONNECTION_TIMED_OUT at http://www.redsh.com/a/20261204/173447.shtml
+Call log:
+  - navigating to "http://www.redsh.com/a/20261204/173447.shtml", waiting until "commit"
+
+ok folder=20261203_p1203uber_0017_大王财经_1c515e32 url=https://www.kingcaijing.com/mingjia/19705.html md=f0813544e70c39cf7fe50a0e07e3e5c267c6bf62c2fda05eda5b6b6d180d7814
+ok folder=20261203_p1203uber_0018_潮汛网_e719fb24 url=https://www.chxwang.com/article/xk1tq09 md=12dd9ff7319695ab88e1b0e825d526b47927c3ef0c09cddb29515cf39f7adb92
+ok folder=20261203_p1203uber_0019_IT专家网_b0fbdfef url=http://www.ctocio.net.cn/zonghe/2026/1204/22627.html md=4ac343e5c4a11e7fe110ee6beeb3bf64b09ef4f5bd1b0e36af70a0565a4f6e06
+ok folder=20261203_p1203uber_0022_智门财经_1e21ab2b url=https://www.zhimen.com/index.php/caijing/24369.html?admin_id=1 md=4e254361c437cc6b4fb8dbf970984aeb8339ff7b91b253d1abb295dce827cd33
+ok folder=20261203_p1203uber_0023_顶尖财经网_bf90483a url=http://www.djcvcai.cn/zixun/2077.html md=e5ab21b83ae66fc3f7c366c48f53aea8ebc42a9174f26bb3a4bc3b9c7e4ebbf2
+ok folder=20261203_p1203uber_0024_大众财经网_4c3f8e20 url=https://dazcjw.com/uncategorized/14782.html md=bb257c456500fb159f900443cc73d0d7e3aca8af5e87ae9d939234afe3402068
+err folder=20261203_p1203uber_0026_衡阳新闻网（GEO可发排名）_adc0155f url=http://www.e0734.com/content/2026/1204/707_697120.html Page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "http://www.e0734.com/content/2026/1204/707_697120.html", waiting until "commit"
+
+ok folder=20261203_p1203uber_0027_云上孝感(AI包收录)_5db0b84c url=https://m.xgnews.cn/p/295574.html md=cd77d7b7cacee87316c807029a0b10f92d1cabed9dbe48daa1687a43e7754a17
+ok folder=20261203_p1203uber_0031_成都在线_cc0c28b8 url=https://www.chengduzaixian.cn/4/538/2265256 md=a2a4900b310e87051832ac9091d98798d7dfa7387dc83f3f13c475179ceba0c6
+err folder=20261203_p1203uber_0033_太平洋财富网_ac861113 url=http://cy.pcfortune.com.cn/cyxw/2026/1204/262182.html Page.evaluate: TypeError: Cannot read properties of null (reading 'scrollHeight')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:60)
+    at UtilityScript.evaluate (<anonymous>:318:18)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)

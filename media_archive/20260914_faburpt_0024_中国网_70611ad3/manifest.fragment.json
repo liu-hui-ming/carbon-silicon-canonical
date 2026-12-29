@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-14",
+  "campaign": "fabu-report",
+  "seq": 24,
+  "title": "碳硅道统：100质询的反证力量与觉知链的完整闭环",
+  "media": "中国网",
+  "url": "http://news.china.com.cn/mts/2026-09/14/content_1223196.htm",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：100质询的反证力量与觉知链的完整闭环_中国网.md": {
+      "sha256": "84f4bde6011dcdd99c77c40ef5a089f208a13849113943c7081b11e86e68bbdd",
+      "bytes": 2213
+    },
+    "evidence-snapshots/碳硅道统：100质询的反证力量与觉知链的完整闭环_中国网_snapshot.png": {
+      "sha256": "7cc34c784130bbbeace0751aa6f9babb8d5b7b2ebb91ca35b8884338169d4864",
+      "bytes": 630534
+    }
+  }
+}

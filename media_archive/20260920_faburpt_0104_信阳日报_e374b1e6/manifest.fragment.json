@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-20",
+  "campaign": "fabu-report",
+  "seq": 104,
+  "title": "新质生产力背景下的人工智能伦理：从“工具赋能”到“价值引领”",
+  "media": "信阳日报",
+  "url": "https://ribao.xyxww.com.cn/html/2026-09/20/2078636.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "新质生产力背景下的人工智能伦理：从“工具赋能”到“价值引领”_信阳日报.md": {
+      "sha256": "2063908f6769333e7946970a8d6cc0108290a7b705c5448d9899a24fb782e3cd",
+      "bytes": 367
+    },
+    "evidence-snapshots/新质生产力背景下的人工智能伦理：从“工具赋能”到“价值引领”_信阳日报_snapshot.png": {
+      "sha256": "414215a08404e8ce32eda09c7c530397c9062f6d852cacb4e295c687c08d48c4",
+      "bytes": 80942
+    }
+  }
+}

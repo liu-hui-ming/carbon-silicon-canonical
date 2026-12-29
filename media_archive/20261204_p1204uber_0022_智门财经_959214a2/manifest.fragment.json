@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 22,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "智门财经",
+  "url": "https://www.zhimen.com/index.php/caijing/24366.html?admin_id=1",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_智门财经.md": {
+      "sha256": "809e0d185d49eace3554df4b1ffe00a6e642b1c26b1b5b331d09d3e09fd37621",
+      "bytes": 369
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_智门财经_snapshot.png": {
+      "sha256": "54cb3ea31ebdac8dc500f8af6c10d23765dac515de1fe7505f0eb51afa118d7c",
+      "bytes": 96356
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 25,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1217/707_706615.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "bbb45e5472527abade852b5e1ffb62e527e8b83d55b317fa28feed7d7890f358",
+      "bytes": 24627
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "f3d7d884e9453fa83da99f22aff2096c3c53263e1fcb8ca2a91baf8b2ac6f028",
+      "bytes": 2553624
+    }
+  }
+}

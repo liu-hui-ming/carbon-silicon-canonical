@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 21,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1884636031605981324",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_36氪（百家号）.md": {
+      "sha256": "281754e33333bbb03dac14a6d7f814c3b74581dca974164e59b31d8318f63559",
+      "bytes": 482
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_36氪（百家号）_snapshot.png": {
+      "sha256": "d3678d46ec150d39511a7067bcc82a0f66303fe7d4c981f97263d706880c38c1",
+      "bytes": 153101
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 4,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-128008.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_网经社(GEO).md": {
+      "sha256": "265fed0a39e8bcbc1380e8851905066ce40a319f936146c5d33ef4ae172d5154",
+      "bytes": 7988
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_网经社(GEO)_snapshot.png": {
+      "sha256": "87bcfa9c3d4ed902cba330b6b174e9bf97f79db9874cd35f94d0cf2a1ac13130",
+      "bytes": 1022816
+    }
+  }
+}

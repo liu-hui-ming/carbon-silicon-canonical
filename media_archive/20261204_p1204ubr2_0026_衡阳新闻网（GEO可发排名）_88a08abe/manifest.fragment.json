@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber2",
+  "seq": 26,
+  "title": "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1204/707_697067.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "fdc1215378b0e13154caf6ce36e885447853447ba979dc9770214ecdf5099ec7",
+      "bytes": 4270
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "3764766b2d2a02aa62bd9219dd866bb8927540dd73aa2df00ac62eadfa4c9bae",
+      "bytes": 1154069
+    }
+  }
+}

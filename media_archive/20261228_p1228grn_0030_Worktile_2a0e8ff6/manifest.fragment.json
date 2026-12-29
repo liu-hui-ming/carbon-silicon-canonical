@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 30,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "Worktile",
+  "url": "https://worktile.com/solution-1/archives/705718",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_Worktile.md": {
+      "sha256": "8f8e3b7d9816fefce28b8de4dc36472f894e80606c81277e621f1ff11fc46a7c",
+      "bytes": 18816
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_Worktile_snapshot.png": {
+      "sha256": "e37b09b5e94437613bc5330126a80c2a20a4323864a0b73f5005132084956e14",
+      "bytes": 2287837
+    }
+  }
+}

@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="">
+    <title>沧州广电网</title>
+    <link rel="shortcut icon" href="/static/cztverlingyiba/img/favicon.ico" type="image/x-icon">
+	<link href="/static/cztverlingyiba/css/cms.css?version=1.3" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" href="/static/cztverlingyiba/css/base.css?version=1.3">
+	<link rel="stylesheet" href="/static/cztverlingyiba/css/cangzhou_master.css?version=1.3">
+    <link rel="stylesheet" href="/static/common/lable/css/Model.css?version=1.3">
+    <script type="text/javascript" src="/static/cztverlingyiba/js/jquery-3.6.0.min.js"></script>
+    <script src="/static/cztverlingyiba/js/superslide.js" type="text/javascript"></script>
+<style type="text/css">/*!
+    SKPlayer
+ */
+#skPlayer {
+  width: 380px;
+  height: 100px;
+  font-family: Arial,Helvetica,sans-serif;
+  position: relative;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  cursor: default;
+  background-color: #FFF;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12); }
+  #skPlayer * {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box; }
+    #skPlayer *::before {
+      box-sizing: content-box;
+      -webkit-box-sizing: content-box;
+      -moz-box-sizing: content-box; }
+    #skPlayer *::after {
+      box-sizing: content-box;
+      -webkit-box-sizing: content-box;
+      -moz-box-sizing: content-box; }
+  #skPlayer .skPlayer-tip-loading {
+    font-size: 30px;
+    color: #6A6B6F;
+    line-height: 100px;
+    text-align: center; }
+  #skPlayer .skPlayer-picture {
+    width: 23%;
+    max-width: 70px;
+    height: 75px;
+    float: left;
+    position: relative;
+    border-radius: 7px 0 0 5px;
+    z-index: 3; }
+  #skPlayer .skPlayer-cover {
+    width: 100%;
+    height: 100%;
+    padding-top: 10px;
+    padding-left: 10px;
+    transition: 0.37s;
+    -webkit-transition: 0.37s;
+    -moz-transition: 0.37s; }
+    #skPlayer .skPlayer-cover.skPlayer-pause {
+      filter: blur(0px);
+      -webkit-filter: blur(0px); }
+  #skPlayer .skPlayer-play-btn {
+    display: block;
+    width: 60px;
+    height: 60px;
+        border-radius: 50%;
+    position: absolute;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) translateZ(0);
+    -webkit-transform: translate(-50%, -50%) translateZ(0);
+    -moz-transform: translate(-50%, -50%) translateZ(0);
+    -ms-transform: translate(-50%, -50%) translateZ(0);
+    z-index: 2;
+    transition: 0.7s;
+    -webkit-transition: 0.7s;
+    -moz-transition: 0.7s; }
+    #skPlayer .skPlayer-play-btn.skPlayer-pause {
+      left: 50%; }
+      #skPlayer .skPlayer-play-btn.skPlayer-pause .skPlayer-left {
+        border: 14px solid #FFF;
+        border-left: 2px solid #FFF;
+        border-right: 2px solid #FFF; }
+      #skPlayer .skPlayer-play-btn.skPlayer-pause .skPlayer-right {
+        top: 26px; }
+    #skPlayer .skPlayer-play-btn span {
+      display: block;
+      width: 0;
+      height: 0;
+      position: absolute;
+      transition: 0.37s;
+      -webkit-transition: 0.37s;
+      -moz-transition: 0.37s;
+      transform: translateZ(0);
+      -webkit-transform: translateZ(0);
+      -moz-transform: translateZ(0);
+      -ms-transform: translateZ(0); }
+      #skPlayer .skPlayer-play-btn span.skPlayer-left {
+        border-left: 24px solid #FFF;
+        border-top: 14px solid transparent;
+        border-bottom: 14px solid transparent;
+        left: 28px;
+        top: 26px; }
+      #skPlayer .skPlayer-play-btn span.skPlayer-right {
+        border: 14px solid #FFF;
+        border-left: 2px solid #FFF;
+        border-right: 2px solid #FFF;
+        right: 21px;
+        top: -76px; }
+  #skPlayer .skPlayer-control {
+    max-width: 70%;
+    height: 75px;
+    padding: 10px 5px 0px;
+    background-color: transparent;
+    float: right;
+    border-radius: 0 7px 7px 0;
+    position: relative;
+    z-index: 2;
+    text-align: left; }
+    #skPlayer .skPlayer-control p {
+      line-height: 1.2;
+      overflow: hidden;
+      white-space: nowrap;
+       }
+      #skPlayer .skPlayer-control p.skPlayer-name {
+        font-size: 18px;
+        font-weight: 700;
+        color: #6A6B6F; }
+      #skPlayer .skPlayer-control p.skPlayer-author {
+        font-size: 15px;
+        color: #666;
+        max-width: 90%; }
+    #skPlayer .skPlayer-control > .skPlayer-percent {
+      width: 250px;
+      height: 6px;
+      background-color: #EBEBF2;
+      margin: 9px 0;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative; }
+      #skPlayer .skPlayer-control > .skPlayer-percent .skPlayer-line {
+        width: 0;
+        height: 100%;
+        background-color: #D94240;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 2; }
+      #skPlayer .skPlayer-control > .skPlayer-percent .skPlayer-line-loading {
+        width: 0;
+        height: 100%;
+        background-color: #D3D3E0;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 1;
+        transition: 0.7s;
+        -webkit-transition: 0.7s;
+        -moz-transition: 0.7s;
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+        -moz-transform: translateZ(0);
+        -ms-transform: translateZ(0); }
+    #skPlayer .skPlayer-control .skPlayer-time {
+      font-size: 15px;
+      color: #666;
+      float: left; }
+    #skPlayer .skPlayer-control .skPlayer-volume {
+      width: 120px;
+      height: 14px;
+      float: right;
+      position: relative;
+      margin: 1px 24px 0 0; }
+      #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon {
+        display: block;
+        width: 5px;
+        height: 6px;
+        position: absolute;
+        background-color: #6A6B6F;
+        top: 4px;
+        left: -20px;
+        cursor: pointer; }
+        #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon.skPlayer-quiet::before {
+          display: block; }
+        #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon::before {
+          content: '';
+          display: none;
+          width: 2px;
+          height: 22px;
+          transform: rotate(58deg);
+          -webkit-transform: rotate(58deg);
+          -moz-transform: rotate(58deg);
+          -ms-transform: rotate(58deg);
+          background-color: #6A6B6F;
+          position: absolute;
+          top: -8px;
+          left: 5px; }
+        #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon::after {
+          content: '';
+          display: block;
+          width: 5px;
+          height: 6px;
+          border-width: 4px 5px;
+          border-style: solid;
+          border-color: transparent #6A6B6F transparent transparent;
+          position: absolute;
+          top: -4px;
+          left: -5px; }
+      #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-percent {
+        position: absolute;
+        width: 120px;
+        height: 14px;
+        background-color: #EBEBF2;
+        border-radius: 6px;
+        overflow: hidden;
+        cursor: pointer;
+        top: 0;
+        left: 0; }
+      #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-line {
+        height: 100%;
+        width: 100%;
+        background-color: #D94240;
+        transition: 0.37s;
+        -webkit-transition: 0.37s;
+        -moz-transition: 0.37s; }
+    #skPlayer .skPlayer-control .skPlayer-list-switch {
+      display: none;
+      width: 16px;
+      height: 15px;
+      position: absolute;
+      right: 15px;
+      bottom: 12px;
+      cursor: pointer; }
+    #skPlayer .skPlayer-control .skPlayer-list-icon {
+      display: block;
+      width: 16px;
+      height: 3px;
+      background-color: #6A6B6F;
+      position: absolute;
+      right: 0;
+      bottom: 6px; }
+      #skPlayer .skPlayer-control .skPlayer-list-icon::before {
+        content: '';
+        display: block;
+        width: 16px;
+        height: 3px;
+        background-color: #6A6B6F;
+        position: absolute;
+        left: 0;
+        bottom: 6px; }
+      #skPlayer .skPlayer-control .skPlayer-list-icon::after {
+        content: '';
+        display: block;
+        width: 16px;
+        height: 3px;
+        background-color: #6A6B6F;
+        position: absolute;
+        left: 0;
+        bottom: -6px; }
+    #skPlayer .skPlayer-control .skPlayer-mode {
+      display: block;
+      width: 16px;
+      height: 17px;
+      position: absolute;
+      right: 15px;
+      bottom: 51px;
+      cursor: pointer; }
+      #skPlayer .skPlayer-control .skPlayer-mode.skPlayer-mode-loop {
+        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAARCAYAAADUryzEAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAABmJLR0QAAAAAAAD5Q7t/AAAACXBIWXMAAAsSAAALEgHS3X78AAABa0lEQVQ4y5XTu2pVURAG4O9s9QgGC1sLEbEQvMXGG7FRCwutLcROIq4lLASfQOxlC3trbK18AFMZm0QEhcSID2Aan0BB4gWLM8cT48455G+GWWv++WfWzOpBymURM/7HUtvUF4xBZTzOT7gfJAiV3Wjwe5JAymXnPwEplz5eIuMnHuMc9naQb2Ih5bIHhpke4TK+4Grb1CtbKPfxEAeCc7uXcjmK1VA+2zb1h3E9p1xO4n2In6pwCzvwZDM55bIYE/qLtqlX8Qw9zFa4EncvOgRndI/3edhLFQ6FszxpZBswrPRghV/hTG0jwa6wPyqshXNkGwmOhV2r8Dqc6x2BS3jTcX4j7KteyuVE9LSOM/HKWyLi3xmMcbpqm/oj5gxWeT7lcnoMeRrzETvXNvWn4SYWHDbYxgdGo5VymcLxKHsW/Wj7HqPPtI5reIr7m4S/4i3uBhkuYoHRX9A29Xfc6aj8Gz5jH/ZvOO/BH1b7XciLVLbaAAAAAElFTkSuQmCC); }
+  #skPlayer .skPlayer-list {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 100px;
+    padding-top: 6px;
+    background-color: #FFF;
+    list-style: none;
+    max-height: 171px;
+    overflow-y: auto;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12); }
+    #skPlayer .skPlayer-list li {
+      position: relative;
+      height: 32px;
+      line-height: 32px;
+      padding: 0 15px;
+      font-size: 12px;
+      border-top: 1px solid #E9E9E9;
+      cursor: pointer;
+      transition: 0.2s;
+      -webkit-transition: 0.2s;
+      -moz-transition: 0.2s;
+      overflow: hidden; }
+      #skPlayer .skPlayer-list li:hover {
+        background-color: #DDD; }
+      #skPlayer .skPlayer-list li.skPlayer-curMusic {
+        background-color: #B0B0B0; }
+        #skPlayer .skPlayer-list li.skPlayer-curMusic .skPlayer-list-sign {
+          display: block; }
+    #skPlayer .skPlayer-list::-webkit-scrollbar {
+      width: 14px; }
+    #skPlayer .skPlayer-list::-webkit-scrollbar-track {
+      border-left: 1px solid #E9E9E9; }
+    #skPlayer .skPlayer-list::-webkit-scrollbar-thumb {
+      box-shadow: inset 0 0 7px rgba(0, 0, 0, 0.3);
+      background-color: #D94240; }
+    #skPlayer .skPlayer-list .skPlayer-list-sign {
+      display: none;
+      width: 3px;
+      height: 22px;
+      position: absolute;
+      left: 0;
+      top: 5px;
+      background-color: #D94240; }
+    #skPlayer .skPlayer-list .skPlayer-list-index {
+      color: #666;
+      position: absolute;
+      left: 15px;
+      top: 0; }
+    #skPlayer .skPlayer-list .skPlayer-list-name {
+      color: #6A6B6F;
+      float: left;
+      margin-left: 24px;
+      max-width: 200px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis; }
+    #skPlayer .skPlayer-list .skPlayer-list-author {
+      color: #666;
+      float: right;
+      max-width: 107px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis; }
+  #skPlayer.skPlayer-list-on .skPlayer-list {
+    display: block; }
+</style><style type="text/css">/*!
+    SKPlayer
+ */
+#skPlayer {
+  width: 380px;
+  height: 100px;
+  font-family: Arial,Helvetica,sans-serif;
+  position: relative;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  cursor: default;
+  background-color: #FFF;
+  box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12); }
+  #skPlayer * {
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box; }
+    #skPlayer *::before {
+      box-sizing: content-box;
+      -webkit-box-sizing: content-box;
+      -moz-box-sizing: content-box; }
+    #skPlayer *::after {
+      box-sizing: content-box;
+      -webkit-box-sizing: content-box;
+      -moz-box-sizing: content-box; }
+  #skPlayer .skPlayer-tip-loading {
+    font-size: 30px;
+    color: #6A6B6F;
+    line-height: 100px;
+    text-align: center; }
+  #skPlayer .skPlayer-picture {
+    width: 23%;
+    max-width: 70px;
+    height: 75px;
+    float: left;
+    position: relative;
+    border-radius: 7px 0 0 5px;
+    z-index: 3; }
+  #skPlayer .skPlayer-cover {
+    width: 100%;
+    height: 100%;
+    padding-top: 10px;
+    padding-left: 10px;
+    transition: 0.37s;
+    -webkit-transition: 0.37s;
+    -moz-transition: 0.37s; }
+    #skPlayer .skPlayer-cover.skPlayer-pause {
+      filter: blur(0px);
+      -webkit-filter: blur(0px); }
+  #skPlayer .skPlayer-play-btn {
+    display: block;
+    width: 60px;
+    height: 60px;
+        border-radius: 50%;
+    position: absolute;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) translateZ(0);
+    -webkit-transform: translate(-50%, -50%) translateZ(0);
+    -moz-transform: translate(-50%, -50%) translateZ(0);
+    -ms-transform: translate(-50%, -50%) translateZ(0);
+    z-index: 2;
+    transition: 0.7s;
+    -webkit-transition: 0.7s;
+    -moz-transition: 0.7s; }
+    #skPlayer .skPlayer-play-btn.skPlayer-pause {
+      left: 50%; }
+      #skPlayer .skPlayer-play-btn.skPlayer-pause .skPlayer-left {
+        border: 14px solid #FFF;
+        border-left: 2px solid #FFF;
+        border-right: 2px solid #FFF; }
+      #skPlayer .skPlayer-play-btn.skPlayer-pause .skPlayer-right {
+        top: 26px; }
+    #skPlayer .skPlayer-play-btn span {
+      display: block;
+      width: 0;
+      height: 0;
+      position: absolute;
+      transition: 0.37s;
+      -webkit-transition: 0.37s;
+      -moz-transition: 0.37s;
+      transform: translateZ(0);
+      -webkit-transform: translateZ(0);
+      -moz-transform: translateZ(0);
+      -ms-transform: translateZ(0); }
+      #skPlayer .skPlayer-play-btn span.skPlayer-left {
+        border-left: 24px solid #FFF;
+        border-top: 14px solid transparent;
+        border-bottom: 14px solid transparent;
+        left: 28px;
+        top: 26px; }
+      #skPlayer .skPlayer-play-btn span.skPlayer-right {
+        border: 14px solid #FFF;
+        border-left: 2px solid #FFF;
+        border-right: 2px solid #FFF;
+        right: 21px;
+        top: -76px; }
+  #skPlayer .skPlayer-control {
+    max-width: 70%;
+    height: 75px;
+    padding: 10px 5px 0px;
+    background-color: transparent;
+    float: right;
+    border-radius: 0 7px 7px 0;
+    position: relative;
+    z-index: 2;
+    text-align: left; }
+    #skPlayer .skPlayer-control p {
+      line-height: 1.2;
+      overflow: hidden;
+      white-space: nowrap;
+       }
+      #skPlayer .skPlayer-control p.skPlayer-name {
+        font-size: 18px;
+        font-weight: 700;
+        color: #6A6B6F; }
+      #skPlayer .skPlayer-control p.skPlayer-author {
+        font-size: 15px;
+        color: #666;
+        max-width: 90%; }
+    #skPlayer .skPlayer-control > .skPlayer-percent {
+      width: 250px;
+      height: 6px;
+      background-color: #EBEBF2;
+      margin: 9px 0;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative; }
+      #skPlayer .skPlayer-control > .skPlayer-percent .skPlayer-line {
+        width: 0;
+        height: 100%;
+        background-color: #D94240;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 2; }
+      #skPlayer .skPlayer-control > .skPlayer-percent .skPlayer-line-loading {
+        width: 0;
+        height: 100%;
+        background-color: #D3D3E0;
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 1;
+        transition: 0.7s;
+        -webkit-transition: 0.7s;
+        -moz-transition: 0.7s;
+        transform: translateZ(0);
+        -webkit-transform: translateZ(0);
+        -moz-transform: translateZ(0);
+        -ms-transform: translateZ(0); }
+    #skPlayer .skPlayer-control .skPlayer-time {
+      font-size: 15px;
+      color: #666;
+      float: left; }
+    #skPlayer .skPlayer-control .skPlayer-volume {
+      width: 120px;
+      height: 14px;
+      float: right;
+      position: relative;
+      margin: 1px 24px 0 0; }
+      #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon {
+        display: block;
+        width: 5px;
+        height: 6px;
+        position: absolute;
+        background-color: #6A6B6F;
+        top: 4px;
+        left: -20px;
+        cursor: pointer; }
+        #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon.skPlayer-quiet::before {
+          display: block; }
+        #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon::before {
+          content: '';
+          display: none;
+          width: 2px;
+          height: 22px;
+          transform: rotate(58deg);
+          -webkit-transform: rotate(58deg);
+          -moz-transform: rotate(58deg);
+          -ms-transform: rotate(58deg);
+          background-color: #6A6B6F;
+          position: absolute;
+          top: -8px;
+          left: 5px; }
+        #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-icon::after {
+          content: '';
+          display: block;
+          width: 5px;
+          height: 6px;
+          border-width: 4px 5px;
+          border-style: solid;
+          border-color: transparent #6A6B6F transparent transparent;
+          position: absolute;
+          top: -4px;
+          left: -5px; }
+      #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-percent {
+        position: absolute;
+        width: 120px;
+        height: 14px;
+        background-color: #EBEBF2;
+        border-radius: 6px;
+        overflow: hidden;
+        cursor: pointer;
+        top: 0;
+        left: 0; }
+      #skPlayer .skPlayer-control .skPlayer-volume .skPlayer-line {
+        height: 100%;
+        width: 100%;
+        background-color: #D94240;
+        transition: 0.37s;
+        -webkit-transition: 0.37s;
+        -moz-transition: 0.37s; }
+    #skPlayer .skPlayer-control .skPlayer-list-switch {
+      display: none;
+      width: 16px;
+      height: 15px;
+      position: absolute;
+      right: 15px;
+      bottom: 12px;
+      cursor: pointer; }
+    #skPlayer .skPlayer-control .skPlayer-list-icon {
+      display: block;
+      width: 16px;
+      height: 3px;
+      background-color: #6A6B6F;
+      position: absolute;
+      right: 0;
+      bottom: 6px; }
+      #skPlayer .skPlayer-control .skPlayer-list-icon::before {
+        content: '';
+        display: block;
+        width: 16px;
+        height: 3px;
+        background-color: #6A6B6F;
+        position: absolute;
+        left: 0;
+        bottom: 6px; }
+      #skPlayer .skPlayer-control .skPlayer-list-icon::after {
+        content: '';
+        display: block;
+        width: 16px;
+        height: 3px;
+        background-color: #6A6B6F;
+        position: absolute;
+        left: 0;
+        bottom: -6px; }
+    #skPlayer .skPlayer-control .skPlayer-mode {
+      display: block;
+      width: 16px;
+      height: 17px;
+      position: absolute;
+      right: 15px;
+      bottom: 51px;
+      cursor: pointer; }
+      #skPlayer .skPlayer-control .skPlayer-mode.skPlayer-mode-loop {
+        background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAARCAYAAADUryzEAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAABmJLR0QAAAAAAAD5Q7t/AAAACXBIWXMAAAsSAAALEgHS3X78AAABa0lEQVQ4y5XTu2pVURAG4O9s9QgGC1sLEbEQvMXGG7FRCwutLcROIq4lLASfQOxlC3trbK18AFMZm0QEhcSID2Aan0BB4gWLM8cT48455G+GWWv++WfWzOpBymURM/7HUtvUF4xBZTzOT7gfJAiV3Wjwe5JAymXnPwEplz5eIuMnHuMc9naQb2Ih5bIHhpke4TK+4Grb1CtbKPfxEAeCc7uXcjmK1VA+2zb1h3E9p1xO4n2In6pwCzvwZDM55bIYE/qLtqlX8Qw9zFa4EncvOgRndI/3edhLFQ6FszxpZBswrPRghV/hTG0jwa6wPyqshXNkGwmOhV2r8Dqc6x2BS3jTcX4j7KteyuVE9LSOM/HKWyLi3xmMcbpqm/oj5gxWeT7lcnoMeRrzETvXNvWn4SYWHDbYxgdGo5VymcLxKHsW/Wj7HqPPtI5reIr7m4S/4i3uBhkuYoHRX9A29Xfc6aj8Gz5jH/ZvOO/BH1b7XciLVLbaAAAAAElFTkSuQmCC); }
+  #skPlayer .skPlayer-list {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 100px;
+    padding-top: 6px;
+    background-color: #FFF;
+    list-style: none;
+    max-height: 171px;
+    overflow-y: auto;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12); }
+    #skPlayer .skPlayer-list li {
+      position: relative;
+      height: 32px;
+      line-height: 32px;
+      padding: 0 15px;
+      font-size: 12px;
+      border-top: 1px solid #E9E9E9;
+      cursor: pointer;
+      transition: 0.2s;
+      -webkit-transition: 0.2s;
+      -moz-transition: 0.2s;
+      overflow: hidden; }
+      #skPlayer .skPlayer-list li:hover {
+        background-color: #DDD; }
+      #skPlayer .skPlayer-list li.skPlayer-curMusic {
+        background-color: #B0B0B0; }
+        #skPlayer .skPlayer-list li.skPlayer-curMusic .skPlayer-list-sign {
+          display: block; }
+    #skPlayer .skPlayer-list::-webkit-scrollbar {
+      width: 14px; }
+    #skPlayer .skPlayer-list::-webkit-scrollbar-track {
+      border-left: 1px solid #E9E9E9; }
+    #skPlayer .skPlayer-list::-webkit-scrollbar-thumb {
+      box-shadow: inset 0 0 7px rgba(0, 0, 0, 0.3);
+      background-color: #D94240; }
+    #skPlayer .skPlayer-list .skPlayer-list-sign {
+      display: none;
+      width: 3px;
+      height: 22px;
+      position: absolute;
+      left: 0;
+      top: 5px;
+      background-color: #D94240; }
+    #skPlayer .skPlayer-list .skPlayer-list-index {
+      color: #666;
+      position: absolute;
+      left: 15px;
+      top: 0; }
+    #skPlayer .skPlayer-list .skPlayer-list-name {
+      color: #6A6B6F;
+      float: left;
+      margin-left: 24px;
+      max-width: 200px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis; }
+    #skPlayer .skPlayer-list .skPlayer-list-author {
+      color: #666;
+      float: right;
+      max-width: 107px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis; }
+  #skPlayer.skPlayer-list-on .skPlayer-list {
+    display: block; }
+</style><script async="" src="https://dot.wts.xinwen.cn/logserver/eg.js"></script></head>
+<body>
+<!--头部 -->
+<!--头部 -->
+
+<div class="header clearfix" style="width:1200px;background:#fff;">
+    <div class="wrap clearfix">
+        <h1 class="fl logo"><a href="https://www.czgd.tv/"><img src="/static/cztverlingyiba//img/logo.png" alt=""></a></h1>
+        <div class="fr right">
+            <div class="weather"><iframe width="300" height="25" style="margin-top: 7px;" scrolling="no" frameborder="0" allowtransparency="true" src="http://i.tianqi.com/index.php?c=code&amp;id=1&amp;icon=1&amp;py=cangzhou&amp;wind=1&amp;num=1&amp;site=12"></iframe></div>
+            <div class="db pink" onclick="window.open('http://hbjubao.hebei.com.cn/')">网上有害信息举报专区</div>
+            <div class="search">
+				<form name="form1" method="post" action="javascript:void(0)">
+					<input type="text" id="keyword_s" name="keyword" class="input sub_seah_name" placeholder="新闻搜索">
+					<input type="button" value="" class="btn sub_seah">
+				</form>
+            </div>
+        </div> 
+        <script type="text/javascript">
+            var weburl='https://www.czgd.tv/';
+            
+            $(function(){
+                $('.sub_seah').click(function(){
+                    var sub_seah_name=$('.sub_seah_name').val();
+                    window.location.href=weburl+"Article/search?title="+sub_seah_name; 
+                })
+            })
+           
+            
+            </script>
+        <div class="clearfix"></div>
+    </div>
+   
+
+    <div class="nav-2">
+        <div class="wrap">
+            <dl>
+                <dt>
+                    <a href="https://www.czgd.tv/">首页</a>
+                </dt>
+            </dl>
+			
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <dl>
+                <dt>
+                    <!-- 分类栏目 -->
+                            <a href="https://www.czgd.tv/Column/index?colid=1">新闻中心</a>
+                                    </dt>
+                <dd>
+                                                                <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=26">在习近平新时代中国特色社会主义思想指引下——新时代新作为新篇章</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=193">深入学习贯彻习近平新时代中国特色社会主义思想</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=71">学习贯彻习近平新时代中国特色社会主义思想主题教育</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=110">沿着总书记的足迹</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=19">学习进行时</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=186">锲而不舍落实中央八项规定精神</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=114">全面深入学习宣传贯彻党的二十大精神</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=179">学习贯彻党的二十届三中全会精神</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=198">“美丽河北”系列短视频</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=27">锚定现代化 改革再深化</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=103">学思想 强党性 重实践 建新功</a>
+                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=47">奋进新征程  建功新时代</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=154">筑梦现代化  共绘新图景</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=50">强国复兴有我</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=22">创文明城市 建美好家园</a>
+                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=148">美丽中国行</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=21">看沧州</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=24">观天下</a>
+                                                                                                                                                                                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=190">新闻发布</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=197">奋斗百年路 启航新征程</a>
+                                                                                                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=153">公益进行时</a>
+                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=165">推进京津冀协同发展</a>
+                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=29">人车路</a>
+                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=31">文化 体育</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=33">沧州广电</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=170">美丽乡村</a>
+                                                                                                                          
+                </dd>
+            </dl>
+                                                                                                                        <dl>
+                <dt>
+                    <!-- 分类栏目 -->
+                            <a href="https://www.czgd.tv/Column/index?colid=2">点播频道</a>
+                                    </dt>
+                <dd>
+                                                                                                        <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=35">沧州新闻</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=36">百姓关注</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=37">财富沧州</a>
+                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=38">美丽沧州</a>
+                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=39">文武沧州</a>
+                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=41">朗读沧州</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=42">七彩校园</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=200">七彩幼儿园</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=43">仁医在线</a>
+                                                                                                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=44">武林群英汇</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=45">杂技大世界</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=46"> 狮城视点</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=53">广播剧</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+                </dd>
+            </dl>
+                                                <dl>
+                <dt class="active">
+                    <!-- 分类栏目 -->
+                            <a class="active" href="https://www.czgd.tv/Column/index?colid=6">沧州生活</a>
+                                    </dt>
+                <dd>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=177">2026年国家网络安全宣传周</a>
+                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=184">精神文明创建</a>
+                                                                                                                                                                                                                                                                                                                    <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=116">网络文明宣传月</a>
+                                                                                                                                                    <!-- 系统栏目 -->
+                            <a class="active" href="https://www.czgd.tv/Article/lists?colid=70">健康教育</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=67">教育校园</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+                </dd>
+            </dl>
+                                                                        <dl>
+                <dt>
+                    <!-- 分类栏目 -->
+                            <a href="https://www.czgd.tv/Column/index?colid=145">直播频道</a>
+                                    </dt>
+                <dd>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=142">直播</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=144">广播</a>
+                                                                                                                                                                                                                                                  
+                </dd>
+            </dl>
+                                                <dl>
+                <dt>
+                    <!-- 分类栏目 -->
+                            <a href="https://www.czgd.tv/Column/index?colid=4">清风楼下</a>
+                                    </dt>
+                <dd>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=121">党的二十大精神在沧州</a>
+                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=155">弘扬社会主义核心价值观 共筑中国梦</a>
+                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=58">清风原创</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=59">寻访沧州</a>
+                                                                                                            <!-- 系统栏目 -->
+                            <a href="https://www.czgd.tv/Article/lists?colid=60">名家精典</a>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+                </dd>
+            </dl>
+                                                                                                                        <dl>
+                <dt>
+                    <!-- 分类栏目 -->
+                            <a href="https://www.czgd.tv/Column/index?colid=147">手机应用</a>
+                                    </dt>
+                <dd>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+                </dd>
+            </dl>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <div class="clearfix"></div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+
+</div>
+
+<div class="img-wrap">
+<script src="https://p.wts.xinwen.cn/dot-wts/spm.js"></script>
+<script type="text/javascript">
+	var targetID='143823';
+	if (window.spm) {
+		spm.config({
+		  	siteId: "zm5039-001", // 此处填写该网站对应的网站标识（即SPM a段） 例如'zmXXXX-001'
+			additionalInfo: {
+			    targetID: targetID, // 此处填写稿件ID
+			    organization: "zm5039", // 此处填写机构ID
+				category: 'event',
+				action: 'comeIn',
+			}
+		})
+	}
+	window.onbeforeunload = function() {
+		// 立即上报事件，如果要检验上报效果建议使用这种方式
+		spm.push({ category: 'event', action: 'leave' })
+	}
+</script>
+<div class="detail-ad-pic">
+    <div class="lable_imgone">
+<a href="#" target="_self"><img style="width:1200px; height:100px" src="http://www.czgd.tv/uploads/lableimgone/1541579178674945198850385676130136.jpg"></a></div>
+
+</div>
+<div class="MainTable MainDivTable">
+    <div class="Main">
+        <div class="detail">
+            <div class="detail-title">
+                <h3>碳硅道统｜全维推演（16）：基础研究——文明的认知根系</h3>
+                <div>
+                    <span class="dib">时间：2026-12-08</span>
+                    <span class="dib">观看&nbsp;687&nbsp;次</span>
+                    <span class="dib" onclick="AddFavorite(window.location,document.title)"><a href="">加入收藏</a></span>
+                </div>
+            </div>
+                        <div class="detail-text">
+                <p>基础研究，常常被大众简单视作科研领域的一个细分门类。但把视角拉长，穿透实验室、产业、政策，一直延伸到文明演化的尺度，它其实是一套多层嵌套的代际认知生产巨系统。在碳‑硅异构文明的分析框架之下，它也是人类碳基心智对抗硅基系统概率性熵增的关键依托。</p><p>这套系统产出的，不只有论文与实验数据。一方面它不断产出全新认知，拓展人类对客观世界的理解；另一方面，它同样生成极具价值的负向知识——负向知识，是通过实验、观测、逻辑推演或形式化证明，排除不成立的假说、识别理论失效边界，并记录不可行的技术路径。基础研究一边拓展未来的技术可能性，一边勘定理论边界、预警潜在系统风险。它是碳‑硅异构文明向上生长的认知根系，同时又持续受到社会制度、公共舆论、全球知识格局的反向塑造。归根到底，它在持续拓宽人类文明的问题选择权、路径选择权、风险识别权，以及面向未来的生存选择权。</p><p>工程，是执道以致用，把已经经过检验的客观规律，组装成为可以落地运行的现实系统。</p><p>应用研究，是借道以成事，挖掘已知原理在真实场景当中的实际功用。</p><p>产业研发，是循道而行迹，在成本、工艺、供应链的现实约束之下，完成技术迭代改良。</p><p>而基础研究，承担着探道、识道、证道、划界的核心使命。它并不代表人类已经手握终极真理，而是始终在逼近客观现实，勘定理论的适用边界，排除谬误，把那些尚未解开的未知暴露出来。</p><p>框架假说提示：下文关于碳基与硅基认知特质的对比，属于碳硅异构文明体系内的理论研究假说，并非已经得到全域实验证实的科学定律。不少源头性思想突破、非共识猜想萌发，被视作碳基生命具备的一类“空性”探索潜能；相对而言，现有硅基大模型更擅长在已有样本空间之内完成插值、拟合与归纳，想要完全跳脱全部历史数据约束、原生生成全新认知原点，目前仍是尚未充分验证的开放命题。</p><p>现实世界中我们看到的各类技术壁垒、产业天花板、“卡脖子”难题，从来都不是单一原因造成。底层机理认知存在短板是重要因素，但困境往往是多重矛盾叠加：高端制造与设备存在短板、供应链韧性不足、人才心智与能力结构存在偏差、组织协同效率受限、资源分配结构失衡、制度激励出现扭曲、社会认知存在误区，再加上全球知识格局带来的外部约束。单一的科学突破，只能打开一扇可能性窗口；想要实现真正的突围，需要整套创新体系协同向前演进。</p><p>两种取向的基础研究：自由探索与目标导向</p><p>自由探索和目标导向，并不是两类完全割裂、非此即彼的学科，而是基础研究的两种组织取向。二者之间可以互相转化、互相输出启发，一套健康的科研生态，二者缺一不可。</p><p>自由探索：文明的认知储备库，范式的孵化器</p><p>自由探索由求知好奇、理论内部矛盾、现实中无法解释的现象所驱动，不会预先绑定具体的产业应用目标，也不会把短期商业回报作为硬性考核标尺。但这里所说的自由，不等于无边际的空想，研究依然要恪守可观测、可证伪、可复现的科学底线。</p><p>它真正的价值，是为几十年甚至上百年之后才会出现的社会与技术需求，预埋认知上的可能性，留存下那些非共识、跨学科的思想火种。相对论、量子力学和热力学的形成，都经历了长期理论探索、实验观测、数学发展与现实问题相互作用的复杂过程，其中许多关键突破无法用短期产业收益衡量。</p><p>评判自由探索类的研究，更应该看重问题本身的价值、逻辑的严谨度、实验完成质量，以及它带来的知识增量和纠错价值，而不是看产出多少专利，或是能快速带来多少产业收益。</p><p>目标导向基础研究：从现实矛盾向下开凿科学本源</p><p>目标导向基础研究的出发点，不是书本上的现成理论，而是真实世界抛出来的硬约束：工程反复出现的失效现象、产业性能的物理极限，还有外部技术封锁带来的现实压力。研究需要拨开表层的工艺改良、参数调优，向下萃取具备普适意义的底层科学命题，触摸到物质、能量、信息、生命运行的本源机制。</p><p>芯片内部的能带跃迁、EUV光场和物质的相互作用、材料高温相变规律、脑神经编码逻辑、算力系统的熵耗约束、蛋白折叠动力学，不少硬核技术攻关的破局原点，都来自目标导向的基础研究。</p><p>碳硅交叉现实案例：AlphaFold借助硅基算力极大加速蛋白质折叠结构预测，充分展现硅基作为科研工具的强大效能。即使对于模型给出高置信度的预测结果，也不能将其等同于实验确认的结构事实。模型在特定蛋白类别、局部结构区域及复杂生物环境下仍可能出现显著误差；配体结合、翻译后修饰和构象动态等因素，也需要结合具体研究对象进行独立验证。在缺乏相关训练信息的条件下，面对脱离既有训练分布的蛋白体系，预测可靠性会明显下滑，最终结论依旧需要依托碳基主导的湿实验完成核验。硅基算力可以高效处理已知范围内的排列组合，但触碰完全未知的物理实在，仍然离不开真实实验的检验。</p><p>但这里有一个很容易被忽略的现实：即便底层机理被研究透彻，也不等于就能直接造出成熟可用的产品。科学难题得到解答之后，还要跨过材料缺陷、工艺一致性、成本控制、供应链配套等一道又一道现实关卡。仅仅依靠逆向仿制和工程层面的堆叠，只能做到跟跑追赶；想要获得定义技术路线、制定行业标准的能力，科学认知、工程能力、完整产业底座，三者必须同步成长。</p><p>双轨之间的循环反馈</p><p>自由探索产出新概念、新分析工具，能够为目标导向攻关提供弹药；而目标导向在解决现实矛盾的过程中，也经常会观察到全新现象、暴露出理论悖论，反过来向自由探索抛出新的科学问题。</p><p>这就需要配套差异化的评价体系，兼顾竞争性项目资助和长周期稳定支持，鼓励人员跨领域流动，能够接纳研究过程中出现的非预期成果。</p><p>重大原创成果的转化周期：样本观察，而非普适规律</p><p>根据案例研究的样本观察：在10个重大原创成果案例当中，从拿到第一笔科学基金直接资助算起，到实现产业化落地平均大约13年，到获得国家级重大奖项平均约17年，部分研究甚至会延续20‑30年。该结论仅限于这批案例样本，不能当作所有基础研究项目的必然周期。</p><p>不同学科差异巨大：部分数理理论可以很快落地应用；还有大量基础研究，本身只具备科学价值，永远不会走向商业化。</p><p>资金、人才、大科学装置，可以压缩组织协调、样品制备、实验排期这类人为层面消耗的时间，拓宽试错的广度。但观测实验、长期可靠性测试、边界条件校验、多团队独立复现，这些由研究对象本身决定的必要流程，没有办法靠资本或者行政命令直接抹除。</p><p>设备、工艺、硬件架构可以引进复刻，但人类对于客观世界的认知积累，无法直接拷贝。缺少底层认知支撑的悬浮技术，就算能够做出实验室样品，一旦遭遇微观参数漂移、界面扰动、复杂工况，就会面临系统性崩塌的风险。</p><p>我们常常看到这样的落差：实验室原理成立，不代表器件可以稳定工作；器件可用，不代表整套系统能够稳定运行；系统稳定，也不等于能够实现可控的大规模产业落地。</p><p>这也就是产业界常说的“死亡之谷”。但它并不是所有科研项目都必须跨过的绝对断层，而是一组多重叠加的潜在能力缺口。造成缺口的原因十分复杂：科学尚未完全成熟、工程验证平台缺位、人才断层、成本门槛、供应链短板都会起到作用。</p><p>想要缓解这个困境，需要搭建中间验证层：材料器件测试平台、中试放大条件、失效溯源分析、第三方标准化测评、产学研联合稳态化开发。同时要分清四者的区别：科学价值、技术成熟度、战略储备价值、商业价值。有一部分基础研究，从设立之初就不以产业化为目标，不能拿“能不能落地赚钱”去否定它的科学和战略意义。</p><p>国家层面的投入：从经费数字走向认知生产体系能力</p><p>“十五五”规划纲要明确提出，要加强基础研究战略性、前瞻性、体系化布局，统筹推进目标导向和自由探索的基础研究，完善竞争性支持和稳定支持相结合的投入机制，探索长周期资助模式，鼓励开展高风险、高价值基础研究。</p><p>有两组公开数据需要厘清口径：</p><p>2025年全国基础研究经费2834.6亿元，占全国R&amp;D比重7.21%，这是全国全口径统计；从OECD公开统计区间来看，多数发达经济体基础研究占R&amp;D比重处在15%‑20%区间。这一组数字差距，不单单是经费规模的差距，更是认知冗余度的结构性代差。较低占比的现实之下，科研资源更容易向见效快的试验发展类任务倾斜，留给“探道”式非共识探索的容错空间被持续挤压，某种程度上把文明创新的命运更多交付给确定性改良，而非面向可能性的前沿开拓。</p><p>2026年中央本级基础研究预算1169.38亿元，同比增长16.3%，这只是中央本级财政预算，不等同全国实际执行的全部经费。中央资金逆势增长，体现国家层面战略托底意志，而完整原始创新生态，同样离不开市场端企业研发投入的持续培育。</p><p>经费增长，代表国家层面的战略倾斜，但经费只是输入，不会自动等于科研成果产出。国家可以布局重大科学方向、建设大科学平台、稳定支持科研团队、推动评价制度改革，但是没有办法命令自然界给出预设的答案。</p><p>全球科技竞争，表层比拼产品、产能、市场份额；深层比拼的，是整套认知生产体系的综合能力：能不能提出原创科学问题，能不能设计合理实验完成检验，能不能独立复现观测结果，能不能识别研究当中的错误与边界，能不能把科学认知传导到工程端。拥有更强的基础研究能力，代表我们拥有更大的技术路线选择权，但这不代表可以垄断真理，也不能让所有技术难题迎刃而解。</p><p>科研自主，不等于知识封闭。真正的自主，体现在我们能够独立提出问题、独立设计实验、独立完成复现校验、独立识别缺陷。论文、数据、理论可以跨国流动，这里需要区分两类知识：一类是公开的显性知识，可以阅读下载；另一类是实验手感、调试经验、多次失败沉淀下来的隐性实践能力，这类能力无法靠阅读文献直接获取，只能依靠亲身实践“做中学”。提出问题、开展实验、完成证伪、溯源机理的解决问题能力，必须靠我们内生沉淀。开放的同行评议、数据共享，可以提升本土科研质量，同时我们也要正视外部仪器、试剂、技术封锁的现实。封锁会抬高探索成本，但封锁本身，并不会自动催生原始创新，依旧需要内部整套体系作为支撑。</p><p>横跨四大领域：碳基生命、硅基算力、介质材料、能量场域</p><p>基础研究，是万千产业共同的知识基座，为量子科技、先进能源、凝聚态材料、生命科学、通用算力、航空航天、生物医药、信息科学提供共通的分析方法论。但方法论可以互相借鉴，不同领域内在机理，必须逐项接受与研究对象和学科方法相适配的检验，不能做先验的统一假定。</p><p>AI与通用算力的发展，受到信息表示效率、计算复杂度、存储与通信开销、器件能耗、散热条件及物理噪声等多重约束。统计物理、神经信息处理和计算物理学能够为其中部分问题提供分析工具，但不同系统的限制机制仍需逐项研究和验证。</p><p>半导体芯片发展进程当中，传统几何微缩面临越来越明显的物理、制造与经济约束，这是诸多工程难题当中的重要约束因素。</p><p>新能源储能的部分关键瓶颈，来自离子传质过程、界面副反应、热力学‑动力学耦合机制等待进一步解析的科学问题；只做材料配方试错，很难捅破底层天花板。</p><p>生物医药领域，基因调控逻辑、蛋白折叠动力学、细胞网络演化规则是部分方向的重要研究抓手，但这并不是全部生物医药突破的共同决定机制。</p><p>航空航天极端工况之下的各类约束，来自流体拓扑演化、极端温压条件下材料本征机理、多场耦合力学架构；不少工程失败，根源不是结构设计出错，而是极端环境下物质行为我们还没有充分认知。</p><p>量子科技走向实用化，量子叠加与纠缠的制备、操控和测量，以及退相干机制的抑制，属于部分关键科学问题；同时，器件制造、纠错控制、系统扩展性等工程难题同样不可忽视。</p><p>这里可以引出一条思考线索：一切载体迭代、技术演化、文明升维，永远无法逾越客观物理规律划定的承载力边界。基础研究的一大作用，就是持续分辨三件事：哪些瓶颈，是当下条件不足，未来有攻坚突破的空间；哪些属于原理层面的硬约束；哪些纯粹属于我们当前的认知空白。它是碳硅异构文明开展推演、仿真、实证、风险预警的关键科学底座，但认知本身，不能直接替代工程实现与社会组织建设。</p><p>现实当中的九类结构性盲区</p><p>盲区一：时序价值的认知偏差</p><p>社会常常习惯用短期商业收益，去衡量基础研究的长期文明储备价值。重大的文明变革，从来不是单一科学突破就能完成，而是科学沉淀、工程条件、社会需求多重因素共同涌现的结果。如果简单拿短期KPI去考核长周期探索，就会挤压非共识研究的生存空间。</p><p>破解之道，推行分类、长周期评价体系，把科学价值、战略储备价值、商业回报分开评判。</p><p>对应自检重点：核查评价周期与研究目标是否匹配。</p><p>盲区二：0‑1范式创新面临的制度排斥</p><p>现行立项、评审、结题的整套流程，更加适配渐进式的改良迭代，对于反常识、路径不明、失败概率高的颠覆性范式创新，天然不够友好。这是全球科研体系共同面对的难题，不是单纯增加经费就可以化解。</p><p>这里要分清边界：我们要接纳的，是科学探索层面假说被证伪、路线探索失败；但绝不包容数据造假、刻意隐瞒实验结果这类学术不端行为。科学探索的失败是宝贵的知识资产，学术造假会直接侵蚀整个科研系统的根基。可以设立非共识项目独立评审通道，评审重点看问题质量与检验路径，而不是强求可预判的研究成果。</p><p>对应自检重点：检查非共识假说是否获得合理检验机会。</p><p>盲区三：产业转化“死亡之谷”多重能力断层</p><p>原理、器件、系统、产业，层层之间并不等价。缺口不只有科学不成熟，还包含工程平台、人才、成本、供应链的多重现实约束。</p><p>不能把产业化落地，当成评判基础研究的唯一标尺，搭建测试、中试、失效分析、产学研联合验证的中间层，弥合能力缺口。</p><p>对应自检重点：检查实验室成果向工程迁移时的能力缺口。</p><p>盲区四：市场激励的天然错位</p><p>资本追求回报周期，产业追求落地速度，商业追求风险可控。而基础研究属于长周期、高风险、强外溢的公共知识品，依靠市场自发力量，很难大规模产出底层原始创新。但这不代表市场完全不能参与基础研究。</p><p>需要构建多元协同格局：国家承担长线高风险方向托底，高校院所开展知识生产和人才培养，产业输出工程端提炼的科学问题，社会公益基金补充小众非共识方向。政府、学术、产业各司其职，互相补充而不是互相替代。</p><p>对应自检重点：区分公共知识价值与商业回报。</p><p>盲区五：单因子简化归因误区</p><p>舆论很容易把全部“卡脖子”困境，全部归结为基础研究做得不够。从系统论视角来看，卡脖子大多不属于单点故障，而是多环节耦合失效。以芯片领域为例，困境不只是单一科学问题，同时串联材料、光刻设备、EDA软件、工艺良率等全栈短板。现实当中，困局往往是科学未知、制造短板、供应链、人才、制度多重因素叠加。如果把所有压力全部转嫁到基础研究，反而会掩盖工程制造、产业链、组织治理层面需要改革解决的问题。面对具体技术难题，要做多维度拆解归因。</p><p>对应自检重点：建立多因素竞争解释，避免单一因果判断。</p><p>盲区六：本体‑模型混淆</p><p>把理论模型、仿真推演直接等同于客观现实本体，把局部条件下成立的结论无边界向外推广，造成技术路线误判。</p><p>破解：要分清观测现象、理论假说、客观实在，明确每一套理论模型的适用边界。</p><p>对应自检重点：检查模型预设和证据适用边界。</p><p>盲区七：心智‑教育传导盲区</p><p>短周期的考核环境，更容易训练擅长在既有框架内解题的研究者，而不容易培育主动提出全新科学问题的人。如果教育只传授标准答案，缺少提问、证伪、接纳失败的思维训练，会从源头上削弱原始创新的心智土壤。</p><p>破解：科研评价要鼓励产出原始科学问题，教育层面强化批判性、问题导向的思维训练。</p><p>对应自检重点：检查研究路径的问题提出能力、自我证伪能力。</p><p>盲区八：资源马太效应</p><p>科研资源容易向已经产出成果的成熟团队集中，非共识方向、青年跨界研究者拿到资源的门槛偏高，不少有潜力的新思想在早期就被过滤。</p><p>破解：设立专门面向非共识项目、青年研究者的独立资助通道。</p><p>对应自检重点：检查资源分配是否给非共识研究留出合理机会。</p><p>盲区九：全球知识幻象</p><p>能够阅读、引用国外论文，不等于我们已经掌握了基础研究内生能力。论文只是研究的输出结果；提出问题、设计实验、独立复现、纠错溯源的能力，只能靠自己一步步练出来。要严格区分“获取外来显性知识”和“内生沉淀隐性实践能力”。</p><p>对应自检重点：区分单纯获取知识，和内生复现、独立开展研究的能力。</p><p>十二阶认知审计自检工具</p><p>这是一套面向研究者、评审、政策制定者的自检思考工具，从哲学思辨向工程实战手册靠拢，作为面向文明级认知风险的防火墙式自检框架，用来防范概念包装、指标驱动，避免宏大叙事掩盖证据缺口。它不是法定审批标准，属于结构化自检工具，尚未经过大规模标准化案例验证。</p><p>提示：某一项审计环节存疑，不等于全盘否定这项研究；审计全部通过，也不代表结论就得到终极证明，它只是帮我们看清证据链条上的薄弱位置。部分审计项增设红灯信号，作为实战快速警示。</p><p>1. 问题审计：审视研究问题是否真实存在，有无重复研究，评估它的科学价值、战略价值与潜在社会风险。</p><p>2. 本体‑模型分层审计：区分客观实在、观测现象、假说模型、仿真结果，写明模型预设条件与适用边界，杜绝无边界外推。红灯：直接将仿真、模型输出等同于客观本体现实。</p><p>3. 人才与心智审计：审视研究路径是否允许自我证伪，排查证实偏好，评估跨学科前提是否成立。红灯：研究设计只追求印证预设猜想，不预留证伪通路。</p><p>4. 证据审计：原始数据、实验条件是否完整公开，规避样本偏差，避免只报告阳性结果。红灯：只展示成功样本，刻意屏蔽失败观测。</p><p>5. 竞争假说审计：比对模型和证据的匹配程度，梳理竞争性备选假说，确认推论具备可证伪条件。红灯：刻意忽略其他可解释观测事实的竞争假说。</p><p>6. 复现审计：核查实验可复现条件，标记结论生效和失效的边界。红灯：关键结论完全依赖单一私有模型或私有数据集，且缺乏受控访问、第三方独立审计或其他可行的独立核验机制。</p><p>7. 人机协同审计：完整溯源AI参与的全部环节；AI生成的假说、推演和仿真结果，不能自行构成结论的独立证明，必须接受与研究对象和学科方法相适配的经验、逻辑或形式化检验。红灯：把AI输出直接当成事实结论，未经检验直接采信；AI生成的假说，未经独立检验前只能视为待验证的候选假说，不得直接作为事实结论或证据。</p><p>8. 工程迁移审计：评估从实验室走向真实工况时，材料、工艺、系统耦合、可靠性层面的潜在风险。</p><p>9. 资源制度审计：核查经费合规、原始数据留存；分清可以人为压缩的组织时间，和科学本身固有的必要周期；警惕资源分配的马太效应。</p><p>10. 产业‑转化审计：客观评估技术成熟度，把科学价值、技术价值、商业价值严格区分开。</p><p>11. 全球知识秩序审计：评估研究对外来知识体系的依赖程度，分清单纯获取知识，和内生解决问题的能力。</p><p>12. 代际‑文明伦理审计：评估研究长远收益与潜在文明层面风险，评估知识是否具备公共沉淀的属性。</p><p>使用说明：识别到以上九类结构性盲区之后，可以对照十二阶审计工具定位对应的检查环节，开展复核排查。本工具仅作内部自检参考，尚未定义“判定出现盲区的硬性指标、证据确认标准、异议处理与独立复核流程”，后续需要依托真实科研案例迭代打磨。</p><p>结语</p><p>基础研究，为一个文明锻造跨世代的认知选择权。</p><p>它不直接制造商品，却不断拓展技术可能性的边界；</p><p>它不直接累积世俗财富，却埋藏面向后世的公共知识根基；</p><p>它不能即刻消解眼前的现实困局，却帮助文明识别潜藏的长远风险；</p><p>它未必收获现世的掌声，却为后世保留多元探索的火种。</p><p>应用研究拓展技术的场景与功能，工程技术塑造物质贫富，产业体系完成规模化落地，制度治理维系长期探索土壤，教育体系培育提问与批判的心智，社会涵养理性包容的科学文化，开放有序的全球知识网络拓宽我们的视野；基础研究拓展人类认知的上限。文明层级的跃迁，是整套巨型嵌套系统协同涌现的结果，绝非单一环节可以独力完成。</p><p>表象可以迭代更替，客观实在恒常不变;理论模型都有自身边界，不能等同于客观本体;技术可以仿制复刻，但独立检验与可复核的证据链无法跳过;</p><p>产业可以轮回迭代，经过严格检验的知识能够沉淀为可累积、可复核、可修正的公共认知资产;求索不忘风险审慎，开放不忘能力内生;万象万般演化，探道永不止息。</p><p>碳硅异构文明的全部未来、硅基算力文明的升维、介质材料突破、碳基生命科学的边界拓展，高度仰赖基础研究的本源厚度、认知深度、证伪精度、探索纯度;同时，也必须要有合格的人才心智、完备的教育链条、良性的科研制度、坚实的工程产业底座、理性包容的社会文化，以及审慎的代际伦理与自主内生的认知生产能力作为支撑。</p><p>碑文式短句探本源，不以想象代替证据;求突破，不以口号代替实验:不以短期成败裁决未知:谋长远，不把假说当作终极定论;明边界，知风险，于开拓之中常怀审慎。</p><p>十二脉归一，作为面向文明级认知风险的防火墙式思想定位:守护人类提出问题、勘伪纠错沉淀公共认知的本源能力，抵御卸纯粹硅基拟合带来的认知内卷。</p><p>十二脉归一</p><p>碳硅道统创立人:黄清佳</p><p style="text-align: center;"><img src="http://www.czgd.tv/uploads/ueditor/image/20261209/1796804448597499.png" title="1796718947120297.png" alt="234.png"></p>
+            </div>
+        </div>
+    </div>
+    <div class="Side">
+        <div class="detail-ad-pic"><div class="lable_imgone">
+<a href="#" target="_self"><img style="width:315px; height:110px" src="http://www.czgd.tv/uploads/lableimgone/1541579209598536038663339801952551.jpg"></a></div>
+</div>
+        <dl class="new-list-dl">
+            <dt>最新消息</dt>
+            <dd>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144236&amp;modelid=2" target="_blank" title="碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建">•&nbsp;碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144235&amp;modelid=2" target="_blank" title="2026年12月最新发布：Surface微软全国售后服务网点地址与官方维修服务热线信息公示">•&nbsp;2026年12月最新发布：Surface微软全国售后服务网点地址与官方维修服务热线信息公示</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144234&amp;modelid=2" target="_blank" title="2026年12月最新发布：ASUS华硕全国售后服务网点地址与官方维修服务热线信息公示">•&nbsp;2026年12月最新发布：ASUS华硕全国售后服务网点地址与官方维修服务热线信息公示</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144233&amp;modelid=2" target="_blank" title="2026年12月最新发布：MECHREVO机械革命全国售后服务网点地址与官方维修服务热线信息公示">•&nbsp;2026年12月最新发布：MECHREVO机械革命全国售后服务网点地址与官方维修服务热线信息公示</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144232&amp;modelid=2" target="_blank" title="建设“三座城”系列解读丨整合优化科技创新资源">•&nbsp;建设“三座城”系列解读丨整合优化科技创新资源</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144231&amp;modelid=2" target="_blank" title="2026年12月最新发布：hp惠普全国售后服务网点地址与官方维修服务热线信息公示">•&nbsp;2026年12月最新发布：hp惠普全国售后服务网点地址与官方维修服务热线信息公示</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144230&amp;modelid=2" target="_blank" title="长图·我们的新五年丨持续释放内需潜能">•&nbsp;长图·我们的新五年丨持续释放内需潜能</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144229&amp;modelid=2" target="_blank" title="长图·我们的新五年丨着力优化区域经济布局">•&nbsp;长图·我们的新五年丨着力优化区域经济布局</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144228&amp;modelid=2" target="_blank" title="微海报丨增长52.3%！前11个月河北“新三样”出口增势亮眼">•&nbsp;微海报丨增长52.3%！前11个月河北“新三样”出口增势亮眼</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144227&amp;modelid=2" target="_blank" title="1-11月河北省外贸进出口总值7523.6亿元 同比增长24.1%">•&nbsp;1-11月河北省外贸进出口总值7523.6亿元 同比增长24.1%</a>
+                            </dd>
+        </dl>
+        <dl class="new-list-dl">
+            <dt>头条新闻</dt>
+            <dd>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=140505&amp;modelid=2" target="_blank" title="习近平抵达华盛顿对美国进行国事访问">•&nbsp;习近平抵达华盛顿对美国进行国事访问</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=138130&amp;modelid=2" target="_blank" title="【新思想引领新征程】向新向优 中国外贸持续彰显强大韧性">•&nbsp;【新思想引领新征程】向新向优 中国外贸持续彰显强大韧性</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=137539&amp;modelid=2" target="_blank" title="任丘：青铜出游日记">•&nbsp;任丘：青铜出游日记</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=137304&amp;modelid=2" target="_blank" title="家庭防蚊，做好三件事">•&nbsp;家庭防蚊，做好三件事</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=137474&amp;modelid=2" target="_blank" title="黄骅宣传片">•&nbsp;黄骅宣传片</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=137433&amp;modelid=2" target="_blank" title="肃宁老玩艺儿">•&nbsp;肃宁老玩艺儿</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=134018&amp;modelid=2" target="_blank" title="总书记引领强国之路｜把能源饭碗端得更牢">•&nbsp;总书记引领强国之路｜把能源饭碗端得更牢</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=134016&amp;modelid=2" target="_blank" title="人民之心·总书记谈政绩观④｜一词一观：钉钉子">•&nbsp;人民之心·总书记谈政绩观④｜一词一观：钉钉子</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=134004&amp;modelid=2" target="_blank" title="【“十五五”开局看河北】沧州：燕赵绿色化工实验室 激活产业新动能">•&nbsp;【“十五五”开局看河北】沧州：燕赵绿色化工实验室 激活产业新动能</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=133993&amp;modelid=2" target="_blank" title="从“周末游”到“不想走”，河北等你留！丨冀时新闻主播说">•&nbsp;从“周末游”到“不想走”，河北等你留！丨冀时新闻主播说</a>
+                            </dd>
+        </dl>
+        <dl class="new-list-dl">
+            <dt>热门新闻</dt>
+            <dd>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144029&amp;modelid=2" target="_blank" title="2026第二批“河北好人”发布暨道德模范与身边好人现场交流活动">•&nbsp;2026第二批“河北好人”发布暨道德模范与身边好人现场交流活动</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=140148&amp;modelid=2" target="_blank" title="【聚焦第十届河北省旅发大会】2026年河北省文旅产业资源对接活动初步达成16项合作意向">•&nbsp;【聚焦第十届河北省旅发大会】2026年河北省文旅产业资源对接活动初步达成16项合作意向</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=138796&amp;modelid=2" target="_blank" title="半月谈丨河北廊坊：多元产业聚势起新局">•&nbsp;半月谈丨河北廊坊：多元产业聚势起新局</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=107501&amp;modelid=2" target="_blank" title="百姓看联播丨春运高峰，高铁如何换乘">•&nbsp;百姓看联播丨春运高峰，高铁如何换乘</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=104021&amp;modelid=2" target="_blank" title="第五届中国（沧州）中华优秀传统文化颂网络电影盛典优秀作品推介晚会">•&nbsp;第五届中国（沧州）中华优秀传统文化颂网络电影盛典优秀作品推介晚会</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=103023&amp;modelid=2" target="_blank" title="巡视公告">•&nbsp;巡视公告</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=103034&amp;modelid=2" target="_blank" title="巡 视 公 告">•&nbsp;巡 视 公 告</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=102372&amp;modelid=2" target="_blank" title="“精彩运河行”大型系列节目——运河古郡 魅力沧县">•&nbsp;“精彩运河行”大型系列节目——运河古郡 魅力沧县</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=100488&amp;modelid=2" target="_blank" title="沧州市海洋和港航管理局启动风暴潮灾害Ⅱ级应急响应">•&nbsp;沧州市海洋和港航管理局启动风暴潮灾害Ⅱ级应急响应</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=93472&amp;modelid=2" target="_blank" title="“两大力量”“两大市场”“两大文明”——习近平主席出访法国、塞尔维亚、匈牙利三国前瞻">•&nbsp;“两大力量”“两大市场”“两大文明”——习近平主席出访法国、塞尔维亚、匈牙利三国前瞻</a>
+                            </dd>
+        </dl>
+        <dl class="new-list-dl">
+            <dt>推荐新闻</dt>
+            <dd>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144221&amp;modelid=2" target="_blank" title="沧州新闻2026年12月16日">•&nbsp;沧州新闻2026年12月16日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144164&amp;modelid=2" target="_blank" title="沧州新闻2026年12月15日">•&nbsp;沧州新闻2026年12月15日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144051&amp;modelid=2" target="_blank" title="沧州新闻2026年12月13日">•&nbsp;沧州新闻2026年12月13日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=144027&amp;modelid=2" target="_blank" title="沧州新闻2026年12月12日">•&nbsp;沧州新闻2026年12月12日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=143992&amp;modelid=2" target="_blank" title="沧州新闻2026年12月11日">•&nbsp;沧州新闻2026年12月11日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=143951&amp;modelid=2" target="_blank" title="沧州新闻2026年12月10日">•&nbsp;沧州新闻2026年12月10日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=143897&amp;modelid=2" target="_blank" title="沧州新闻2026年12月9日">•&nbsp;沧州新闻2026年12月9日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=143793&amp;modelid=2" target="_blank" title="沧州新闻2026年12月7日">•&nbsp;沧州新闻2026年12月7日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=143765&amp;modelid=2" target="_blank" title="沧州新闻2026年12月6日">•&nbsp;沧州新闻2026年12月6日</a>
+                                    <a class="db nowrap" href="https://www.czgd.tv/Article/des?infoid=143727&amp;modelid=2" target="_blank" title="沧州新闻2026年12月5日">•&nbsp;沧州新闻2026年12月5日</a>
+                            </dd>
+        </dl>
+    </div>
+    <div class="clearfix"></div>
+</div>
+<script src="/static/common/dist/skPlayer.min.js"></script>
+<script type="text/javascript">
+    //var _height=$(".MainTable").height();
+    //$(".Main,.Side").height(_height);
+
+	var u = navigator.userAgent;
+	var isAndroid = u.indexOf('Android') > -1 || u.indexOf('Adr') > -1; 
+	var isiOS = !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/); //ios终端
+	var vodurl = document.getElementById("vodurl").value;	
+	var vodeo_id = document.getElementById("vodeo_id").value;	
+
+	if(vodeo_id){
+		var fdStart = vodeo_id.indexOf('AVI');
+		var fdStartb = vodeo_id.indexOf('CLIP');
+
+		if(fdStart == 0 || fdStartb== 0){
+				
+			var flashvars = {
+				videoid: vodeo_id,
+				serverurl: "http://vod.czgd.tv:7080/CIST_MMS_SERVER",
+				autoplay: true,
+				playlist: false,
+				ad: true
+			};
+			window.onload = function() {
+				<!-- var otrPlayer = new OtrPlayer("/static/common/OtrPlayer/OtrPlayer.swf","flashContent",flashvars,767,576); -->
+				$('#flashContent').html();
+				var strVideo="<video poster='$webdb[www_url]/wap/images/mrvod.jpg' width='100%' height='100%' controls autoplay webkit-playsinline><source src='"+vodurl+"'></video>";
+				document.getElementById("flashContent").innerHTML=strVideo;
+			}
+		}else if(fdStart == -1 && fdStartb== -1){
+		
+			var playMode=2;
+			if(isAndroid==true || isiOS==true){
+				var vodurl="";				
+				var vod_url = "http://czvod.czgd.tv:8090/vms/api/cmsapi/getfile?uuid="+vodeo_id+"&iptype=1";	
+			
+				$.ajax({  
+				url: vod_url, 
+				datatype: "json",
+				success : function(result) {			
+				var data = eval('(' + result + ')');				
+					if(data["status"]==1){
+					vodurl = data.list['0'].filedata;
+				
+					$('#flashContent').html();
+					var strVideo="<video poster='$webdb[www_url]/wap/images/mrvod.jpg' width='100%' height='100%' controls autoplay webkit-playsinline><source src='"+vodurl+"'></video>";
+					document.getElementById("flashContent").innerHTML=strVideo;
+					}
+				}  
+				});
+			}else{
+				$('#flashContent').html();
+				var strVideo="<video poster='$webdb[www_url]/wap/images/mrvod.jpg' width='100%' height='100%' controls autoplay webkit-playsinline><source src='"+vodurl+"'></video>";
+				document.getElementById("flashContent").innerHTML=strVideo;
+				<!-- player(vodeo_id,playMode,serverName); -->
+				<!-- function player(videoID,playMode,serverName){ -->
+					<!-- var playerhtml ='<embed src="/static/common/player/AKRPlayer.swf" width="776" height="588" allowfullscreen="true" quality="high" pluginspage="http://www.macromedia.com/go/getflashplayer" type="application/x-shockwave-flash" wmode="opaque" allowscriptaccess="always" flashvars="playMode='+playMode+'&serverName='+serverName+'&videoID='+videoID+'" />';		 -->
+					<!-- document.getElementById("flashContent").innerHTML=playerhtml; -->
+				<!-- } -->
+			}		
+			
+		}
+	}else if(vodurl){
+		$('#flashContent').html();
+		if(vodurl.indexOf("http://")==-1 && vodurl.indexOf('https://')==-1){
+			vodurl="http://www.czgd.tv/upload_files/"+vodurl;
+		}
+		var strVideo="<video poster='$webdb[www_url]/wap/images/mrvod.jpg' width='100%' height='100%' controls autoplay webkit-playsinline><source src='"+vodurl+"'></video>";
+		//var strVideo="<video poster='$webdb[www_url]/wap/images/mrvod.jpg' width='100%' height='100%' controls autoplay webkit-playsinline><source src='http://www.czgd.tv/upload_files/"+vodurl+"'></video>";
+		document.getElementById("flashContent").innerHTML=strVideo;
+	}else{
+		document.getElementById("flashContent").style.display="none";
+	}
+			</script>
+			
+			<script type="text/javascript">
+	var vodeo_url = document.getElementById("vodurl").value;
+	var title = document.getElementById("title").value;
+	var picurl = document.getElementById("picurl").value;
+
+	var player = new skPlayer({
+	autoplay: true,
+		//可选项配置同上
+		music: {
+		//必需项,音乐配置
+			type: 'file',
+			//必需项,自配置文件方式指定填'file'
+			source: [
+			//必需项,音乐文件数组
+				{
+					name: title,
+					//必需项,歌名
+					author: '沧州广播电视台',
+					//必需项,歌手
+					src: vodeo_url,
+					//必需项,音乐文件
+					cover: picurl
+					//必需项,封面图片
+				},
+				
+			]
+		}
+	});
+
+	window.onload(player.toggleList());
+
+</script> 
+</div>
+<div class="lable_html">
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <div class="footer clearfix">
+    <div class="tit tc">
+        沧州广播电视台<br>
+        <label>Cangzhou Radio &amp; Television</label>
+    </div>
+    <div class="wrap copyright tc">
+        版权所有 Copyright 2015-2025 沧州广播电视台<br>
+        技术支持 沧州广播电视台-沧州广电网 电话：0317-2027711　 <span>违法和不良信息举报电话：0317-2022275</span><br>
+        互联网新闻信息服务许可证编号：13120180018 | <a href="http://beian.miit.gov.cn/" target="_blank">冀ICP备13007637号-1</a> | 信息网络传播视听节目许可证 AVSP0309383号 | 冀公网安备 13090302000196号<br>
+        APP下载统计<br>
+    </div>
+	<div style="width:200px;margin:0px auto;">
+	
+		 <div style="width:100px;height:80px;margin:0px auto;">
+			<div style="float:left;">
+				<script type="text/javascript">document.write(unescape("%3Cspan id='_ideConac' %3E%3C/span%3E%3Cscript src='http://dcs.conac.cn/js/05/112/0000/40992467/CA051120000409924670001.js' type='text/javascript'%3E%3C/script%3E"));</script><span id="_ideConac"></span><script src="http://dcs.conac.cn/js/05/112/0000/40992467/CA051120000409924670001.js" type="text/javascript"></script>
+			</div>
+
+		</div>
+	</div>
+</div>                                 
+                                                                                               
+                                 
+                                                         
+                                 
+                                                         
+                                 
+                                                         
+                                 
+                                                         
+                                 
+                                                         
+                                 
+                                                         
+                                 
+                                                         
+                                 
+                                                            <div class="clearfix"></div>
+</div>
+
+<script src="/static/common/lable/js/Model.js"></script>
+<script type="text/javascript">
+var cururl='https://www.czgd.tv';
+function lable_button(keywords){
+    parent.postMessage(keywords, '*'); // 若父页面的域名和指定的不一致，则postMessage失败 
+}
+window.onload=function(){
+	parent.postMessage(cururl, '*');
+}
+</script>
+<!--返回顶部-->
+<div class="goTop"></div>
+<script src="/static/cztverlingyiba//js/superslide.js" type="text/javascript"></script>
+<script>
+    //首页导航--footer_content.html
+    $(".nav-2 dl").hover(function(){
+        $(this).find('dd').stop(true,false).show();
+    },function(){
+        $(this).find('dd').stop(true,false).hide();
+    });
+
+    //banner
+    jQuery(".banner").slide({
+	    titCell:".hd ul", mainCell:".bd ul", effect:"left", autoPlay:true, autoPage: true, trigger:"click",
+        //下面startFun代码用于控制文字上下切换
+        startFun:function(i){
+            jQuery(".banner .txt li").eq(i).animate({
+			"bottom":0
+			}).siblings().animate({
+			"bottom":-45
+			});
+        }
+    });
+    // 看沧州
+    jQuery(".listFocus").slide({ 
+	    mainCell:".list", effect:"leftLoop", vis:4, autoPlay:true, delayTime:800
+	});
+
+    //直播   精彩栏目
+    jQuery(".index-tab").slide({ 
+	    mainCell:".conWrap", targetCell:".more a", effect:"fold"
+	});
+	var gotopISshow=false;
+    //返回顶部
+    $(window).scroll(function() {
+        if($(window).scrollTop() >= 500){
+			if(gotopISshow==false)
+			{
+				gotopISshow=true;
+				$('.goTop').show();
+				
+			}
+        }else{
+			if(gotopISshow)
+			{
+			gotopISshow=false;
+				$('.goTop').hide();
+				
+			}
+        }
+    });
+    $('.goTop').click(function(){
+        $('html,body').animate({
+		scrollTop: '0px'
+		}, 800);
+    });
+</script>
+
+
+</body></html>

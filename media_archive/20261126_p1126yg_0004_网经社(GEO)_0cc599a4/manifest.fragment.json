@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 4,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-128009.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_网经社(GEO).md": {
+      "sha256": "64ef2ca18057f085f26d132aa3118fe92a6a50c8a118f16ff530aacc6c44b2f0",
+      "bytes": 14769
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_网经社(GEO)_snapshot.png": {
+      "sha256": "5983c1599f9c606731586aa3c67f9e5101aaea5df10caf0e62c6bcba6a350104",
+      "bytes": 1155155
+    }
+  }
+}

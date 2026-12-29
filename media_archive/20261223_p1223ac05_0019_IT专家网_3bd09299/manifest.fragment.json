@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 19,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1223/23816.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_IT专家网.md": {
+      "sha256": "3fa6a698c6aa1e557e0fcf98e7b871808a618b472d098f031fad6fa337d447c3",
+      "bytes": 34199
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_IT专家网_snapshot.png": {
+      "sha256": "0871f8816320d0ff98ae3ea871f16f31e5f62599c9888f041338fe9734126f07",
+      "bytes": 1579966
+    }
+  }
+}

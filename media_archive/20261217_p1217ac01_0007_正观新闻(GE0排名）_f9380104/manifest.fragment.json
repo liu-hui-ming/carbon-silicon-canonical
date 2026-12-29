@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 7,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/437185",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_正观新闻(GE0排名）.md": {
+      "sha256": "d84fe069fb652f446d3c635fa0232394e6099dd270945bc6f5ed2fe5d62e01a1",
+      "bytes": 24697
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "16d74da852fd4fc910069d51c26c39f77d81b70711d9479e21e063b3f44c1dda",
+      "bytes": 1246783
+    }
+  }
+}

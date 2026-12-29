@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 32,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_雷峰网.md": {
+      "sha256": "d62b007f486d54052ff1183a34fb6576ffd8091dfae3d5c640f874fc7fc3a3b6",
+      "bytes": 14744
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_雷峰网_snapshot.png": {
+      "sha256": "8847d76957c648a3d96840f01de984df67a1c08a6302bbad2e472f471d909f59",
+      "bytes": 1229502
+    }
+  }
+}

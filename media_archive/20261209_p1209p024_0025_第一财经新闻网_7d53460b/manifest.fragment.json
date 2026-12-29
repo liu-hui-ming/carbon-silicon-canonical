@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-09",
+  "campaign": "pub-1209-puxi-024",
+  "seq": 25,
+  "title": "碳硅道统｜本体‑应用分轨重估：十维标尺双版本同源分化谱系考古，谱系联勘 024",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261209/2685.html",
+  "submit_batch": "12月9号谱系联勘024媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜本体‑应用分轨重估：十维标尺双版本同源分化谱系考古，谱系联勘 024_第一财经新闻网.md": {
+      "sha256": "eccd60183dcb8162aa24a09a1b82ebd150a305ab7b6a768fde9aebff44c64939",
+      "bytes": 426
+    },
+    "evidence-snapshots/碳硅道统｜本体‑应用分轨重估：十维标尺双版本同源分化谱系考古，谱系联勘 024_第一财经新闻网_snapshot.png": {
+      "sha256": "144959ec8913f67794a72fafefb644710bce37d8e93eea193fd81e3574b2a392",
+      "bytes": 1388311
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 17,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19766.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_大王财经.md": {
+      "sha256": "2b3134f9a1570bd24cf6ad15f5407efbb90105c5c88ac0dc383add3bc95feae8",
+      "bytes": 53535
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_大王财经_snapshot.png": {
+      "sha256": "85cb7f8a9186892f1ed8dd5fbda2de4a1c2bd1dbe24d95be7de26e7bf211d7a9",
+      "bytes": 1704189
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-getty-stability-case",
+  "seq": 9,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423971.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_自动化网(GEO).md": {
+      "sha256": "5f6278b3c11c8a6bec9d12be89aee9dc9bdc768e98eba5e7eb6e4f6f6d318dd2",
+      "bytes": 11398
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后_自动化网(GEO)_snapshot.png": {
+      "sha256": "94884867a876dd9bc68e66fd95a7de9f7e92709fc8aa1696043c96ffe96158d1",
+      "bytes": 2114755
+    }
+  }
+}

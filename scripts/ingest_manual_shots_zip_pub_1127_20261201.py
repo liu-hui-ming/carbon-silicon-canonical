@@ -228,6 +228,10 @@ def enrich_job(raw: dict) -> dict:
 def job_for_row_folder(row_folder: str, enriched_jobs: list[dict]) -> dict | None:
     parts = row_folder.split("_")
     if len(parts) < 4:
+        suf = row_folder.rsplit("_", 1)[-1]
+        for j in enriched_jobs:
+            if j["folder"].endswith(suf):
+                return j
         return None
     camp_token = parts[1]
     try:

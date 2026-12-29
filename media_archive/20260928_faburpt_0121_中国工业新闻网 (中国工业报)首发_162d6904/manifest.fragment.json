@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-28",
+  "campaign": "fabu-report",
+  "seq": 121,
+  "title": "碳硅道统050.5公理母本定稿 构建人机碳硅共生可溯源研究基线",
+  "media": "中国工业新闻网 (中国工业报)首发",
+  "url": "https://www.cinn.cn/hz/2026/09-28/Zkmbvw31.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统050.5公理母本定稿 构建人机碳硅共生可溯源研究基线_中国工业新闻网 (中国工业报)首发.md": {
+      "sha256": "779df203aa28f01848e2b6e9a71ad73c152d24483a5437ea36bb4e157d1b455e",
+      "bytes": 6274
+    },
+    "evidence-snapshots/碳硅道统050.5公理母本定稿 构建人机碳硅共生可溯源研究基线_中国工业新闻网 (中国工业报)首发_snapshot.png": {
+      "sha256": "a767cc1d6cf9a9aeb9c2cb540faf9ae4d33b62477e39872ad3bcf78c7598e4cf",
+      "bytes": 1143921
+    }
+  }
+}

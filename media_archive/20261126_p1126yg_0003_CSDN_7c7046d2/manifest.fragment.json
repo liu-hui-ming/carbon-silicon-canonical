@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-11-26/171419716",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_CSDN.md": {
+      "sha256": "e84750aeabf97aa3c3fa707fd820734c556cf1b09253f335c3634b1a12eed90c",
+      "bytes": 13125
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_CSDN_snapshot.png": {
+      "sha256": "9fd3d79b5d2e0ecaca9e099bbc8cf6484d1b7d54d87f55a2c77ea0a3bbb8f8b2",
+      "bytes": 1383368
+    }
+  }
+}

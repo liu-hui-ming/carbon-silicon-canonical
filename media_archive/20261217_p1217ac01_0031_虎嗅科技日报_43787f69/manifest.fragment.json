@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 31,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37656.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_虎嗅科技日报.md": {
+      "sha256": "201f40c36ffc54a8da5a6131da3ee5372806f97a198f1aca1d35100c3a28ca86",
+      "bytes": 32047
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_虎嗅科技日报_snapshot.png": {
+      "sha256": "f3329f71bfc7c529036baa4eb60ffd750523d97a8b5f4c8482fc3dadc4c6b1f4",
+      "bytes": 1466836
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 1,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "赛迪网首发",
+  "url": "https://www.ccidnet.com/wltxyaq/99908.jhtml",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_赛迪网首发.md": {
+      "sha256": "b3853ba08f8b7eec118d9de68a1adfb968c83755584a986743e436d618153c02",
+      "bytes": 5405
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_赛迪网首发_snapshot.png": {
+      "sha256": "a50aee871c3e48fdefa8fd6cb057f947e2930bdc11b433b5fe9bbaab43369168",
+      "bytes": 794369
+    }
+  }
+}

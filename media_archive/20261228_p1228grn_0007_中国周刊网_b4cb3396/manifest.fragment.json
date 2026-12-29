@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 7,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "中国周刊网",
+  "url": "http://www.chinaweekly.cn/html/sxzonghe/101932.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_中国周刊网.md": {
+      "sha256": "469cd70cdbef85df567943f8fd3957153c0c413eebe85b34bbafcdcf1aa91034",
+      "bytes": 14611
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_中国周刊网_snapshot.png": {
+      "sha256": "a942c776c2ed0820a526d54ca2c54e28da11d5bcbb00e056b7f193342c5400c7",
+      "bytes": 1594726
+    }
+  }
+}

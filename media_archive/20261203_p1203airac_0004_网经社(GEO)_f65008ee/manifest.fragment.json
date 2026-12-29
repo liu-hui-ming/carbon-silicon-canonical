@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-case",
+  "seq": 4,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-149059.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_网经社(GEO).md": {
+      "sha256": "2ada95375a7e380480331c190ecb1b1957aa65ebad7e04dde9c70c0bf1d68939",
+      "bytes": 12241
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_网经社(GEO)_snapshot.png": {
+      "sha256": "407749b105d81e4b2ae629d05cc3adf3b6530f691ce6c0cb2b6216e3b150dcf1",
+      "bytes": 1364967
+    }
+  }
+}

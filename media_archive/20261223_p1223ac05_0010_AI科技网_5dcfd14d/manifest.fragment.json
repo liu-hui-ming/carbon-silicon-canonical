@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 10,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "AI科技网",
+  "url": "http://www.bzkjw.com/news/13393.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_AI科技网.md": {
+      "sha256": "47a08d619bb0bde132970789dc1e2e72017b44689719804dcbedcbe8b9056746",
+      "bytes": 27500
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_AI科技网_snapshot.png": {
+      "sha256": "673ccb1dc7271b15c9e067785d19ac191ae5ce75bda96091a6d3683fef454732",
+      "bytes": 1386405
+    }
+  }
+}

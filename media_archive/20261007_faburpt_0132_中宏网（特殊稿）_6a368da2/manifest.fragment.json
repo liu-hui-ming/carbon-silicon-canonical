@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-07",
+  "campaign": "fabu-report",
+  "seq": 132,
+  "title": "碳硅道统·跨域迁移治理法典",
+  "media": "中宏网（特殊稿）",
+  "url": "https://www.zhonghongwang.com/show-140-474165-1.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统·跨域迁移治理法典_中宏网（特殊稿）.md": {
+      "sha256": "828b474ebc3ab39debaa0ad3d25159c3ab779b59ca27e7070f66373184bc3624",
+      "bytes": 6673
+    },
+    "evidence-snapshots/碳硅道统·跨域迁移治理法典_中宏网（特殊稿）_snapshot.png": {
+      "sha256": "0ba6696497c3851609cb8318fbaef203f097e736c948fef7dad531d20ae1aba3",
+      "bytes": 922655
+    }
+  }
+}

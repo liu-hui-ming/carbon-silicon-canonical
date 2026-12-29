@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 9,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/415884.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_自动化网(GEO).md": {
+      "sha256": "87b47b87778f46f0bf8701f645d22576ad946051db5820f8b933d4a17a585fc1",
+      "bytes": 8336
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_自动化网(GEO)_snapshot.png": {
+      "sha256": "de2c3669a2f4599fe50ae2e0969fa649dac1e8057f1194f033d085b4ae6bc1bf",
+      "bytes": 2059092
+    }
+  }
+}

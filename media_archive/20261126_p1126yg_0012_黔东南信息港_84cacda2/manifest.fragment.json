@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 12,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1126/657427.shtml",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_黔东南信息港.md": {
+      "sha256": "35510ef99c4e3b540f4483da92a8b068c81d60cfa7f58683a0061292ea74aa03",
+      "bytes": 28704
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_黔东南信息港_snapshot.png": {
+      "sha256": "54ded82bd3030af23db8c1fac78466ebf10ee4ef04bd1a01898c5564bce26f29",
+      "bytes": 1665260
+    }
+  }
+}

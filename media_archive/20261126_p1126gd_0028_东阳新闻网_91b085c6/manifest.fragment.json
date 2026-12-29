@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 28,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "东阳新闻网",
+  "url": "https://www.dynews.zj.cn/toutiao/202611/t20261127_7856264.shtml",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_东阳新闻网.md": {
+      "sha256": "8a67e4fbc7be1473f8ac3939161184799634e3f4d1f1aae21e2a3a744615da62",
+      "bytes": 5071
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_东阳新闻网_snapshot.png": {
+      "sha256": "52c46c374fe310eb0c7994d0acb150fd57c37bbe77a0d046675aec8700b1a3b4",
+      "bytes": 758080
+    }
+  }
+}

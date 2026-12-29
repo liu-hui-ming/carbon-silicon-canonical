@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 26,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1223/707_709650.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "14448eb63ce0da6460c0c1a499c25a968ddf40fdc3db1a4304721b9e16e03c90",
+      "bytes": 22889
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "ca074406bd4e2603a29779069be39b8e65d236868bd357f21e0d2005c9b4df34",
+      "bytes": 2621281
+    }
+  }
+}

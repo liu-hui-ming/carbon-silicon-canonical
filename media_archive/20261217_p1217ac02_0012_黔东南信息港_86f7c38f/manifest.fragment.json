@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 12,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1217/693400.shtml",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_黔东南信息港.md": {
+      "sha256": "c0d876f0ba831b093021236b34462b5542082dc5959104bdcc5b8eff729bf928",
+      "bytes": 15523
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_黔东南信息港_snapshot.png": {
+      "sha256": "2c3255f5cdc6e8ef86af82e84be0d58c7b9976a711a184de7464848cc8ae92d8",
+      "bytes": 1034644
+    }
+  }
+}

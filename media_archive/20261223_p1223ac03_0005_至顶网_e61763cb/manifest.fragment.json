@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case03",
+  "seq": 5,
+  "title": "碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1223/3210947.shtml",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记_至顶网.md": {
+      "sha256": "05daf0e6eb908ce95ce367ec9c75a399c83ac854c1b0f3f867e9bcc0a4fcba76",
+      "bytes": 36390
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库3｜AI事故审计的元审计机制：证据标尺、反身性审查与框架失效登记_至顶网_snapshot.png": {
+      "sha256": "f4a068f7bcd3cecf2f4a4ffcfaccefa0bbfc04fba44813bbbbdb8f51312454f0",
+      "bytes": 2188435
+    }
+  }
+}

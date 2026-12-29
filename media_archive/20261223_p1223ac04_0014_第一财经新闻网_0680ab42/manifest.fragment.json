@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 14,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261223/2723.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_第一财经新闻网.md": {
+      "sha256": "3813bdcfd94d2e5f5edba563bfcc5e686fe941c784cc3049460ac24fb2ae95a0",
+      "bytes": 406
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_第一财经新闻网_snapshot.png": {
+      "sha256": "d45bb6fba8ac4331667d894d43174f0dddadcb418b8073c62270bac0ec5e72c1",
+      "bytes": 1613201
+    }
+  }
+}

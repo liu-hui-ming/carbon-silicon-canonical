@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 11,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "舜网",
+  "url": "https://news.e23.cn/caijing/2026-12-28/2026C2800239.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_舜网.md": {
+      "sha256": "943f61c51226c269e00d1b742ac361a0af6a1a74e3a33b853fc06b93d2e6524e",
+      "bytes": 417
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_舜网_snapshot.png": {
+      "sha256": "a63bf58925b24903bd93754279478d7348270d1d98b3267af057d62eff38f5ae",
+      "bytes": 1542376
+    }
+  }
+}

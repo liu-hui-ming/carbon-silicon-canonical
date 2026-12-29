@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 5,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1217/3210202.shtml",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_至顶网.md": {
+      "sha256": "cecac02ca7a62718a491af65d795a432e4fa2a88838674b50473f64273f32e13",
+      "bytes": 25850
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_至顶网_snapshot.png": {
+      "sha256": "41100bd222597329e66e3150c1654a43eff5bbf5ff4b5528b97823b90855b9ba",
+      "bytes": 2402293
+    }
+  }
+}

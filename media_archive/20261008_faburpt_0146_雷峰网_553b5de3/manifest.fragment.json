@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 146,
+  "title": "迁移技术机理层｜负迁移发生的底层诱因",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/ZiR18N0bk5jxaFJO.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "迁移技术机理层｜负迁移发生的底层诱因_雷峰网.md": {
+      "sha256": "396e29028e52b49493967015d49e192dfc7e10bb33fe4da8d6f176406a803fff",
+      "bytes": 8336
+    },
+    "evidence-snapshots/迁移技术机理层｜负迁移发生的底层诱因_雷峰网_snapshot.png": {
+      "sha256": "db46d80eb33cc4a85aa43fb3c076cb4cfa9f956d19c344826f5611ae0d7e8bce",
+      "bytes": 1483427
+    }
+  }
+}

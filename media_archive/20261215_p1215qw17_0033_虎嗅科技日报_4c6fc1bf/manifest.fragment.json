@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 33,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37642.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_虎嗅科技日报.md": {
+      "sha256": "ca4084a1dc2a79ef0d58b8e4c258d92cf149f9a2dc8db38054915d59aec1941c",
+      "bytes": 24624
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_虎嗅科技日报_snapshot.png": {
+      "sha256": "53e4dca65af690854c802d98d90e2793ff7c07ad7abce5a3edd67193ea658c57",
+      "bytes": 1359638
+    }
+  }
+}

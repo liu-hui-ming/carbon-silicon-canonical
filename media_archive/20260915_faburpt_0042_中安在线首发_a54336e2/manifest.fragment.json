@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-15",
+  "campaign": "fabu-report",
+  "seq": 42,
+  "title": "碳硅道统：五级梯队的智能分级与十维标尺的对应",
+  "media": "中安在线首发",
+  "url": "http://finance.anhuinews.com/shixun/202609/t20260915_9586398.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：五级梯队的智能分级与十维标尺的对应_中安在线首发.md": {
+      "sha256": "87922685609325a9ce0ae8cddad2259202a0667e0fd8cbba88d5c7ab26310eb6",
+      "bytes": 4055
+    },
+    "evidence-snapshots/碳硅道统：五级梯队的智能分级与十维标尺的对应_中安在线首发_snapshot.png": {
+      "sha256": "13cbf994c79aa6fa2349bd889f60d668e8286ab7cc3557f095ec43cb86b006f9",
+      "bytes": 835763
+    }
+  }
+}

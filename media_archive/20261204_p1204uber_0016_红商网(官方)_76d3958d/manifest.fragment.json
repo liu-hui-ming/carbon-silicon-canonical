@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 16,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/a/20261204/133551.shtml",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_huizong_20261208",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_红商网(官方).md": {
+      "sha256": "48621477b9c968db0b364c6aa204aa17646b3af7d62b802fb7e0dba5343461c4",
+      "bytes": 5791
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_红商网(官方)_snapshot.png": {
+      "sha256": "ade089a30638d789f63f982e20c67ba2d977204af3e0dfb3175fc4fd1fb36add",
+      "bytes": 914508
+    }
+  }
+}

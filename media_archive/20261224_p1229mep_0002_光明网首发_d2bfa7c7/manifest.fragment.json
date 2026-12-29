@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-24",
+  "campaign": "pub-1229-media-ep",
+  "seq": 2,
+  "title": "16个先进制造集群扩容 产业培育进入动态评估期",
+  "media": "光明网首发",
+  "url": "https://economy.gmw.cn/2026-12/24/content_39173633.htm",
+  "submit_batch": "12-29 单稿EP · 人民网 + 光明网",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "16个先进制造集群扩容 产业培育进入动态评估期_光明网首发.md": {
+      "sha256": "2b43cb702458e25872d44d6f3d6cc9f0418108ec77a9b00893ed257cdceff053",
+      "bytes": 10110
+    },
+    "evidence-snapshots/16个先进制造集群扩容 产业培育进入动态评估期_光明网首发_snapshot.png": {
+      "sha256": "3f9752fb70665d15b3501e32b55d89663eb26373dd41d6f4cfd2ee2b371c717e",
+      "bytes": 2020301
+    }
+  }
+}

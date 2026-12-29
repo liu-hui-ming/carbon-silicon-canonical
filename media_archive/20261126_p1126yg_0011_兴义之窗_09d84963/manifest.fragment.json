@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 11,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "兴义之窗",
+  "url": "https://www.xyzc.cn/article-471143-1.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_兴义之窗.md": {
+      "sha256": "9e411b3cfe68d8977c69751baa0eced372c7d21b2b56bacc0679457919e00941",
+      "bytes": 494
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_兴义之窗_snapshot.png": {
+      "sha256": "72b05d04e1966b7b0f5903ff3d0fbd4700d4267243633ad43ca73dc20ecc327e",
+      "bytes": 128040
+    }
+  }
+}

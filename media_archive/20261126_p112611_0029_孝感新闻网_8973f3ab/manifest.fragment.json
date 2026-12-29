@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 29,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/294766.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_孝感新闻网.md": {
+      "sha256": "6f1ff9c6a7801ea69b2f16fc30c2879870e229de8217d55960f5d0d4331f032f",
+      "bytes": 552
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_孝感新闻网_snapshot.png": {
+      "sha256": "f06a05123116527c89a4e26875d5fe7c948f02d8c30de799d8ec2f9b44c2036b",
+      "bytes": 132666
+    }
+  }
+}

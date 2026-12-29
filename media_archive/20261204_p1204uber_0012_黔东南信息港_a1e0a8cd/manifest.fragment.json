@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 12,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "黔东南信息港",
+  "url": "http://www.qdn.cn/html/2026/hyzx_1204/672408.shtml",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_黔东南信息港.md": {
+      "sha256": "945b4ce45d8d1a07d41a9bfc7bade4bf13c4d0882239c5397a567f9809b1219e",
+      "bytes": 8011
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_黔东南信息港_snapshot.png": {
+      "sha256": "4bbfee5bb4e51f69ce59ddbc49895e5357366cb58f35a15b74fe9765bfe7ec33",
+      "bytes": 1155475
+    }
+  }
+}

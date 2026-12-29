@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-metrology2",
+  "seq": 16,
+  "title": "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1207/22768.html",
+  "submit_batch": "12月7号计量十大重点项目（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_IT专家网.md": {
+      "sha256": "dad379f82315634697b16a118a556e9d7e3f190ae9d1d6e68949dbef002c7059",
+      "bytes": 25200
+    },
+    "evidence-snapshots/碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_IT专家网_snapshot.png": {
+      "sha256": "275304fa698f8f0c24701f690652df2055869eceedcca222cc7f7ba61645bc7f",
+      "bytes": 1716796
+    }
+  }
+}

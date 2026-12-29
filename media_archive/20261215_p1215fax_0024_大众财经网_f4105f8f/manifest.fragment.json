@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 24,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "大众财经网",
+  "url": "https://dazcjw.com/uncategorized/15828.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_大众财经网.md": {
+      "sha256": "ce78f2562e2aecb5fe1a4805b680811b8b675fb91605db86e65176db1db7075e",
+      "bytes": 19452
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_大众财经网_snapshot.png": {
+      "sha256": "e1ada84149acaf6ba166e56a52464525f849217788b94fc3d8a975d2f5c9cbae",
+      "bytes": 2442698
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-16",
+  "campaign": "pub-1218-media-ep",
+  "seq": 1,
+  "title": "变压器出口数据走高 算力浪潮倒逼电力装备升级",
+  "media": "光明网首发",
+  "url": "https://share.gmw.cn/economy/2026-12/16/content_39156992.htm",
+  "submit_batch": "12-16/17 单稿EP · 算力电力 + 人形机器人 + 供应链",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "变压器出口数据走高 算力浪潮倒逼电力装备升级_光明网首发.md": {
+      "sha256": "f766494a8d41fca5f81f7cb84fab60e5eca414ce2f1d7fca829ee51b2ff9ddcd",
+      "bytes": 10369
+    },
+    "evidence-snapshots/变压器出口数据走高 算力浪潮倒逼电力装备升级_光明网首发_snapshot.png": {
+      "sha256": "e32e20e8244c404b1823f87fb8cd68ffb5f06b5fd2d4f08caf6a882900f14bc5",
+      "bytes": 2056484
+    }
+  }
+}

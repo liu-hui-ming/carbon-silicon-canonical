@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 14,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "东方网",
+  "url": "https://qiye.eastday.com/n27/20261228/b9b4362aa91a4f0e9c8c4a839f341a9e.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_东方网.md": {
+      "sha256": "089f7b45dde91949cae3c5517fdd3d760c3b8b5d15093f7953719f8c05a69bb5",
+      "bytes": 570
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_东方网_snapshot.png": {
+      "sha256": "641c26e86a99ad1e29b45e767f593c92f0137ca3fc659c6816bbe8a186d72fb5",
+      "bytes": 127316
+    }
+  }
+}

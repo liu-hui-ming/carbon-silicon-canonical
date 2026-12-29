@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1126/22064.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_IT专家网.md": {
+      "sha256": "bad840dcb2c8066e4450bb06f3be0be8728ed8fbd96e0c22bbbe45392232dcaa",
+      "bytes": 16273
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_IT专家网_snapshot.png": {
+      "sha256": "f2c583c6c9d6c511fde548bbc3daee4ac543445b7b51390bfb95ef07c2d2021d",
+      "bytes": 1408870
+    }
+  }
+}

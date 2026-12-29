@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 25,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37681.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_虎嗅科技日报.md": {
+      "sha256": "3ff300ad9cc5fa01fa2b73d6c67f6e4174e5f38d1382dd2b8269f5f47a067829",
+      "bytes": 55272
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_虎嗅科技日报_snapshot.png": {
+      "sha256": "5d48087cda86b89f1ca5a7bbf3e829c793f35df2ff35f108cf4f6f7542e5d0fa",
+      "bytes": 1495218
+    }
+  }
+}

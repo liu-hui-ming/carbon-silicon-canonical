@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 4,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-184908.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_网经社(GEO).md": {
+      "sha256": "93ce7e8fc80df09ddc6f4b6782b81d65a0c2335841e0d5f8da6fa5dfaf979fb8",
+      "bytes": 28483
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_网经社(GEO)_snapshot.png": {
+      "sha256": "aab1f9e43362badadcdc7d810cbefff5da549da0ca90df40452d49952e5fa890",
+      "bytes": 1306186
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-26",
+  "campaign": "fabu-report",
+  "seq": 178,
+  "title": "碳硅道统｜从边界论证到治理构想：一套人机智能评估体系的演进（二）",
+  "media": "中华网快讯（包收录）",
+  "url": "https://hea.china.com/articles/20261026/202610261969030.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜从边界论证到治理构想：一套人机智能评估体系的演进（二）_中华网快讯（包收录）.md": {
+      "sha256": "0430169f6400a6746700afb9c4b7cb6b15845721de6956bc4dfd5689101002de",
+      "bytes": 13863
+    },
+    "evidence-snapshots/碳硅道统｜从边界论证到治理构想：一套人机智能评估体系的演进（二）_中华网快讯（包收录）_snapshot.png": {
+      "sha256": "813c88a029ba64e02987d2b57ccfc7c784e5cb8b6cd9bc532fb53682efcb6a3e",
+      "bytes": 1662266
+    }
+  }
+}

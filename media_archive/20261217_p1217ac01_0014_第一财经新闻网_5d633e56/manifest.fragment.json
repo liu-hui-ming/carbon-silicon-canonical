@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 14,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "第一财经新闻网",
+  "url": "http://www.zgcaishang.cn/n/20261217/2707.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_第一财经新闻网.md": {
+      "sha256": "2a655056a27196e0d2dd15e833a2b1166ce77a78553a8fc0bace1db915c5f6e0",
+      "bytes": 375
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_第一财经新闻网_snapshot.png": {
+      "sha256": "7f0c47ac7c1ec9d38412799aacc8d884916567fc64f25da17485b24acf877a20",
+      "bytes": 1588296
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 33,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "中国经济新闻网",
+  "url": "https://new.cet.com.cn/cms/show-10677838.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_中国经济新闻网.md": {
+      "sha256": "e2942002dae0900a0cb44b0bae316d5c840abbe5c6df6d701087d472746e94e6",
+      "bytes": 404
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_中国经济新闻网_snapshot.png": {
+      "sha256": "8bdb5686c612f95933b2796ce39c19a466e1dba6c74188c2797dd6200ea991c2",
+      "bytes": 1482806
+    }
+  }
+}

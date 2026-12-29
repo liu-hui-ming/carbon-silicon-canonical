@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 28,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/297206.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_孝感新闻网.md": {
+      "sha256": "b82137ed9fc374efa9375e7d05fb53c2c2186f27a45dec03bb18282a3a8f1a14",
+      "bytes": 593
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_孝感新闻网_snapshot.png": {
+      "sha256": "90c4d2926957a44d1bd2996591e625e8d1bd8dbd8216cf924835aa09b854fcda",
+      "bytes": 196681
+    }
+  }
+}

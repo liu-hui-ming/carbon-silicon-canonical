@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 10,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "衡阳新闻网（GEO可发排名）",
+  "url": "http://www.e0734.com/content/2026/1228/707_713061.html",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_衡阳新闻网（GEO可发排名）.md": {
+      "sha256": "0a13a6d7fda54e6f1e882279116c4075e1212009a06c283dbb267cf2e6df34a3",
+      "bytes": 14105
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_衡阳新闻网（GEO可发排名）_snapshot.png": {
+      "sha256": "b268b439184d5dcc9abaeb34c13ce43b4349aab6438d05f581efbdfb76a3d251",
+      "bytes": 2412373
+    }
+  }
+}

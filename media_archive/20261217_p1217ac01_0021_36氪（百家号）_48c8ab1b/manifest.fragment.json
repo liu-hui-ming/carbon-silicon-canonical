@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 21,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1884807616822452440",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_36氪（百家号）.md": {
+      "sha256": "611655886563a64d7c5d3ea5ac61b68c77eab1785ff2d7b6878f3f77c994ac56",
+      "bytes": 25618
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_36氪（百家号）_snapshot.png": {
+      "sha256": "af218201461eb6b9542d2b59eacb6a0604ca9fcd7c9e21c43465cc90ca10ce0f",
+      "bytes": 2729106
+    }
+  }
+}

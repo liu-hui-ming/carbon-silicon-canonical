@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber2",
+  "seq": 9,
+  "title": "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423976.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_自动化网(GEO).md": {
+      "sha256": "f8869c08df91090f39469eba55861b0b2fae3d5d15e9ad38a883a1c31af8d8ab",
+      "bytes": 422
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案：竞速之下，如何守住AI测试的安全底线_自动化网(GEO)_snapshot.png": {
+      "sha256": "03301777195f7a63b66fa6c4a56b5bc774d711248c200461a88e48772745eb57",
+      "bytes": 1837673
+    }
+  }
+}

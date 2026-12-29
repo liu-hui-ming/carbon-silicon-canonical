@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case02",
+  "seq": 3,
+  "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+  "media": "CSDN科技（包收录）",
+  "url": "https://blog.csdn.net/2601_95667107/article/details/172686567?sharetype=blogdetail&sharerId=172686567&sharerefer=PC&sharesource=2601_95667107&spm=1011.2480.3001.8118",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_CSDN科技（包收录）.md": {
+      "sha256": "706051a9bac3c0bd1d4c43cfd1d98f781237b23c498aa57fd99f28c998cf70bd",
+      "bytes": 530
+    },
+    "evidence-snapshots/碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式_CSDN科技（包收录）_snapshot.png": {
+      "sha256": "4b47c6391349b4876d5676e5ca17aae8993f31161587c0a3bcdcd7bc29de2231",
+      "bytes": 86314
+    }
+  }
+}

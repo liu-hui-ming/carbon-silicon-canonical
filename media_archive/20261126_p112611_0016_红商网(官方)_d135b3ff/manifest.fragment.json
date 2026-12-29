@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 16,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "红商网(官方)",
+  "url": "http://www.redsh.com/a/20261126/103030.shtml",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_红商网(官方).md": {
+      "sha256": "9154cd3bd98c7b2a13592b9500a25dde5528a195ade50928e9a9df8f055200c8",
+      "bytes": 31170
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_红商网(官方)_snapshot.png": {
+      "sha256": "999653a2df0c3c57cc5bd2886220f55b9cd9c66900e4353b32bd4cc5f752e9de",
+      "bytes": 949915
+    }
+  }
+}

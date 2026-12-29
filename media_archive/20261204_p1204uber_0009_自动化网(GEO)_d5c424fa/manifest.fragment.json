@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 9,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/423978.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_自动化网(GEO).md": {
+      "sha256": "7b083e873e7512f273f3bf03befad56f312897db17716c349e21b3ba0567f28b",
+      "bytes": 411
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_自动化网(GEO)_snapshot.png": {
+      "sha256": "a63aefb708055ed96e99643880e3d090b276e091bd21996e24f56e07c77f9757",
+      "bytes": 1943391
+    }
+  }
+}

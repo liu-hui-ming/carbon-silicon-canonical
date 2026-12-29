@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-16",
+  "campaign": "fabu-report",
+  "seq": 68,
+  "title": "碳硅道统：紫微几何的三圈层拓扑与90公律的推导链",
+  "media": "中国经济新闻网（资讯速递）",
+  "url": "https://www.cet.com.cn/zhpd/zxsdv2/10560349.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：紫微几何的三圈层拓扑与90公律的推导链_中国经济新闻网（资讯速递）.md": {
+      "sha256": "fb8c21c92d34af26b383d94e65fefba1b59a49691ffc9f1cbea22a8a67e61c9d",
+      "bytes": 4952
+    },
+    "evidence-snapshots/碳硅道统：紫微几何的三圈层拓扑与90公律的推导链_中国经济新闻网（资讯速递）_snapshot.png": {
+      "sha256": "451ce50e2811b21f2627a9b2ee69ecf9596353105a410021937265e0ea405edd",
+      "bytes": 1166126
+    }
+  }
+}

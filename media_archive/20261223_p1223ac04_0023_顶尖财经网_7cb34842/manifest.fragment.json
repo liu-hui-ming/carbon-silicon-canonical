@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 23,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2113.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_顶尖财经网.md": {
+      "sha256": "3dbd80703cf5f5f3cebf17e8d98c1b7cf04d444e1b03aaedc0723afb222d7c96",
+      "bytes": 49681
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_顶尖财经网_snapshot.png": {
+      "sha256": "985f966971910f3f4879ab44778881e0dcf68fd3711f5ce1085b3b4ee4d6f7d8",
+      "bytes": 1442762
+    }
+  }
+}

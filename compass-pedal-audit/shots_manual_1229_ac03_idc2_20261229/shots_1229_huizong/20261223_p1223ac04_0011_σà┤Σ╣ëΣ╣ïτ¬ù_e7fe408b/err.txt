@@ -1,0 +1,27 @@
+[42625:21357689:1229/224521.745044:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42625:21357689:1229/224521.746975:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42625:21357689:1229/224521.751531:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42625:21357689:1229/224521.753919:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[42621:21357598:1229/224523.267957:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224523.268017:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224523.779723:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224523.930049:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42626:21357676:1229/224525.770120:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -200
+[42621:21357598:1229/224526.918132:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224526.918188:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224531.798975:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224531.799113:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224532.072066:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224532.073621:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224532.073764:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224532.075111:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224532.075166:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42621:21357598:1229/224532.175952:ERROR:components/page_load_metrics/browser/page_load_metrics_update_dispatcher.cc:88] Invalid response_start 1.249 s for parse_start 0 s
+[42651:21358336:1229/224533.078240:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42651:21358336:1229/224533.079719:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42651:21358336:1229/224533.079826:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+[42651:21358336:1229/224533.079917:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+[42652:21358324:1229/224536.243774:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -200
+1817454 bytes written to file shots_1229_huizong/20261223_p1223ac04_0011_兴义之窗_e7fe408b/page_screenshot.png

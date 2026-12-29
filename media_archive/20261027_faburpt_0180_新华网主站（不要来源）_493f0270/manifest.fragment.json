@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-27",
+  "campaign": "fabu-report",
+  "seq": 180,
+  "title": "智能体规模化前，先解决\"谁在行动\"",
+  "media": "新华网主站（不要来源）",
+  "url": "https://www.news.cn/shshpd/20261027/011d9f8f2b6e4e728ac5b4b8a5277eb4/c.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "智能体规模化前，先解决_谁在行动__新华网主站（不要来源）.md": {
+      "sha256": "d5b45555d1d7842eca9136f935d50ece64933afc71a4efa23e6da2cb626c65c4",
+      "bytes": 4069
+    },
+    "evidence-snapshots/智能体规模化前，先解决_谁在行动__新华网主站（不要来源）_snapshot.png": {
+      "sha256": "95ac70a53dc8759bfc516b97963cf52c752658cdacea80aa4f6ae4271e408a0a",
+      "bytes": 1011458
+    }
+  }
+}

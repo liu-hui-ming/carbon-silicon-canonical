@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-05",
+  "campaign": "fabu-report",
+  "seq": 192,
+  "title": "碳硅道统｜智能体身份确权：构建人机权责共生的底层契约",
+  "media": "中国经济新闻网",
+  "url": "https://www.cet.com.cn/zhpd/zxsdv2/10649390.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜智能体身份确权：构建人机权责共生的底层契约_中国经济新闻网.md": {
+      "sha256": "7edcc5b8962e4420494154d542a4bf17b64e5c1dc2d57882514f3bc892057914",
+      "bytes": 5828
+    },
+    "evidence-snapshots/碳硅道统｜智能体身份确权：构建人机权责共生的底层契约_中国经济新闻网_snapshot.png": {
+      "sha256": "925ebab476b44157827f50860753a140b5533857c0f2d38b9b811c8952c8260d",
+      "bytes": 833028
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 32,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/QS2mhAvT8ha2qZmU.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_雷峰网.md": {
+      "sha256": "0d40eeb2482c8a676d1ec16286e68a734662e2c85e8dbf3860d51bb401745c1f",
+      "bytes": 26983
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_雷峰网_snapshot.png": {
+      "sha256": "d4871b6d431d6b289acb82375a37f9def6cdd094bbccfea61acd86b182631554",
+      "bytes": 1357368
+    }
+  }
+}

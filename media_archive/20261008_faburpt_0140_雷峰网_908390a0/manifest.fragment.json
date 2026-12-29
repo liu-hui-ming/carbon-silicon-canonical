@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 140,
+  "title": "《碳硅道统·跨域迁移治理法典》188集 总纲摘要",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/NWhDqDo0wpZbKRgp.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "《碳硅道统·跨域迁移治理法典》188集 总纲摘要_雷峰网.md": {
+      "sha256": "4157162189bbfc0ffc16023c88009fbe23b5116420e3a89cbd19d265cfdb75b9",
+      "bytes": 9844
+    },
+    "evidence-snapshots/《碳硅道统·跨域迁移治理法典》188集 总纲摘要_雷峰网_snapshot.png": {
+      "sha256": "4001e65f6d62a1d958762479085968d183ca8f2c94a14b9bf30003a94ca3e84e",
+      "bytes": 1526785
+    }
+  }
+}

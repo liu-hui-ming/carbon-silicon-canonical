@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 17,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "大王财经",
+  "url": "https://www.kingcaijing.com/mingjia/19708.html",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_大王财经.md": {
+      "sha256": "d61180c23ef00ed973b7f303b538bdc0b728fabe1d954db8e7ccf545c34fa734",
+      "bytes": 501
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_大王财经_snapshot.png": {
+      "sha256": "ace90dfde34e558413eb10d1d94ed9a80eb3a202c9efdc53152aa346b3f25616",
+      "bytes": 779738
+    }
+  }
+}

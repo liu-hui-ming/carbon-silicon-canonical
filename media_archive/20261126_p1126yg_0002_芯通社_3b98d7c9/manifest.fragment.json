@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-yuangen",
+  "seq": 2,
+  "title": "碳硅道统｜全维推演（1+2）‑元根‑十六观面",
+  "media": "芯通社",
+  "url": "https://www.semiwebs.com/11473.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1+2）‑元根‑十六观面_芯通社.md": {
+      "sha256": "66427042b50a9c44627b7d7f602165e628aec2a023f02cc7e7244cd58da49955",
+      "bytes": 11210
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1+2）‑元根‑十六观面_芯通社_snapshot.png": {
+      "sha256": "1409e6dcbbabd021936138f6b51f7e6b3eeb1d4e0a548b826120384a657e6faa",
+      "bytes": 1852342
+    }
+  }
+}

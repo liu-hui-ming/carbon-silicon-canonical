@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 24,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "大众财经网",
+  "url": "https://dazcjw.com/qiye-dongtai/14002.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_大众财经网.md": {
+      "sha256": "2eee7886d565441dd1d9fe9ba8d965e8aabb49017f48f4ae421dd923350eb488",
+      "bytes": 19823
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_大众财经网_snapshot.png": {
+      "sha256": "9331a416d4b50465990c6e1898c0017bc054db7e32c535b65a7c15059ed5c891",
+      "bytes": 2454600
+    }
+  }
+}

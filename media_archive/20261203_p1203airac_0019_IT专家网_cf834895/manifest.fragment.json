@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-case",
+  "seq": 19,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1204/22625.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_IT专家网.md": {
+      "sha256": "91a28b064ce330535577fca6ef96e0e1211b417542180d9a507823cdc877eae3",
+      "bytes": 20081
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_IT专家网_snapshot.png": {
+      "sha256": "31c36f3b68fbfb6db05192f71dc0b20fb155c6ea9d859473afa128c8b9b9c2fe",
+      "bytes": 1636432
+    }
+  }
+}

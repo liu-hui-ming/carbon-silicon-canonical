@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 25,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37683.html",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_虎嗅科技日报.md": {
+      "sha256": "1167d054f18e54095cd127b4d665eaa7f830a6f79e07f836e4ec2fde97e9e455",
+      "bytes": 30172
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_虎嗅科技日报_snapshot.png": {
+      "sha256": "bb0feacb38d8750b87c5b2b1b57361a70fb222baab3be44beace6e02f8563690",
+      "bytes": 1458136
+    }
+  }
+}

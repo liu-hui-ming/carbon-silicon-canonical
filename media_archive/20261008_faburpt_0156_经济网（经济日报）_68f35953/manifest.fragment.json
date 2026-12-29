@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-10-08",
+  "campaign": "fabu-report",
+  "seq": 156,
+  "title": "碳硅道统·跨域迁移治理法典",
+  "media": "经济网（经济日报）",
+  "url": "http://www.jingji.com.cn/zxxx/202610/t20261008_3249888.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统·跨域迁移治理法典_经济网（经济日报）.md": {
+      "sha256": "ff3173f79cf2fce04470fde9e6918196c18046ebd5273c0ee4175f9bbb59110f",
+      "bytes": 414
+    },
+    "evidence-snapshots/碳硅道统·跨域迁移治理法典_经济网（经济日报）_snapshot.png": {
+      "sha256": "810d70bcea0c59ae0bdad7e260af29480e14b7f3f5f9cf6cfa16fa822be28ef9",
+      "bytes": 82921
+    }
+  }
+}

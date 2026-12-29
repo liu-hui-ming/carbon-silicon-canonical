@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-14",
+  "campaign": "fabu-report",
+  "seq": 25,
+  "title": "碳硅道统：十维标尺的模型度量",
+  "media": "中国工业新闻网 (中国工业报)首发",
+  "url": "https://www.cinn.cn/hz/2026/09-14/LkvjVwOk.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：十维标尺的模型度量_中国工业新闻网 (中国工业报)首发.md": {
+      "sha256": "205798d6860fa6f65d35d654e65295cff0cf3755202e46e2abab174c4cda39e6",
+      "bytes": 6839
+    },
+    "evidence-snapshots/碳硅道统：十维标尺的模型度量_中国工业新闻网 (中国工业报)首发_snapshot.png": {
+      "sha256": "2ac79c93691bb7bb38fb00eca78094262cc7dae34f39bdca85d5688f4efb689e",
+      "bytes": 1524985
+    }
+  }
+}

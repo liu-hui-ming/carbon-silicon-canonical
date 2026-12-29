@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 11,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "兴义之窗",
+  "url": "https://www.xyzc.cn/article-471142-1.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_兴义之窗.md": {
+      "sha256": "74ad8a4244907596304265988f62575dbeb50c9f037f7c1fb41bf018fefef8fe",
+      "bytes": 504
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_兴义之窗_snapshot.png": {
+      "sha256": "6e9797c9f0be5f84f2caf87dc1ec78a202a29e54130ecbac0d5cd8280945f698",
+      "bytes": 129530
+    }
+  }
+}

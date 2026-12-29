@@ -1,0 +1,79 @@
+{
+  "note": "不采集（创立人裁定 2026-12-09）",
+  "urls": [
+    "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1176&admin_id=2",
+    "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1177&admin_id=2",
+    "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1178&admin_id=2",
+    "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1179&admin_id=2",
+    "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1180&admin_id=2",
+    "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1181&admin_id=2",
+    "https://portal.sina.com.hk/finance/marketersmedianewswire/marketersmedia/2026/11/10/1982904/hidden-pitfall-in-euv-multilayer-lifetime-evaluation-the-missing-long%25e2%2580%2591term-steady%25e2%2580%2591state-reference-baseline/",
+    "https://www.xgnews.cn/p/295559.html"
+  ],
+  "removed": [
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1176&admin_id=2",
+      "error": {
+        "folder": "20260916_faburpt_0052_中国经济导报（世纪出版社）_3e6f06b5",
+        "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cmlhw.com/?m=home&c=View&a=index&aid=1176&admin_id=2\nCall log:\n  - navigating to \"http://www.cmlhw.com/?m=home&c=View&a=index&aid=1176&admin_id=2\", waiting until \"commit\"\n"
+      }
+    },
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1181&admin_id=2",
+      "error": {
+        "folder": "20260916_faburpt_0053_中国经济导报（世纪出版社）_6e31db39",
+        "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cmlhw.com/?m=home&c=View&a=index&aid=1181&admin_id=2\nCall log:\n  - navigating to \"http://www.cmlhw.com/?m=home&c=View&a=index&aid=1181&admin_id=2\", waiting until \"commit\"\n"
+      }
+    },
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1177&admin_id=2",
+      "error": {
+        "folder": "20260916_faburpt_0054_中国经济导报（世纪出版社）_119c07fb",
+        "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cmlhw.com/?m=home&c=View&a=index&aid=1177&admin_id=2\nCall log:\n  - navigating to \"http://www.cmlhw.com/?m=home&c=View&a=index&aid=1177&admin_id=2\", waiting until \"commit\"\n"
+      }
+    },
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1180&admin_id=2",
+      "error": {
+        "folder": "20260916_faburpt_0055_中国经济导报（世纪出版社）_fb4f94b9",
+        "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cmlhw.com/?m=home&c=View&a=index&aid=1180&admin_id=2\nCall log:\n  - navigating to \"http://www.cmlhw.com/?m=home&c=View&a=index&aid=1180&admin_id=2\", waiting until \"commit\"\n"
+      }
+    },
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1178&admin_id=2",
+      "error": {
+        "folder": "20260916_faburpt_0056_中国经济导报（世纪出版社）_4d14a865",
+        "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cmlhw.com/?m=home&c=View&a=index&aid=1178&admin_id=2\nCall log:\n  - navigating to \"http://www.cmlhw.com/?m=home&c=View&a=index&aid=1178&admin_id=2\", waiting until \"commit\"\n"
+      }
+    },
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "http://www.cmlhw.com/?m=home&c=View&a=index&aid=1179&admin_id=2",
+      "error": {
+        "folder": "20260916_faburpt_0057_中国经济导报（世纪出版社）_d2b841f4",
+        "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.cmlhw.com/?m=home&c=View&a=index&aid=1179&admin_id=2\nCall log:\n  - navigating to \"http://www.cmlhw.com/?m=home&c=View&a=index&aid=1179&admin_id=2\", waiting until \"commit\"\n"
+      }
+    },
+    {
+      "state": "media-archive-fabu-report.state.json",
+      "url": "https://portal.sina.com.hk/finance/marketersmedianewswire/marketersmedia/2026/11/10/1982904/hidden-pitfall-in-euv-multilayer-lifetime-evaluation-the-missing-long%25e2%2580%2591term-steady%25e2%2580%2591state-reference-baseline/",
+      "error": {
+        "folder": "20261111_faburpt_0207_新浪网香港_550ee0ea",
+        "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://portal.sina.com.hk/finance/marketersmedianewswire/marketersmedia/2026/11/10/1982904/hidden-pitfall-in-euv-multilayer-lifetime-evaluation-the-missing-long%25e2%2580%2591term-steady%25e2%2580%2591state-reference-baseline/\nCall log:\n  - navigating to \"https://portal.sina.com.hk/finance/marketersmedianewswire/marketersmedia/2026/11/10/1982904/hidden-pitfall-in-euv-multilayer-lifetime-evaluation-the-missing-long%25e2%2580%2591term-steady%25e2%2580%2"
+      }
+    },
+    {
+      "state": "media-archive-pub-1204-1100-uber.state.json",
+      "url": "https://www.xgnews.cn/p/295559.html",
+      "error": {
+        "folder": "20261204_p1204uber_0029_孝感新闻网_b6333331",
+        "error": "Page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://www.xgnews.cn/p/295559.html\", waiting until \"commit\"\n"
+      }
+    }
+  ]
+}

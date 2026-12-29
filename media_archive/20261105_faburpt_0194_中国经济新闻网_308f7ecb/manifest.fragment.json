@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-05",
+  "campaign": "fabu-report",
+  "seq": 194,
+  "title": "碳硅道统｜审计存证：为智能体搭建独立可信的责任闭环",
+  "media": "中国经济新闻网",
+  "url": "https://www.cet.com.cn/wzsy/cyzx/10649482.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜审计存证：为智能体搭建独立可信的责任闭环_中国经济新闻网.md": {
+      "sha256": "b3f77618baa3bdb321f63d8ab588ef81af3c451f36d75bccf89a66672b498cb0",
+      "bytes": 5302
+    },
+    "evidence-snapshots/碳硅道统｜审计存证：为智能体搭建独立可信的责任闭环_中国经济新闻网_snapshot.png": {
+      "sha256": "d149cc787b1181644b34a0926c47a6378e66bc15e2fde4a3bc5d83dbdc9e1712",
+      "bytes": 1500703
+    }
+  }
+}

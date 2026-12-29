@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-06",
+  "campaign": "fabu-report",
+  "seq": 197,
+  "title": "碳硅道统｜动态授权：在委托流转中守住智能体的意图边界",
+  "media": "红商网",
+  "url": "http://www.redsh.com/a/20261106/013228.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet3",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜动态授权：在委托流转中守住智能体的意图边界_红商网.md": {
+      "sha256": "9d04641be8b4cbe340d98652dd4a22924f49058ac33367a022315c3a1bb6681d",
+      "bytes": 4072
+    },
+    "evidence-snapshots/碳硅道统｜动态授权：在委托流转中守住智能体的意图边界_红商网_snapshot.png": {
+      "sha256": "3eb92edd9f3be28ced8c87d2f6a78bf76d9cf37ed9465b2aa69988aafa3d580f",
+      "bytes": 933660
+    }
+  }
+}

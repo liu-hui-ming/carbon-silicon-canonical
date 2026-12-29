@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-29",
+  "campaign": "pub-1229-media-ep",
+  "seq": 1,
+  "title": "启元机器人个人机器人实现万台下线",
+  "media": "人民网转载",
+  "url": "https://app.people.cn/h5/detail/normal/7154632204928000",
+  "submit_batch": "12-29 单稿EP · 人民网 + 光明网",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "启元机器人个人机器人实现万台下线_人民网转载.md": {
+      "sha256": "a71c7c3f40840c2f354f9574a9f059892fcdcce4ccee487abf20dee567240b4a",
+      "bytes": 3079
+    },
+    "evidence-snapshots/启元机器人个人机器人实现万台下线_人民网转载_snapshot.png": {
+      "sha256": "71562dbc6bda894792058179342296c5fce2180fd963f7b8c1e397308a8f2945",
+      "bytes": 898904
+    }
+  }
+}

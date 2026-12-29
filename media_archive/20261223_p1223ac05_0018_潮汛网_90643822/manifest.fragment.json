@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 18,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/01tljqc7",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_潮汛网.md": {
+      "sha256": "023718d663a8c25dd8b7990222e61c7c1a2d9aa0af6ee270ba018cc025036233",
+      "bytes": 850
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_潮汛网_snapshot.png": {
+      "sha256": "3c05e34c2ce7abccf109c5d965f057d061a96ae29be7b926d5ea058f8eff6ce2",
+      "bytes": 1522479
+    }
+  }
+}

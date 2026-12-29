@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-case",
+  "seq": 1,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "赛迪网首发",
+  "url": "https://www.ccidnet.com/cpfwyjs/1134483.jhtml",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "manual_zip_shots_huizong_20261208",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_赛迪网首发.md": {
+      "sha256": "4a8b53c57887b417b7b64c9e29109f0b3b2212cfa14cf318144fc965f7127356",
+      "bytes": 10215
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_赛迪网首发_snapshot.png": {
+      "sha256": "8d6e63d7ded1aee4c2902763062fcedf9f0d4bb954274dd5077bac9800cf7c6d",
+      "bytes": 1194309
+    }
+  }
+}

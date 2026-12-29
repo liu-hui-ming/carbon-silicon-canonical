@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-08",
+  "campaign": "pub-1208-qw16",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（16）：基础研究——文明的认知根系",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-08/172053844",
+  "submit_batch": "12月8号11:00发布媒体执行清单·全维推演（16）",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（16）：基础研究——文明的认知根系_CSDN.md": {
+      "sha256": "b875df8755fc0ecf13699bd33c21a8526522a40252969d8a528e52c62d172035",
+      "bytes": 27629
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（16）：基础研究——文明的认知根系_CSDN_snapshot.png": {
+      "sha256": "20b06a333792ecc9df5e887036d55e96e0c35fef840e5d4b454169a56eac2bdb",
+      "bytes": 1731089
+    }
+  }
+}

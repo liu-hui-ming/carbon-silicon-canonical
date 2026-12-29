@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 6,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "欧洲网",
+  "url": "http://www.peoplols.com/zixun/1961.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_欧洲网.md": {
+      "sha256": "b693d1191a72f569217122a44c10f0215e2b82e48ea3a006048335602f7ea53f",
+      "bytes": 17564
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_欧洲网_snapshot.png": {
+      "sha256": "40a0e47eb3d500dfad70feb73461605314beee4e559d405aa5c50cc9b2865119",
+      "bytes": 1652070
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "ep-gmw-quantum-1207",
+  "seq": 1,
+  "title": "从样机到商用交付：国产量子计算机重塑高端算力产业经济版图",
+  "media": "光明网首发",
+  "url": "https://economy.gmw.cn/2026-12/07/content_39142669.htm",
+  "submit_batch": "光明网经济首发 · 国产量子计算机",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "从样机到商用交付：国产量子计算机重塑高端算力产业经济版图_光明网首发.md": {
+      "sha256": "b4da7ed3c8fab0e5fe88c40cbbc2f32e279eb0bab19ef74f18ce54545dbb7356",
+      "bytes": 10092
+    },
+    "evidence-snapshots/从样机到商用交付：国产量子计算机重塑高端算力产业经济版图_光明网首发_snapshot.png": {
+      "sha256": "2d871a4b5cca5fc3472de728b37ff53f0f8e9f91b1c8e0f835cc6c4ebaf28109",
+      "bytes": 2066487
+    }
+  }
+}

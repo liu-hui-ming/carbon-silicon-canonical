@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 18,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/r1bzrl8f",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_潮汛网.md": {
+      "sha256": "088bb7e4ee48115b3f54d8c5d28439b6bf1430c204600fc8d354815b9015f3b8",
+      "bytes": 374
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_潮汛网_snapshot.png": {
+      "sha256": "7026e383d7c9eb4da0ba09aa7af04c49ddb8395961e9068d2ce17dcee549c09b",
+      "bytes": 655981
+    }
+  }
+}

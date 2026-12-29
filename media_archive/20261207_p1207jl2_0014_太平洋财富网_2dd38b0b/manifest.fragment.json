@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-metrology2",
+  "seq": 14,
+  "title": "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）",
+  "media": "太平洋财富网",
+  "url": "http://www.pcfortuna.com.cn/news/202612/072103.html",
+  "submit_batch": "12月7号计量十大重点项目（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_太平洋财富网.md": {
+      "sha256": "b661e2bcee27bab72d47707feb036c019cff599fe27591b43669599c5d6a04ba",
+      "bytes": 16777
+    },
+    "evidence-snapshots/碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_太平洋财富网_snapshot.png": {
+      "sha256": "d3bf615853a4fce3119ecc97ec7611d063e30a6cb4b7c68ae5571ea236176a58",
+      "bytes": 1553256
+    }
+  }
+}

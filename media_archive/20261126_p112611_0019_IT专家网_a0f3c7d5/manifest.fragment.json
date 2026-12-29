@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 19,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "IT专家网",
+  "url": "http://www.ctocio.net.cn/zonghe/2026/1126/22062.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_IT专家网.md": {
+      "sha256": "0a9ac048fdfeae06fa0075e75914c07a8ac67afabb53408728380c9a91c04af1",
+      "bytes": 31507
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_IT专家网_snapshot.png": {
+      "sha256": "8b20df2e8558afa10ea7234500a2816b7b0b02ae4bdbedb9a80ce37691ffc0ef",
+      "bytes": 1436272
+    }
+  }
+}

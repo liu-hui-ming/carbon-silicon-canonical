@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 10,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "新讯网",
+  "url": "http://www.eo-chlna.com.cn/news/261126/3058.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_fourbatch_20261129",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_新讯网.md": {
+      "sha256": "c3c91ef8832826edc78c02d9ecd5213d7ee1dad8c4681308ae4a0e35fe4893fa",
+      "bytes": 5582
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_新讯网_snapshot.png": {
+      "sha256": "6dc3c2749c0f67731246b1c1eee85d2e74c771b4c3f7bf2f68d73950d70682f5",
+      "bytes": 904827
+    }
+  }
+}

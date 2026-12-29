@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-22",
+  "campaign": "fabu-report",
+  "seq": 110,
+  "title": "统筹发展与安全：青年科技人才须厘清人工智能“模拟”与“本源”的边界",
+  "media": "学习强国（中国教育出版网）",
+  "url": "https://article.xuexi.cn/articles/index.html?art_id=16150821022121946423&item_id=16150821022121946423&study_style_id=feeds_opaque&pid=&ptype=-1&source=share&share_to=wx_single",
+  "submit_batch": "碳硅道统-发布报表·Sheet2",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "统筹发展与安全：青年科技人才须厘清人工智能“模拟”与“本源”的边界_学习强国（中国教育出版网）.md": {
+      "sha256": "e8f0dad27debb50bdb0cf22a27574d78eebd09b6ab3ed1275ab07afdc2bd489d",
+      "bytes": 3110
+    },
+    "evidence-snapshots/统筹发展与安全：青年科技人才须厘清人工智能“模拟”与“本源”的边界_学习强国（中国教育出版网）_snapshot.png": {
+      "sha256": "6ae334174d4893ccb2d027934309dd51a4e084ea019522d2b5e385c537b8727c",
+      "bytes": 470549
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-11",
+  "campaign": "fabu-report",
+  "seq": 9,
+  "title": "碳硅道统：五级梯队的智能分级与十维标尺的对应",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/GnvSuKkQXe3JRPJE.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：五级梯队的智能分级与十维标尺的对应_雷峰网.md": {
+      "sha256": "745ad06623841c1ecb01ead9361a7d14c0fde5c882370da3fa9b43951b6a215f",
+      "bytes": 5574
+    },
+    "evidence-snapshots/碳硅道统：五级梯队的智能分级与十维标尺的对应_雷峰网_snapshot.png": {
+      "sha256": "0bcaf43b2c97f43c2b6bb51bee55ae965256ce24f3a3bc859c3c08af017e8625",
+      "bytes": 1550927
+    }
+  }
+}

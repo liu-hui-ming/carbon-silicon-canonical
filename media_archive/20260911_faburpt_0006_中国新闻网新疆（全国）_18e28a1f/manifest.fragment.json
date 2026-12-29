@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-11",
+  "campaign": "fabu-report",
+  "seq": 6,
+  "title": "碳硅道统：归零稳态的系统边界 | 边界先行确立，架构随之收敛",
+  "media": "中国新闻网新疆（全国）",
+  "url": "http://www.xj.chinanews.com.cn/kejiao/2026-09-11/detail-ihfizwvu6757948.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：归零稳态的系统边界 _ 边界先行确立，架构随之收敛_中国新闻网新疆（全国）.md": {
+      "sha256": "3164e0720ce74c60f6587ff8b1fb1135bf05bb3f95cd6ee1a475704060951208",
+      "bytes": 5876
+    },
+    "evidence-snapshots/碳硅道统：归零稳态的系统边界 _ 边界先行确立，架构随之收敛_中国新闻网新疆（全国）_snapshot.png": {
+      "sha256": "91d7d49270b7700487cb8c0934993fc70cbae47e6fd86cd5a41e49d16c7fff84",
+      "bytes": 2061101
+    }
+  }
+}

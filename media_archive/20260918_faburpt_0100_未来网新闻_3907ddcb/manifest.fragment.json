@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-18",
+  "campaign": "fabu-report",
+  "seq": 100,
+  "title": "【碳硅道统研判】划清人工智能模拟智能与本源觉知边界 构建可量化AI治理新范式",
+  "media": "未来网新闻",
+  "url": "https://news.k618.cn/finance/money/202609/t20260918_20059601.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "【碳硅道统研判】划清人工智能模拟智能与本源觉知边界 构建可量化AI治理新范式_未来网新闻.md": {
+      "sha256": "2cae7f185384588b695c2a2efad2c9a4b5fd8f980c0d880f3ec5d708ebbc72af",
+      "bytes": 10230
+    },
+    "evidence-snapshots/【碳硅道统研判】划清人工智能模拟智能与本源觉知边界 构建可量化AI治理新范式_未来网新闻_snapshot.png": {
+      "sha256": "30c518d3313fb4a980bf8da83fb69f878ec0e429de16d95c38c0ea4b461fc033",
+      "bytes": 1088891
+    }
+  }
+}

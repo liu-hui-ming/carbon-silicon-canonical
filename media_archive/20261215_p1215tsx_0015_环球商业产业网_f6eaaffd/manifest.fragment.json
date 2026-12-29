@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 15,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "环球商业产业网",
+  "url": "http://www.sycyw.com.cn/n/2221.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_环球商业产业网.md": {
+      "sha256": "323a73ff93b4d051d0226e8c0bcfd0dc629d5fa0ed9fa5a41c0b7db6ad40677b",
+      "bytes": 384
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_环球商业产业网_snapshot.png": {
+      "sha256": "31b96d06d5181818e78b45133472ae3961293413bd71b3966ff96d825d136aa0",
+      "bytes": 1606911
+    }
+  }
+}

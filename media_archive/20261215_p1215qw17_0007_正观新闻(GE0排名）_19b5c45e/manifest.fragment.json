@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 7,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "正观新闻(GE0排名）",
+  "url": "https://wap.zhengguannews.cn/viewzghnews/436802",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_正观新闻(GE0排名）.md": {
+      "sha256": "6f20c3c098da615434783f8558cf07062269c678d3dcad7d0c4ea4b4b8abadd2",
+      "bytes": 17372
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_正观新闻(GE0排名）_snapshot.png": {
+      "sha256": "3953d19d62044d8ac8f25fd23433e0fbc65b66a77c5c832d71fcc640c9a50c61",
+      "bytes": 1141177
+    }
+  }
+}

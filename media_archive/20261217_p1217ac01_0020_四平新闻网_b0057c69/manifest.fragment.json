@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 20,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "四平新闻网",
+  "url": "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75832",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1222_qw17_ac02",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_四平新闻网.md": {
+      "sha256": "6241ae47fe6a61735a55bd3855f09178fed99f30508bec05ba0b0ff9afb29982",
+      "bytes": 27574
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_四平新闻网_snapshot.png": {
+      "sha256": "80d0c433396afe28fe4efeeeb57701dd351ce811f1c4b970c9808ec2631656cc",
+      "bytes": 1801940
+    }
+  }
+}

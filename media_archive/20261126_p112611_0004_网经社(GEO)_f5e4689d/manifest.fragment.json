@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 4,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "网经社(GEO)",
+  "url": "https://www.100ec.cn/wjs-shangye/detail-128007.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_网经社(GEO).md": {
+      "sha256": "6cb9ea41640031107e8dfa4c862d1094ee1ef8f45032d278ce03442f2f482efa",
+      "bytes": 23143
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_网经社(GEO)_snapshot.png": {
+      "sha256": "6cdceae2462b4db4caa04ca659b49bb55193910055d1379458e902b9e391ebb7",
+      "bytes": 1154184
+    }
+  }
+}

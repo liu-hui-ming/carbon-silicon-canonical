@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-11-26/171419464",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_CSDN.md": {
+      "sha256": "f9b7df6693572c157be4b05a838bc5e68a9fbf030a09ac7f6ad4d402931338e1",
+      "bytes": 648
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_CSDN_snapshot.png": {
+      "sha256": "6bf32d5ed4396c2b1cf77ce8acdd1bccd2affd755720107c80b85c9e9cd5a41b",
+      "bytes": 303373
+    }
+  }
+}

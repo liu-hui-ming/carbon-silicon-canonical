@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-uber-az-case",
+  "seq": 23,
+  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
+  "media": "顶尖财经网",
+  "url": "http://www.djcvcai.cn/zixun/2077.html",
+  "submit_batch": "12月3号重发媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”_顶尖财经网.md": {
+      "sha256": "e5ab21b83ae66fc3f7c366c48f53aea8ebc42a9174f26bb3a4bc3b9c7e4ebbf2",
+      "bytes": 9139
+    },
+    "evidence-snapshots/碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”_顶尖财经网_snapshot.png": {
+      "sha256": "14b7dc458d33e913edb0cfab3d2713a710bdf63622163751838152c256ec987e",
+      "bytes": 1214466
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-mind13",
+  "seq": 3,
+  "title": "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺",
+  "media": "CSDN",
+  "url": "https://www.csdn.net/article/2026-12-07/171969505",
+  "submit_batch": "12月7号11:00发布媒体执行清单·全维推演（13）",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺_CSDN.md": {
+      "sha256": "b5853b9f741141512fe14ba0fc4afe033e6e4c621996c650c778e7faca460bca",
+      "bytes": 26676
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺_CSDN_snapshot.png": {
+      "sha256": "2670041f710ec94647722c03295ce638c9f552be7b8adec76b5c000b12323566",
+      "bytes": 1672086
+    }
+  }
+}

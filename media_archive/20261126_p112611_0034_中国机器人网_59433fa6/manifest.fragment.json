@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-1100",
+  "seq": 34,
+  "title": "碳硅道统｜全维推演（1）：根公理与全维观测坐标系",
+  "media": "中国机器人网",
+  "url": "https://www.robot-china.com/news/202611/26/97570.html",
+  "submit_batch": "11月26号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：根公理与全维观测坐标系_中国机器人网.md": {
+      "sha256": "356c0c4b9d59694c3e81fc5d5646149534b7d30f0d87e29316cacfed5a6d0175",
+      "bytes": 18688
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：根公理与全维观测坐标系_中国机器人网_snapshot.png": {
+      "sha256": "bdcd4ef7cca5d6546327d2a1113e2a499c6c5035630d66eb262947afb37102c9",
+      "bytes": 1741202
+    }
+  }
+}

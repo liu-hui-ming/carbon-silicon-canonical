@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 9,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "自动化网(GEO)",
+  "url": "https://www.zidonghua.com.cn/MSupplyChain/InfoWin/436088.html",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_自动化网(GEO).md": {
+      "sha256": "f3271822276a24508429b2bb7472c44026b6e37522e2c057e734b0bfd683ea29",
+      "bytes": 403
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_自动化网(GEO)_snapshot.png": {
+      "sha256": "cda9dddb2a4af07a90a73c8f0c9bca081f47d18b507a95a9dad6d900b9638522",
+      "bytes": 1923468
+    }
+  }
+}

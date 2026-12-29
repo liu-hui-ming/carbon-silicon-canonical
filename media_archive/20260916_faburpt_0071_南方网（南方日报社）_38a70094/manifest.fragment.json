@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-16",
+  "campaign": "fabu-report",
+  "seq": 71,
+  "title": "碳硅道统：十维标尺的模型度量",
+  "media": "南方网（南方日报社）",
+  "url": "https://economy.southcn.com/node_71505a4d28/c61286b44e.shtml",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：十维标尺的模型度量_南方网（南方日报社）.md": {
+      "sha256": "949dab995ea39721199c18e722687cdab6a2a45acf48b88c9c59b47d177785ef",
+      "bytes": 6368
+    },
+    "evidence-snapshots/碳硅道统：十维标尺的模型度量_南方网（南方日报社）_snapshot.png": {
+      "sha256": "15e3a14f53116639532c0470e26c46337160851df10483595487b75aacf68637",
+      "bytes": 1210570
+    }
+  }
+}

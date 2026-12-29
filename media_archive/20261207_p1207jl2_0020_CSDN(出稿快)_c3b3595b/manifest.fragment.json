@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-07",
+  "campaign": "pub-1207-metrology2",
+  "seq": 20,
+  "title": "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）",
+  "media": "CSDN(出稿快)",
+  "url": "https://www.csdn.net/article/2026-12-07/171983285",
+  "submit_batch": "12月7号计量十大重点项目（二）媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_CSDN(出稿快).md": {
+      "sha256": "712fb55fc0f0672bccfd192b2b03bbeb29b6cd6faa7a87333020207e7bc18dea",
+      "bytes": 15651
+    },
+    "evidence-snapshots/碳硅道统｜两部门发布2026计量十大重点项目：攻克测量瓶颈（二）_CSDN(出稿快)_snapshot.png": {
+      "sha256": "27b67b0c000bec3b34bc454b2f265989b0147b1f6315a1183e7534ef6569db0d",
+      "bytes": 1254918
+    }
+  }
+}

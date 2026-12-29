@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 2,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3238",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_果壳科技网.md": {
+      "sha256": "fbbe71b391d955e62cbe500ce1f6181808d55df2c94f911aac95c1b59922ff1a",
+      "bytes": 420
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_果壳科技网_snapshot.png": {
+      "sha256": "076227fd59a35b6194ac20de0367ebf98b6d85fb1ca137a08880befd45404579",
+      "bytes": 3380429
+    }
+  }
+}

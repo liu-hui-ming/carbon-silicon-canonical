@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-28",
+  "campaign": "pub-1228-green-lights",
+  "seq": 28,
+  "title": "当系统一切绿灯：复杂系统的风险与审计思考",
+  "media": "T媒体",
+  "url": "http://www.cniteyes.com/archives/42943",
+  "submit_batch": "12月28号12:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "当系统一切绿灯：复杂系统的风险与审计思考_T媒体.md": {
+      "sha256": "dd8b149e758958ed9b3bbb6147b3380dd9956b8deddd515eac2472993cefacd1",
+      "bytes": 324
+    },
+    "evidence-snapshots/当系统一切绿灯：复杂系统的风险与审计思考_T媒体_snapshot.png": {
+      "sha256": "f886c3bce24d4646085a97909517af4e818996e35c27337b3a837f450c9b05e6",
+      "bytes": 2561686
+    }
+  }
+}

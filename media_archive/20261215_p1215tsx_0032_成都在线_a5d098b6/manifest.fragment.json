@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 32,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "成都在线",
+  "url": "https://www.chengduzaixian.cn/4/538/2267410",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_成都在线.md": {
+      "sha256": "36e08d6f16c4c2f88e7d43949e14e32933a7eeb354f1eaef004e5c5e2b566958",
+      "bytes": 373
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_成都在线_snapshot.png": {
+      "sha256": "7c347f81d49bbe19055452c4eafdf211d87b2472d8dc50dbff184f47e4f8a454",
+      "bytes": 1585260
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-10",
+  "campaign": "ep-36kr-orders-1210",
+  "seq": 3,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后",
+  "media": "36氪官方首发",
+  "url": "https://m.36kr.com/p/4103208253588995?channel=wechat",
+  "submit_batch": "36氪官方首发 · 订单 EP",
+  "order_no": "01M8ZYV2C73GAZQ54C3TX66QBR",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后_36氪官方首发.md": {
+      "sha256": "8b6a761031e8e8b7571cc1efe49eb6b68718ceca9798053e603cd5e2bf15930e",
+      "bytes": 6970
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后_36氪官方首发_snapshot.png": {
+      "sha256": "1549e7c8d3886ca526c59196b4bec88281c96ae5254cad72bde0f3ae9e786fcb",
+      "bytes": 1071827
+    }
+  }
+}

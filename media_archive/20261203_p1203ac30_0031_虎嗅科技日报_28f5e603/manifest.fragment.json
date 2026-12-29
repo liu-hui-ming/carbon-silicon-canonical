@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-aircanada-1530",
+  "seq": 31,
+  "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37549.html",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_虎嗅科技日报.md": {
+      "sha256": "36f26d8746dc9d348ddf41437f021528b90c7cca7ae212bde275d43980ba05dd",
+      "bytes": 15751
+    },
+    "evidence-snapshots/碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示_虎嗅科技日报_snapshot.png": {
+      "sha256": "8e402719ae6bfb76c54c43ffd5b30aafc968d20d3925d76d5fc48c1c454de860",
+      "bytes": 1645520
+    }
+  }
+}

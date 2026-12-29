@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-04",
+  "campaign": "pub-1204-1100-uber",
+  "seq": 5,
+  "title": "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1204/3208450.shtml",
+  "submit_batch": "12月4号11:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_至顶网.md": {
+      "sha256": "561c1537b998031b70a086e3b8cd03ff57c128a14669066d83006086d723a197",
+      "bytes": 5652
+    },
+    "evidence-snapshots/碳硅道统｜Uber致死案复盘：当工程权衡触碰生命红线_至顶网_snapshot.png": {
+      "sha256": "f49d14d344b3afd747ee29bb7909d7dfbf753668d4667b773114d1ae858c0f61",
+      "bytes": 1485938
+    }
+  }
+}

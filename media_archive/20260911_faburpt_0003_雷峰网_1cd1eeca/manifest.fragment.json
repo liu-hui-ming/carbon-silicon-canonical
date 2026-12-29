@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-09-11",
+  "campaign": "fabu-report",
+  "seq": 3,
+  "title": "碳硅道统：归零稳态的系统边界 | 边界先行确立，架构随之收敛",
+  "media": "雷峰网",
+  "url": "https://www.leiphone.com/category/industrynews/ZHU0W8KYCimHlbZh.html",
+  "submit_batch": "碳硅道统-发布报表·Sheet1",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统：归零稳态的系统边界 _ 边界先行确立，架构随之收敛_雷峰网.md": {
+      "sha256": "3fbffa5307c637c8d67c29d62c7b51d8d7bb2ae357c8620a25f2544d4a102a95",
+      "bytes": 8188
+    },
+    "evidence-snapshots/碳硅道统：归零稳态的系统边界 _ 边界先行确立，架构随之收敛_雷峰网_snapshot.png": {
+      "sha256": "02e54f07741564dde6d872ae407465b95a01d5e525afc7f59c8ce5f0739aef5c",
+      "bytes": 2140844
+    }
+  }
+}

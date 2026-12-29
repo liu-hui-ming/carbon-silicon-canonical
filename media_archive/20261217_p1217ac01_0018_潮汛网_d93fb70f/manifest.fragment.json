@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-17",
+  "campaign": "pub-1217-ai-case01",
+  "seq": 18,
+  "title": "碳硅道统 AI事故案例库1｜证据标尺的实勘之地",
+  "media": "潮汛网",
+  "url": "https://www.chxwang.com/article/iwyljq9",
+  "submit_batch": "12月17号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统 AI事故案例库1｜证据标尺的实勘之地_潮汛网.md": {
+      "sha256": "9398cea61a882592e0f51840bcf1dfdb40113b95e40861dabbda746396648908",
+      "bytes": 25000
+    },
+    "evidence-snapshots/碳硅道统 AI事故案例库1｜证据标尺的实勘之地_潮汛网_snapshot.png": {
+      "sha256": "1977894049028824222053470281e7344f8009b5b9ed1194a7deb802646ce177",
+      "bytes": 1509507
+    }
+  }
+}

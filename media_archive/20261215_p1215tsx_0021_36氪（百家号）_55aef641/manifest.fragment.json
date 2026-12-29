@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-temporal",
+  "seq": 21,
+  "title": "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思",
+  "media": "36氪（百家号）",
+  "url": "https://baijiahao.baidu.com/s?id=1884636155464794624",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_36氪（百家号）.md": {
+      "sha256": "1e7fd62d2a22c68605bf39d0241afcded8f657ea129a41a6507f6446d050764a",
+      "bytes": 17482
+    },
+    "evidence-snapshots/碳硅道统｜别教AI认猫认狗，先教它懂春生夏长：时序智能——从技术破局到文明反思_36氪（百家号）_snapshot.png": {
+      "sha256": "ee10790b4b8abfa76d63d7af8a9320905e427dd7f0d34f9427e9985eb10298bf",
+      "bytes": 2634213
+    }
+  }
+}

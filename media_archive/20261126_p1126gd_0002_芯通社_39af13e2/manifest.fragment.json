@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-11-26",
+  "campaign": "pub-1126-guide",
+  "seq": 2,
+  "title": "碳硅道统｜全维推演（1）：内容导读摘要",
+  "media": "芯通社",
+  "url": "https://www.semiwebs.com/11474.html",
+  "submit_batch": "11月26号·内容导读摘要发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（1）：内容导读摘要_芯通社.md": {
+      "sha256": "5e16f2e1d7f9793c6d57f17a899a0ddf7c96c51d169260bb6f16c60a5e75dc5a",
+      "bytes": 4264
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（1）：内容导读摘要_芯通社_snapshot.png": {
+      "sha256": "24ee05c8620c35480c947986904d250aa99199b0da53be9694dde008d72110f3",
+      "bytes": 1952581
+    }
+  }
+}

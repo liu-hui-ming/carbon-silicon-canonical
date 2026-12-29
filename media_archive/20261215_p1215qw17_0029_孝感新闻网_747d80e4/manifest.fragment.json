@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-qw17",
+  "seq": 29,
+  "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+  "media": "孝感新闻网",
+  "url": "https://www.xgnews.cn/p/296947.html",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜全维推演（17）·文明认知升维总篇_孝感新闻网.md": {
+      "sha256": "40506fcda93c1e9d41c809b2e8c0a84f2528cb445832090081009f75f4c137cf",
+      "bytes": 543
+    },
+    "evidence-snapshots/碳硅道统｜全维推演（17）·文明认知升维总篇_孝感新闻网_snapshot.png": {
+      "sha256": "6e8545f51b879ad0f9fcf68eb197a81e0ecab964eac9f342d3c2b3f03897934b",
+      "bytes": 125783
+    }
+  }
+}

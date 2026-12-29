@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-getty-1530",
+  "seq": 22,
+  "title": "碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后",
+  "media": "果壳科技网",
+  "url": "http://www.guokekj.com/?p=3206",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后_果壳科技网.md": {
+      "sha256": "553bdaeaa845a7ec52bd388fc41cfa4deba25594bf0016ac4aeab069ddb05420",
+      "bytes": 401
+    },
+    "evidence-snapshots/碳硅道统｜Getty诉Stability AI案复盘：​当“术”的狂奔撞上“道”的滞后_果壳科技网_snapshot.png": {
+      "sha256": "7b21fbb06e4cb48c9ec284827aadd58276295e491a7a12c1d87f3fdfecc63b56",
+      "bytes": 2506185
+    }
+  }
+}

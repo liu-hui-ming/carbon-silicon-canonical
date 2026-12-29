@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-15",
+  "campaign": "pub-1215-failure-axis",
+  "seq": 5,
+  "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+  "media": "至顶网",
+  "url": "https://www.zhiding.cn/cooperation/2026/1215/3209851.shtml",
+  "submit_batch": "12月15号14:00发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_至顶网.md": {
+      "sha256": "f82cc90c93fd6bfc8824615ff15826f3c3decd69c39827d9e219adc6f9e61e57",
+      "bytes": 19770
+    },
+    "evidence-snapshots/碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标_至顶网_snapshot.png": {
+      "sha256": "5a6751ca223112a3e52ddd217e7771ddde153ae78aef19059458f75bbfbb60c5",
+      "bytes": 2399291
+    }
+  }
+}

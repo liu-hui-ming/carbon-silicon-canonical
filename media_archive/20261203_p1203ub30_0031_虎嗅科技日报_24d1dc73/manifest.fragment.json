@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-03",
+  "campaign": "pub-1203-uber-1530",
+  "seq": 31,
+  "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”",
+  "media": "虎嗅科技日报",
+  "url": "https://www.heliu2.cn/cy/37550.html",
+  "submit_batch": "12月3号15:30发布媒体执行清单",
+  "capture_mode": "playwright_edge_p0",
+  "files": {
+    "碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_虎嗅科技日报.md": {
+      "sha256": "f0f81c86e4afc9d8adb995af63a95b1b817c1c712de57cb0ac82852ee9e3a574",
+      "bytes": 14076
+    },
+    "evidence-snapshots/碳硅道统｜Uber亚利桑那州自动驾驶致死案：​当算法在生死边缘“犹豫”_虎嗅科技日报_snapshot.png": {
+      "sha256": "1545fea0deb72a8fba84b860c7f080dbad7fd2efd442fa86da5fb19a9b330258",
+      "bytes": 1576162
+    }
+  }
+}
