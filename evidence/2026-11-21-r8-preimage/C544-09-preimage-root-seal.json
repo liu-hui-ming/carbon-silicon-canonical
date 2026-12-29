@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-11-23T22:26:53+08:00",
+  "case_id": "C544",
+  "parts": [
+    [
+      "C544-01-repo-anchors.json",
+      "cbc40c56408186f757f6d72fd571dc54a11085cfc5b975cad41cd7bde729890f"
+    ],
+    [
+      "C544-02-media-p0-counts.txt",
+      "5cc944371908cdd1da380de7c5a8886961091d00ad8543c61adeb0d5dbf1bba2"
+    ],
+    [
+      "C544-03-core-artifact-digests.json",
+      "c2101ee8321574fdc28651ffd13ef744106883179abfd4f1ef230196fb00a87e"
+    ],
+    [
+      "C544-04-shots-zip-digests.json",
+      "5327d203f48ae0af8bcaa93a2436a6594784b73a366572b210316f8fa97e3a5f"
+    ],
+    [
+      "C544-05-batch-state-snapshot.json",
+      "39bc531f39b176e75705a39b31761f66a595948aef189589d27a28134c317bb5"
+    ],
+    [
+      "C544-06-scope-boundary.txt",
+      "70f067bb42046ad971de2c7e42d1a862691792689931ff7aac65ea2bec94fa0a"
+    ],
+    [
+      "C544-07-gap-summary.snapshot.md",
+      "1a42bff92eba0cdd14cf373e2f47ec3c33f9c3faeab4a592bfa20e27ba792e0f"
+    ],
+    [
+      "C544-08-prior-vault-manifest.sha256",
+      "d48ee3b42811b911a29314b2a208d0ad4fd02f43b45280c58dbfba7ce016c68c"
+    ]
+  ],
+  "preimage_root_sha256": "7c86175d57524366abd1fca6bb4a113bb5564b81923e20e87803092db8bc7cf8"
+}

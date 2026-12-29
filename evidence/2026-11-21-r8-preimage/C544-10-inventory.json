@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-11-23T22:26:53+08:00",
+  "case_id": "C544",
+  "count": 10,
+  "files": [
+    "C544-01-repo-anchors.json",
+    "C544-02-media-p0-counts.txt",
+    "C544-03-core-artifact-digests.json",
+    "C544-04-shots-zip-digests.json",
+    "C544-05-batch-state-snapshot.json",
+    "C544-06-scope-boundary.txt",
+    "C544-07-gap-summary.snapshot.md",
+    "C544-08-prior-vault-manifest.sha256",
+    "C544-09-preimage-root-seal.json",
+    "C544-10-inventory.json"
+  ]
+}

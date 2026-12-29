@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-11-23T22:26:53+08:00",
+  "states": {
+    "media-archive-1118-settlement.state.json": {
+      "done_urls": 200,
+      "errors": 7,
+      "sha256": "702889b1e31ceaa8247973a691585af721a276dc3c90fc9c0e2f9b6fc46d5c9c"
+    },
+    "media-archive-distribution-1113-1116.state.json": {
+      "done_urls": 75,
+      "errors": 3,
+      "sha256": "e43ba7edb3830ae7f491b57851c0e6cfbcd2b4a86929672b0a9686b7d95bcde2"
+    },
+    "media-archive-puxi-014-016-20261119.state.json": {
+      "done_urls": 91,
+      "errors": 0,
+      "sha256": "31765bb4df8c48a0accf12401605027f4c60d96d8f54117f3c534ffa78bf5e96"
+    }
+  }
+}

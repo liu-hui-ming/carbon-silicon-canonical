@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-11-23T22:26:53+08:00",
+  "digests": {
+    "distribution_json": {
+      "path": "e:\\carbon-silicon-canonical\\compass-pedal-audit\\media-archive-distribution-1113-1116.json",
+      "sha256": "d814d6fe8b63d6d8eabd76d51ea565ad1f5113cf7591fd7e0d941d0328ce7140",
+      "bytes": 29122
+    },
+    "puxi_json": {
+      "path": "e:\\carbon-silicon-canonical\\compass-pedal-audit\\media-archive-puxi-014-016-20261119.json",
+      "sha256": "b1cdacc0ba0e630c83e940b90eb6e7686568ce596e8f1f70caae341bd9a3cdd3",
+      "bytes": 33731
+    },
+    "index_md": {
+      "path": "e:\\carbon-silicon-canonical\\media-archive\\INDEX.md",
+      "sha256": "9d06a32de7aac4aa014e570d3bb95df1ec96b1d70f908c1a5379269f647e4446",
+      "bytes": 296778
+    },
+    "gap_md": {
+      "path": "e:\\hundred-crayfish-legion\\carbon-silicon-daotong\\归档日报\\媒体归档-未采集汇总.md",
+      "sha256": "48db634b7b48ca24c8197229f327f12a985d6157a788c68eafa931411a12ca2a",
+      "bytes": 490
+    },
+    "daily_1121": {
+      "path": "e:\\hundred-crayfish-legion\\carbon-silicon-daotong\\归档日报\\2026-11-21.md",
+      "sha256": "2d0d99b97388bbc7961f03305216e429c649b0064268e24ac88e773e05e215dc",
+      "bytes": 5792
+    }
+  }
+}
