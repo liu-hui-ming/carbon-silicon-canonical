@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case05",
+  "seq": 20,
+  "title": "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验",
+  "media": "四平新闻网",
+  "url": "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75910",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1229_ac03_idc2",
+  "files": {
+    "碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_四平新闻网.md": {
+      "sha256": "02f1c40f167b4838dc11ed607ddfdcc112b68fc88fec03142826695cf6d8a8f2",
+      "bytes": 25779
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库5｜版本化治理：让AI审计接受历史的检验_四平新闻网_snapshot.png": {
+      "sha256": "804fb656f6e3feb451db52d613a885385eb15b0f25c3711ed1f63c40e46bad7f",
+      "bytes": 1772737
+    }
+  }
+}

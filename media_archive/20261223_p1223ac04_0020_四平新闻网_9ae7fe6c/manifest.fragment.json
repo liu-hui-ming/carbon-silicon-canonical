@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 20,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "四平新闻网",
+  "url": "http://www.spxww.com.cn/index.php?m=content&c=index&a=show&catid=11&id=75909",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1229_ac03_idc2",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_四平新闻网.md": {
+      "sha256": "b053fdd45f5077793972653d4e21afc2346ff538f32abafcd28e55059a72ef41",
+      "bytes": 51006
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_四平新闻网_snapshot.png": {
+      "sha256": "95618a414222429e09bad8d7e01f69c45e4eb9bbd83dfc748b48dbfe51a73b0a",
+      "bytes": 1741642
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "anchor": "EP-anchor-01",
+  "capture_standard": "P0-four-elements-v2",
+  "date": "2026-12-23",
+  "campaign": "pub-1223-ai-case04",
+  "seq": 1,
+  "title": "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验",
+  "media": "赛迪网首发",
+  "url": "https://www.ccidnet.com/cpfwyjs/1135934.jhtml",
+  "submit_batch": "12月23号10:00发布媒体执行清单",
+  "capture_mode": "manual_zip_shots_1229_ac03_idc2",
+  "files": {
+    "碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_赛迪网首发.md": {
+      "sha256": "437a0c302cfb9eb7c89f03736c1a599478d7a37104586a75cdcd8ef2cb9933c1",
+      "bytes": 50127
+    },
+    "evidence-snapshots/碳硅道统AI事故案例库4｜跨案例试运行：AI事故审计框架的可复核检验_赛迪网首发_snapshot.png": {
+      "sha256": "9389023f0b3c237808271663df698b5ae02cc0c26b7cec74a129669467c4834e",
+      "bytes": 1218230
+    }
+  }
+}
